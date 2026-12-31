@@ -1,0 +1,38 @@
+{
+  "clean_total": 6188,
+  "clean_damage": 1,
+  "mechanical_total": 279,
+  "mechanical_fixed": 101,
+  "oov_total": 140,
+  "oov_fixed": 97,
+  "physical_oov_total": 104,
+  "physical_oov_fixed": 74,
+  "changed": 103,
+  "correct": 101,
+  "wrong": 2,
+  "dirty_rows": 228,
+  "dirty_rows_all_mechanical_fixed_no_wrong": 78,
+  "precision": 0.9805825242718447,
+  "recall": 0.36200716845878134,
+  "oov_recall": 0.6928571428571428,
+  "physical_oov_recall": 0.7115384615384616,
+  "clean_damage_rate": 0.00016160310277957336,
+  "classes": {
+    "missing": {
+      "total": 64,
+      "fixed": 40
+    },
+    "substitution": {
+      "total": 168,
+      "fixed": 31
+    },
+    "swap": {
+      "total": 10,
+      "fixed": 8
+    },
+    "extra": {
+      "total": 37,
+      "fixed": 22
+    }
+  }
+}

@@ -1,0 +1,977 @@
+{
+  "GitHubTypoCorpusRu_test": {
+    "ids": [
+      130,
+      455,
+      8,
+      34,
+      224,
+      431,
+      518,
+      244,
+      613,
+      111,
+      69,
+      522,
+      245,
+      516,
+      438,
+      279,
+      448,
+      331,
+      163,
+      154,
+      124,
+      789,
+      621,
+      480,
+      332,
+      604,
+      102,
+      330,
+      159,
+      301,
+      335,
+      804,
+      798,
+      770,
+      191,
+      662,
+      328,
+      345,
+      616,
+      326,
+      394,
+      15,
+      796,
+      471,
+      472,
+      187,
+      839,
+      668,
+      290,
+      812,
+      861,
+      139,
+      807,
+      785,
+      321,
+      352,
+      71,
+      757,
+      864,
+      152,
+      742,
+      386,
+      418,
+      216,
+      237,
+      351,
+      519,
+      37,
+      377,
+      44,
+      514,
+      397,
+      489,
+      134,
+      739,
+      140,
+      415,
+      125,
+      59,
+      488
+    ],
+    "native": {
+      "totals": {
+        "rows": 80,
+        "raw_exact": 1,
+        "word_exact": 17,
+        "aligned_rows": 69,
+        "clean_words": 1011,
+        "clean_words_damaged": 0,
+        "skip_token_count": 11,
+        "skip_unaligned_blocks": 7
+      },
+      "classes": {
+        "substitution": {
+          "total": 18,
+          "fixed": 0,
+          "changed": 0,
+          "wrong_change": 0
+        },
+        "extra": {
+          "total": 9,
+          "fixed": 0,
+          "changed": 0,
+          "wrong_change": 0
+        },
+        "missing": {
+          "total": 13,
+          "fixed": 0,
+          "changed": 0,
+          "wrong_change": 0
+        },
+        "other": {
+          "total": 18,
+          "fixed": 0,
+          "changed": 0,
+          "wrong_change": 0
+        },
+        "swap": {
+          "total": 2,
+          "fixed": 2,
+          "changed": 2,
+          "wrong_change": 0
+        }
+      }
+    },
+    "ruspell": {
+      "totals": {
+        "rows": 80,
+        "raw_exact": 2,
+        "word_exact": 28,
+        "aligned_rows": 69,
+        "clean_words": 1011,
+        "clean_words_damaged": 0,
+        "skip_token_count": 11,
+        "skip_unaligned_blocks": 7
+      },
+      "classes": {
+        "substitution": {
+          "total": 18,
+          "fixed": 2,
+          "changed": 4,
+          "wrong_change": 2
+        },
+        "extra": {
+          "total": 9,
+          "fixed": 3,
+          "changed": 3,
+          "wrong_change": 0
+        },
+        "missing": {
+          "total": 13,
+          "fixed": 6,
+          "changed": 7,
+          "wrong_change": 1
+        },
+        "other": {
+          "total": 18,
+          "fixed": 1,
+          "changed": 2,
+          "wrong_change": 1
+        },
+        "swap": {
+          "total": 2,
+          "fixed": 2,
+          "changed": 2,
+          "wrong_change": 0
+        }
+      }
+    },
+    "sage_raw": {
+      "totals": {
+        "rows": 80,
+        "raw_exact": 14,
+        "word_exact": 43,
+        "aligned_rows": 69,
+        "clean_words": 950,
+        "clean_words_damaged": 4,
+        "skip_token_count": 11,
+        "skip_unaligned_blocks": 7,
+        "output_count_mismatch": 6
+      },
+      "classes": {
+        "substitution": {
+          "total": 18,
+          "fixed": 11,
+          "changed": 11,
+          "wrong_change": 0,
+          "output_count_mismatch": 1
+        },
+        "extra": {
+          "total": 9,
+          "fixed": 7,
+          "changed": 8,
+          "wrong_change": 1
+        },
+        "missing": {
+          "total": 13,
+          "fixed": 10,
+          "changed": 10,
+          "wrong_change": 0,
+          "output_count_mismatch": 1
+        },
+        "other": {
+          "total": 18,
+          "fixed": 2,
+          "changed": 3,
+          "wrong_change": 1,
+          "output_count_mismatch": 4
+        },
+        "swap": {
+          "total": 2,
+          "output_count_mismatch": 1,
+          "fixed": 1,
+          "changed": 1,
+          "wrong_change": 0
+        }
+      }
+    },
+    "sage_guarded": {
+      "totals": {
+        "rows": 80,
+        "raw_exact": 4,
+        "word_exact": 36,
+        "aligned_rows": 69,
+        "clean_words": 1011,
+        "clean_words_damaged": 1,
+        "skip_token_count": 11,
+        "skip_unaligned_blocks": 7
+      },
+      "classes": {
+        "substitution": {
+          "total": 18,
+          "fixed": 7,
+          "changed": 7,
+          "wrong_change": 0
+        },
+        "extra": {
+          "total": 9,
+          "fixed": 7,
+          "changed": 7,
+          "wrong_change": 0
+        },
+        "missing": {
+          "total": 13,
+          "fixed": 8,
+          "changed": 8,
+          "wrong_change": 0
+        },
+        "other": {
+          "total": 18,
+          "fixed": 0,
+          "changed": 0,
+          "wrong_change": 0
+        },
+        "swap": {
+          "total": 2,
+          "fixed": 1,
+          "changed": 1,
+          "wrong_change": 0
+        }
+      }
+    },
+    "sage_s": 12.870953477
+  },
+  "MedSpellchecker_test": {
+    "ids": [
+      980,
+      368,
+      629,
+      839,
+      225,
+      442,
+      473,
+      147,
+      221,
+      692,
+      739,
+      279,
+      232,
+      617,
+      41,
+      262,
+      671,
+      281,
+      440,
+      432,
+      295,
+      998,
+      1033,
+      700,
+      570,
+      989,
+      428,
+      233,
+      572,
+      694,
+      949,
+      266,
+      681,
+      181,
+      926,
+      464,
+      294,
+      576,
+      1011,
+      774,
+      296,
+      745,
+      999,
+      652,
+      385,
+      859,
+      193,
+      447,
+      566,
+      984,
+      1008,
+      835,
+      1004,
+      590,
+      90,
+      51,
+      761,
+      1000,
+      108,
+      798,
+      398,
+      743,
+      778,
+      191,
+      526,
+      729,
+      969,
+      125,
+      857,
+      309,
+      795,
+      766,
+      884,
+      620,
+      801,
+      1006,
+      95,
+      168,
+      814,
+      678
+    ],
+    "native": {
+      "totals": {
+        "rows": 80,
+        "raw_exact": 0,
+        "word_exact": 37,
+        "aligned_rows": 76,
+        "clean_words": 823,
+        "clean_words_damaged": 0,
+        "skip_token_count": 4
+      },
+      "classes": {
+        "substitution": {
+          "total": 31,
+          "fixed": 0,
+          "changed": 0,
+          "wrong_change": 0
+        },
+        "missing": {
+          "total": 9,
+          "fixed": 0,
+          "changed": 0,
+          "wrong_change": 0
+        },
+        "swap": {
+          "total": 5,
+          "fixed": 2,
+          "changed": 2,
+          "wrong_change": 0
+        }
+      }
+    },
+    "ruspell": {
+      "totals": {
+        "rows": 80,
+        "raw_exact": 0,
+        "word_exact": 41,
+        "aligned_rows": 76,
+        "clean_words": 823,
+        "clean_words_damaged": 0,
+        "skip_token_count": 4
+      },
+      "classes": {
+        "substitution": {
+          "total": 31,
+          "fixed": 1,
+          "changed": 1,
+          "wrong_change": 0
+        },
+        "missing": {
+          "total": 9,
+          "fixed": 2,
+          "changed": 3,
+          "wrong_change": 1
+        },
+        "swap": {
+          "total": 5,
+          "fixed": 3,
+          "changed": 3,
+          "wrong_change": 0
+        }
+      }
+    },
+    "sage_raw": {
+      "totals": {
+        "rows": 80,
+        "raw_exact": 27,
+        "word_exact": 59,
+        "aligned_rows": 76,
+        "clean_words": 823,
+        "clean_words_damaged": 5,
+        "skip_token_count": 4
+      },
+      "classes": {
+        "substitution": {
+          "total": 31,
+          "fixed": 24,
+          "changed": 24,
+          "wrong_change": 0
+        },
+        "missing": {
+          "total": 9,
+          "fixed": 4,
+          "changed": 6,
+          "wrong_change": 2
+        },
+        "swap": {
+          "total": 5,
+          "fixed": 5,
+          "changed": 5,
+          "wrong_change": 0
+        }
+      }
+    },
+    "sage_guarded": {
+      "totals": {
+        "rows": 80,
+        "raw_exact": 0,
+        "word_exact": 43,
+        "aligned_rows": 76,
+        "clean_words": 823,
+        "clean_words_damaged": 0,
+        "skip_token_count": 4
+      },
+      "classes": {
+        "substitution": {
+          "total": 31,
+          "fixed": 4,
+          "changed": 4,
+          "wrong_change": 0
+        },
+        "missing": {
+          "total": 9,
+          "fixed": 2,
+          "changed": 2,
+          "wrong_change": 0
+        },
+        "swap": {
+          "total": 5,
+          "fixed": 4,
+          "changed": 4,
+          "wrong_change": 0
+        }
+      }
+    },
+    "sage_s": 15.199743574999957
+  },
+  "MultidomainGold_test": {
+    "ids": [
+      73,
+      3177,
+      2351,
+      524,
+      1775,
+      2707,
+      1546,
+      1764,
+      619,
+      188,
+      2978,
+      1428,
+      3156,
+      3240,
+      689,
+      196,
+      995,
+      868,
+      2414,
+      566,
+      1053,
+      2139,
+      3324,
+      878,
+      2985,
+      257,
+      320,
+      2523,
+      3417,
+      3497,
+      3492,
+      683,
+      1930,
+      2476,
+      2079,
+      1521,
+      2373,
+      2040,
+      1103,
+      2385,
+      1299,
+      247,
+      1687,
+      952,
+      2577,
+      355,
+      786,
+      322,
+      2005,
+      1289,
+      1044,
+      1615,
+      3203,
+      2308,
+      904,
+      3113,
+      662,
+      1250,
+      2120,
+      626,
+      2202,
+      2493,
+      2325,
+      3338,
+      458,
+      1890,
+      81,
+      2608,
+      1671,
+      716,
+      1681,
+      2691,
+      2918,
+      1279,
+      3472,
+      1081,
+      3482,
+      1022,
+      1922,
+      348
+    ],
+    "native": {
+      "totals": {
+        "rows": 80,
+        "raw_exact": 13,
+        "word_exact": 27,
+        "aligned_rows": 62,
+        "clean_words": 760,
+        "clean_words_damaged": 0,
+        "skip_token_count": 18,
+        "unchanged_rows": 11,
+        "unchanged_rows_damaged": 0
+      },
+      "classes": {
+        "substitution": {
+          "total": 19,
+          "fixed": 0,
+          "changed": 0,
+          "wrong_change": 0
+        },
+        "swap": {
+          "total": 3,
+          "fixed": 3,
+          "changed": 3,
+          "wrong_change": 0
+        },
+        "extra": {
+          "total": 5,
+          "fixed": 0,
+          "changed": 0,
+          "wrong_change": 0
+        },
+        "other": {
+          "total": 7,
+          "fixed": 0,
+          "changed": 0,
+          "wrong_change": 0
+        },
+        "missing": {
+          "total": 8,
+          "fixed": 0,
+          "changed": 0,
+          "wrong_change": 0
+        }
+      }
+    },
+    "ruspell": {
+      "totals": {
+        "rows": 80,
+        "raw_exact": 19,
+        "word_exact": 37,
+        "aligned_rows": 62,
+        "clean_words": 760,
+        "clean_words_damaged": 1,
+        "skip_token_count": 18,
+        "unchanged_rows": 11,
+        "unchanged_rows_damaged": 0
+      },
+      "classes": {
+        "substitution": {
+          "total": 19,
+          "fixed": 4,
+          "changed": 5,
+          "wrong_change": 1
+        },
+        "swap": {
+          "total": 3,
+          "fixed": 3,
+          "changed": 3,
+          "wrong_change": 0
+        },
+        "extra": {
+          "total": 5,
+          "fixed": 2,
+          "changed": 2,
+          "wrong_change": 0
+        },
+        "other": {
+          "total": 7,
+          "fixed": 0,
+          "changed": 0,
+          "wrong_change": 0
+        },
+        "missing": {
+          "total": 8,
+          "fixed": 6,
+          "changed": 7,
+          "wrong_change": 1
+        }
+      }
+    },
+    "sage_raw": {
+      "totals": {
+        "rows": 80,
+        "raw_exact": 44,
+        "word_exact": 59,
+        "aligned_rows": 62,
+        "clean_words": 739,
+        "clean_words_damaged": 7,
+        "skip_token_count": 18,
+        "unchanged_rows": 11,
+        "unchanged_rows_damaged": 1,
+        "output_count_mismatch": 1
+      },
+      "classes": {
+        "substitution": {
+          "total": 19,
+          "fixed": 12,
+          "changed": 13,
+          "wrong_change": 1,
+          "output_count_mismatch": 1
+        },
+        "swap": {
+          "total": 3,
+          "fixed": 3,
+          "changed": 3,
+          "wrong_change": 0
+        },
+        "extra": {
+          "total": 5,
+          "fixed": 3,
+          "changed": 3,
+          "wrong_change": 0
+        },
+        "other": {
+          "total": 7,
+          "fixed": 4,
+          "changed": 5,
+          "wrong_change": 1
+        },
+        "missing": {
+          "total": 8,
+          "fixed": 8,
+          "changed": 8,
+          "wrong_change": 0
+        }
+      }
+    },
+    "sage_guarded": {
+      "totals": {
+        "rows": 80,
+        "raw_exact": 19,
+        "word_exact": 39,
+        "aligned_rows": 62,
+        "clean_words": 760,
+        "clean_words_damaged": 4,
+        "skip_token_count": 18,
+        "unchanged_rows": 11,
+        "unchanged_rows_damaged": 1
+      },
+      "classes": {
+        "substitution": {
+          "total": 19,
+          "fixed": 6,
+          "changed": 7,
+          "wrong_change": 1
+        },
+        "swap": {
+          "total": 3,
+          "fixed": 3,
+          "changed": 3,
+          "wrong_change": 0
+        },
+        "extra": {
+          "total": 5,
+          "fixed": 3,
+          "changed": 3,
+          "wrong_change": 0
+        },
+        "other": {
+          "total": 7,
+          "fixed": 0,
+          "changed": 1,
+          "wrong_change": 1
+        },
+        "missing": {
+          "total": 8,
+          "fixed": 7,
+          "changed": 7,
+          "wrong_change": 0
+        }
+      }
+    },
+    "sage_s": 9.859199524999894
+  },
+  "RUSpellRU_test": {
+    "ids": [
+      1269,
+      1833,
+      1414,
+      1687,
+      70,
+      1632,
+      1998,
+      751,
+      858,
+      1220,
+      406,
+      615,
+      1139,
+      385,
+      56,
+      1403,
+      1622,
+      1425,
+      1685,
+      298,
+      911,
+      245,
+      619,
+      624,
+      460,
+      1744,
+      1707,
+      1997,
+      27,
+      589,
+      541,
+      1053,
+      757,
+      510,
+      1771,
+      1474,
+      922,
+      804,
+      1806,
+      1265,
+      1288,
+      1412,
+      1084,
+      422,
+      240,
+      675,
+      1260,
+      1679,
+      1525,
+      1500,
+      511,
+      1365,
+      1419,
+      548,
+      1019,
+      1073,
+      1927,
+      1961,
+      1909,
+      412,
+      807,
+      839,
+      830,
+      1453,
+      1867,
+      1243,
+      1458,
+      1723,
+      351,
+      707,
+      506,
+      1482,
+      531,
+      1222,
+      1795,
+      493,
+      1837,
+      1065,
+      609,
+      1974
+    ],
+    "native": {
+      "totals": {
+        "rows": 80,
+        "raw_exact": 0,
+        "word_exact": 25,
+        "aligned_rows": 61,
+        "clean_words": 732,
+        "clean_words_damaged": 0,
+        "skip_token_count": 19
+      },
+      "classes": {
+        "substitution": {
+          "total": 34,
+          "fixed": 0,
+          "changed": 1,
+          "wrong_change": 1
+        },
+        "missing": {
+          "total": 10,
+          "fixed": 0,
+          "changed": 0,
+          "wrong_change": 0
+        },
+        "extra": {
+          "total": 5,
+          "fixed": 0,
+          "changed": 0,
+          "wrong_change": 0
+        },
+        "other": {
+          "total": 4,
+          "fixed": 0,
+          "changed": 0,
+          "wrong_change": 0
+        }
+      }
+    },
+    "ruspell": {
+      "totals": {
+        "rows": 80,
+        "raw_exact": 0,
+        "word_exact": 37,
+        "aligned_rows": 61,
+        "clean_words": 732,
+        "clean_words_damaged": 0,
+        "skip_token_count": 19
+      },
+      "classes": {
+        "substitution": {
+          "total": 34,
+          "fixed": 7,
+          "changed": 7,
+          "wrong_change": 0
+        },
+        "missing": {
+          "total": 10,
+          "fixed": 9,
+          "changed": 9,
+          "wrong_change": 0
+        },
+        "extra": {
+          "total": 5,
+          "fixed": 5,
+          "changed": 5,
+          "wrong_change": 0
+        },
+        "other": {
+          "total": 4,
+          "fixed": 0,
+          "changed": 1,
+          "wrong_change": 1
+        }
+      }
+    },
+    "sage_raw": {
+      "totals": {
+        "rows": 80,
+        "raw_exact": 27,
+        "word_exact": 55,
+        "aligned_rows": 61,
+        "clean_words": 732,
+        "clean_words_damaged": 10,
+        "skip_token_count": 19
+      },
+      "classes": {
+        "substitution": {
+          "total": 34,
+          "fixed": 24,
+          "changed": 25,
+          "wrong_change": 1
+        },
+        "missing": {
+          "total": 10,
+          "fixed": 10,
+          "changed": 10,
+          "wrong_change": 0
+        },
+        "extra": {
+          "total": 5,
+          "fixed": 5,
+          "changed": 5,
+          "wrong_change": 0
+        },
+        "other": {
+          "total": 4,
+          "fixed": 2,
+          "changed": 3,
+          "wrong_change": 1
+        }
+      }
+    },
+    "sage_guarded": {
+      "totals": {
+        "rows": 80,
+        "raw_exact": 0,
+        "word_exact": 43,
+        "aligned_rows": 61,
+        "clean_words": 732,
+        "clean_words_damaged": 1,
+        "skip_token_count": 19
+      },
+      "classes": {
+        "substitution": {
+          "total": 34,
+          "fixed": 17,
+          "changed": 17,
+          "wrong_change": 0
+        },
+        "missing": {
+          "total": 10,
+          "fixed": 10,
+          "changed": 10,
+          "wrong_change": 0
+        },
+        "extra": {
+          "total": 5,
+          "fixed": 5,
+          "changed": 5,
+          "wrong_change": 0
+        },
+        "other": {
+          "total": 4,
+          "fixed": 0,
+          "changed": 0,
+          "wrong_change": 0
+        }
+      }
+    },
+    "sage_s": 6.73594330100002
+  }
+}

@@ -1,0 +1,22 @@
+train candidates 5620 positive 539
+epoch 0 rows 0 loss 0.6829 sec 0.1
+epoch 0 rows 1024 loss 0.51 sec 5.1
+epoch 0 rows 2048 loss 0.4621 sec 12.3
+epoch 0 rows 3072 loss 0.4336 sec 19.9
+epoch 0 rows 4096 loss 0.418 sec 24.3
+epoch 0 rows 5120 loss 0.3977 sec 28.1
+epoch 0 loss 0.3875242913532936 seconds 33.2
+epoch 1 rows 0 loss 0.1883 sec 5.4
+epoch 1 rows 1024 loss 0.307 sec 54.6
+epoch 1 rows 2048 loss 0.3106 sec 66.0
+epoch 1 rows 3072 loss 0.3083 sec 75.9
+epoch 1 rows 4096 loss 0.3021 sec 86.1
+epoch 1 rows 5120 loss 0.2946 sec 96.9
+epoch 1 loss 0.2914714816202048 seconds 102.7
+epoch 2 rows 0 loss 0.2232 sec 0.4
+epoch 2 rows 1024 loss 0.2534 sec 25.3
+epoch 2 rows 2048 loss 0.2486 sec 146.3
+epoch 2 rows 3072 loss 0.2526 sec 190.0
+epoch 2 rows 4096 loss 0.2519 sec 201.8
+epoch 2 rows 5120 loss 0.2537 sec 215.2
+epoch 2 loss 0.25275367870661714 seconds 222.1

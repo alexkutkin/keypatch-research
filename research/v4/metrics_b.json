@@ -1,0 +1,2807 @@
+{
+  "policies_b": {
+    "balanced": {
+      "params": [
+        2,
+        0,
+        -2,
+        0
+      ],
+      "feasible": true,
+      "syn_val": {
+        "dirty": 1631,
+        "fixed": 1622,
+        "changes": 1635,
+        "false_clean_tokens": 8,
+        "controls": 1100,
+        "control_damage": 4,
+        "dirty_docs": 1100,
+        "dirty_exact": 1087,
+        "total_docs": 2200,
+        "exact": 2183,
+        "recall": 0.9944819129368485,
+        "precision": 0.9920489296636086,
+        "control_rate": 0.0036363636363636364,
+        "exact_dirty": 0.9881818181818182
+      },
+      "natural_val": {
+        "dirty": 142,
+        "fixed": 118,
+        "changes": 123,
+        "false_clean_tokens": 0,
+        "controls": 142,
+        "control_damage": 0,
+        "dirty_docs": 142,
+        "dirty_exact": 118,
+        "total_docs": 284,
+        "exact": 260,
+        "recall": 0.8309859154929577,
+        "precision": 0.959349593495935,
+        "control_rate": 0.0,
+        "exact_dirty": 0.8309859154929577
+      }
+    },
+    "conservative": {
+      "params": [
+        3,
+        0,
+        4,
+        0
+      ],
+      "feasible": true,
+      "syn_val": {
+        "dirty": 1631,
+        "fixed": 1539,
+        "changes": 1545,
+        "false_clean_tokens": 2,
+        "controls": 1100,
+        "control_damage": 1,
+        "dirty_docs": 1100,
+        "dirty_exact": 1008,
+        "total_docs": 2200,
+        "exact": 2107,
+        "recall": 0.9435928877988964,
+        "precision": 0.996116504854369,
+        "control_rate": 0.0009090909090909091,
+        "exact_dirty": 0.9163636363636364
+      },
+      "natural_val": {
+        "dirty": 142,
+        "fixed": 104,
+        "changes": 107,
+        "false_clean_tokens": 0,
+        "controls": 142,
+        "control_damage": 0,
+        "dirty_docs": 142,
+        "dirty_exact": 104,
+        "total_docs": 284,
+        "exact": 246,
+        "recall": 0.7323943661971831,
+        "precision": 0.9719626168224299,
+        "control_rate": 0.0,
+        "exact_dirty": 0.7323943661971831
+      }
+    },
+    "max_recall": {
+      "params": [
+        -3,
+        0,
+        -2,
+        0
+      ],
+      "syn_val": {
+        "dirty": 1631,
+        "fixed": 1623,
+        "changes": 1643,
+        "false_clean_tokens": 15,
+        "controls": 1100,
+        "control_damage": 8,
+        "dirty_docs": 1100,
+        "dirty_exact": 1085,
+        "total_docs": 2200,
+        "exact": 2177,
+        "recall": 0.9950950337216432,
+        "precision": 0.9878271454656117,
+        "control_rate": 0.007272727272727273,
+        "exact_dirty": 0.9863636363636363
+      },
+      "natural_val": {
+        "dirty": 142,
+        "fixed": 119,
+        "changes": 141,
+        "false_clean_tokens": 12,
+        "controls": 142,
+        "control_damage": 8,
+        "dirty_docs": 142,
+        "dirty_exact": 115,
+        "total_docs": 284,
+        "exact": 249,
+        "recall": 0.8380281690140845,
+        "precision": 0.8439716312056738,
+        "control_rate": 0.056338028169014086,
+        "exact_dirty": 0.8098591549295775
+      }
+    }
+  },
+  "tests": {
+    "syn_test": {
+      "a": {
+        "balanced": {
+          "dirty": 3077,
+          "fixed": 2906,
+          "changes": 2919,
+          "false_clean_tokens": 4,
+          "controls": 2100,
+          "control_damage": 2,
+          "dirty_docs": 2100,
+          "dirty_exact": 1930,
+          "total_docs": 4200,
+          "exact": 4028,
+          "recall": 0.9444263893402665,
+          "precision": 0.9955464200068517,
+          "control_rate": 0.0009523809523809524,
+          "exact_dirty": 0.919047619047619,
+          "by": {
+            "both": {
+              "docs": 420,
+              "exact": 356,
+              "dirty": 837,
+              "fixed": 771,
+              "changes": 773,
+              "precision": 0.9974126778783958,
+              "recall": 0.921146953405018
+            },
+            "clean": {
+              "docs": 2100,
+              "exact": 2098,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 2,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "layout": {
+              "docs": 420,
+              "exact": 401,
+              "dirty": 420,
+              "fixed": 401,
+              "changes": 402,
+              "precision": 0.9975124378109452,
+              "recall": 0.9547619047619048
+            },
+            "layoutswap": {
+              "docs": 420,
+              "exact": 396,
+              "dirty": 420,
+              "fixed": 397,
+              "changes": 402,
+              "precision": 0.9875621890547264,
+              "recall": 0.9452380952380952
+            },
+            "run": {
+              "docs": 420,
+              "exact": 399,
+              "dirty": 980,
+              "fixed": 959,
+              "changes": 962,
+              "precision": 0.9968814968814969,
+              "recall": 0.9785714285714285
+            },
+            "swap": {
+              "docs": 420,
+              "exact": 378,
+              "dirty": 420,
+              "fixed": 378,
+              "changes": 378,
+              "precision": 1.0,
+              "recall": 0.9
+            }
+          }
+        },
+        "conservative": {
+          "dirty": 3077,
+          "fixed": 2743,
+          "changes": 2745,
+          "false_clean_tokens": 0,
+          "controls": 2100,
+          "control_damage": 0,
+          "dirty_docs": 2100,
+          "dirty_exact": 1772,
+          "total_docs": 4200,
+          "exact": 3872,
+          "recall": 0.891452713682158,
+          "precision": 0.9992714025500911,
+          "control_rate": 0.0,
+          "exact_dirty": 0.8438095238095238,
+          "by": {
+            "both": {
+              "docs": 420,
+              "exact": 334,
+              "dirty": 837,
+              "fixed": 747,
+              "changes": 747,
+              "precision": 1.0,
+              "recall": 0.8924731182795699
+            },
+            "clean": {
+              "docs": 2100,
+              "exact": 2100,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "layout": {
+              "docs": 420,
+              "exact": 392,
+              "dirty": 420,
+              "fixed": 392,
+              "changes": 392,
+              "precision": 1.0,
+              "recall": 0.9333333333333333
+            },
+            "layoutswap": {
+              "docs": 420,
+              "exact": 320,
+              "dirty": 420,
+              "fixed": 320,
+              "changes": 321,
+              "precision": 0.9968847352024922,
+              "recall": 0.7619047619047619
+            },
+            "run": {
+              "docs": 420,
+              "exact": 372,
+              "dirty": 980,
+              "fixed": 930,
+              "changes": 931,
+              "precision": 0.9989258861439313,
+              "recall": 0.9489795918367347
+            },
+            "swap": {
+              "docs": 420,
+              "exact": 354,
+              "dirty": 420,
+              "fixed": 354,
+              "changes": 354,
+              "precision": 1.0,
+              "recall": 0.8428571428571429
+            }
+          }
+        },
+        "max_recall": {
+          "dirty": 3077,
+          "fixed": 2910,
+          "changes": 2936,
+          "false_clean_tokens": 17,
+          "controls": 2100,
+          "control_damage": 8,
+          "dirty_docs": 2100,
+          "dirty_exact": 1926,
+          "total_docs": 4200,
+          "exact": 4018,
+          "recall": 0.945726356841079,
+          "precision": 0.9911444141689373,
+          "control_rate": 0.0038095238095238095,
+          "exact_dirty": 0.9171428571428571,
+          "by": {
+            "both": {
+              "docs": 420,
+              "exact": 357,
+              "dirty": 837,
+              "fixed": 774,
+              "changes": 777,
+              "precision": 0.9961389961389961,
+              "recall": 0.9247311827956989
+            },
+            "clean": {
+              "docs": 2100,
+              "exact": 2092,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 8,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "layout": {
+              "docs": 420,
+              "exact": 400,
+              "dirty": 420,
+              "fixed": 401,
+              "changes": 403,
+              "precision": 0.9950372208436724,
+              "recall": 0.9547619047619048
+            },
+            "layoutswap": {
+              "docs": 420,
+              "exact": 396,
+              "dirty": 420,
+              "fixed": 397,
+              "changes": 402,
+              "precision": 0.9875621890547264,
+              "recall": 0.9452380952380952
+            },
+            "run": {
+              "docs": 420,
+              "exact": 396,
+              "dirty": 980,
+              "fixed": 959,
+              "changes": 965,
+              "precision": 0.9937823834196892,
+              "recall": 0.9785714285714285
+            },
+            "swap": {
+              "docs": 420,
+              "exact": 377,
+              "dirty": 420,
+              "fixed": 379,
+              "changes": 381,
+              "precision": 0.994750656167979,
+              "recall": 0.9023809523809524
+            }
+          }
+        }
+      },
+      "b": {
+        "balanced": {
+          "dirty": 3077,
+          "fixed": 3055,
+          "changes": 3070,
+          "false_clean_tokens": 6,
+          "controls": 2100,
+          "control_damage": 3,
+          "dirty_docs": 2100,
+          "dirty_exact": 2076,
+          "total_docs": 4200,
+          "exact": 4173,
+          "recall": 0.9928501787455314,
+          "precision": 0.995114006514658,
+          "control_rate": 0.0014285714285714286,
+          "exact_dirty": 0.9885714285714285,
+          "by": {
+            "both": {
+              "docs": 420,
+              "exact": 412,
+              "dirty": 837,
+              "fixed": 830,
+              "changes": 833,
+              "precision": 0.9963985594237695,
+              "recall": 0.991636798088411
+            },
+            "clean": {
+              "docs": 2100,
+              "exact": 2097,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 3,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "layout": {
+              "docs": 420,
+              "exact": 418,
+              "dirty": 420,
+              "fixed": 418,
+              "changes": 419,
+              "precision": 0.9976133651551312,
+              "recall": 0.9952380952380953
+            },
+            "layoutswap": {
+              "docs": 420,
+              "exact": 411,
+              "dirty": 420,
+              "fixed": 412,
+              "changes": 417,
+              "precision": 0.988009592326139,
+              "recall": 0.9809523809523809
+            },
+            "run": {
+              "docs": 420,
+              "exact": 417,
+              "dirty": 980,
+              "fixed": 976,
+              "changes": 978,
+              "precision": 0.9979550102249489,
+              "recall": 0.9959183673469387
+            },
+            "swap": {
+              "docs": 420,
+              "exact": 418,
+              "dirty": 420,
+              "fixed": 419,
+              "changes": 420,
+              "precision": 0.9976190476190476,
+              "recall": 0.9976190476190476
+            }
+          }
+        },
+        "conservative": {
+          "dirty": 3077,
+          "fixed": 2890,
+          "changes": 2890,
+          "false_clean_tokens": 0,
+          "controls": 2100,
+          "control_damage": 0,
+          "dirty_docs": 2100,
+          "dirty_exact": 1916,
+          "total_docs": 4200,
+          "exact": 4016,
+          "recall": 0.9392265193370166,
+          "precision": 1.0,
+          "control_rate": 0.0,
+          "exact_dirty": 0.9123809523809524,
+          "by": {
+            "both": {
+              "docs": 420,
+              "exact": 382,
+              "dirty": 837,
+              "fixed": 798,
+              "changes": 798,
+              "precision": 1.0,
+              "recall": 0.953405017921147
+            },
+            "clean": {
+              "docs": 2100,
+              "exact": 2100,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "layout": {
+              "docs": 420,
+              "exact": 406,
+              "dirty": 420,
+              "fixed": 406,
+              "changes": 406,
+              "precision": 1.0,
+              "recall": 0.9666666666666667
+            },
+            "layoutswap": {
+              "docs": 420,
+              "exact": 346,
+              "dirty": 420,
+              "fixed": 346,
+              "changes": 346,
+              "precision": 1.0,
+              "recall": 0.8238095238095238
+            },
+            "run": {
+              "docs": 420,
+              "exact": 389,
+              "dirty": 980,
+              "fixed": 947,
+              "changes": 947,
+              "precision": 1.0,
+              "recall": 0.9663265306122449
+            },
+            "swap": {
+              "docs": 420,
+              "exact": 393,
+              "dirty": 420,
+              "fixed": 393,
+              "changes": 393,
+              "precision": 1.0,
+              "recall": 0.9357142857142857
+            }
+          }
+        },
+        "max_recall": {
+          "dirty": 3077,
+          "fixed": 3058,
+          "changes": 3084,
+          "false_clean_tokens": 17,
+          "controls": 2100,
+          "control_damage": 8,
+          "dirty_docs": 2100,
+          "dirty_exact": 2073,
+          "total_docs": 4200,
+          "exact": 4165,
+          "recall": 0.9938251543711407,
+          "precision": 0.9915693904020753,
+          "control_rate": 0.0038095238095238095,
+          "exact_dirty": 0.9871428571428571,
+          "by": {
+            "both": {
+              "docs": 420,
+              "exact": 412,
+              "dirty": 837,
+              "fixed": 831,
+              "changes": 835,
+              "precision": 0.9952095808383233,
+              "recall": 0.992831541218638
+            },
+            "clean": {
+              "docs": 2100,
+              "exact": 2092,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 8,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "layout": {
+              "docs": 420,
+              "exact": 419,
+              "dirty": 420,
+              "fixed": 419,
+              "changes": 420,
+              "precision": 0.9976190476190476,
+              "recall": 0.9976190476190476
+            },
+            "layoutswap": {
+              "docs": 420,
+              "exact": 411,
+              "dirty": 420,
+              "fixed": 412,
+              "changes": 417,
+              "precision": 0.988009592326139,
+              "recall": 0.9809523809523809
+            },
+            "run": {
+              "docs": 420,
+              "exact": 413,
+              "dirty": 980,
+              "fixed": 976,
+              "changes": 982,
+              "precision": 0.9938900203665988,
+              "recall": 0.9959183673469387
+            },
+            "swap": {
+              "docs": 420,
+              "exact": 418,
+              "dirty": 420,
+              "fixed": 420,
+              "changes": 422,
+              "precision": 0.995260663507109,
+              "recall": 1.0
+            }
+          }
+        }
+      },
+      "v3": {
+        "safe3": {
+          "dirty": 3077,
+          "fixed": 2185,
+          "changes": 2311,
+          "false_clean_tokens": 9,
+          "controls": 2100,
+          "control_damage": 5,
+          "dirty_docs": 2100,
+          "dirty_exact": 1237,
+          "total_docs": 4200,
+          "exact": 3332,
+          "recall": 0.710107247318817,
+          "precision": 0.945478147987884,
+          "control_rate": 0.002380952380952381,
+          "exact_dirty": 0.589047619047619,
+          "by": {
+            "both": {
+              "docs": 420,
+              "exact": 247,
+              "dirty": 837,
+              "fixed": 646,
+              "changes": 653,
+              "precision": 0.9892802450229708,
+              "recall": 0.7718040621266428
+            },
+            "clean": {
+              "docs": 2100,
+              "exact": 2095,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 5,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "layout": {
+              "docs": 420,
+              "exact": 359,
+              "dirty": 420,
+              "fixed": 360,
+              "changes": 365,
+              "precision": 0.9863013698630136,
+              "recall": 0.8571428571428571
+            },
+            "layoutswap": {
+              "docs": 420,
+              "exact": 0,
+              "dirty": 420,
+              "fixed": 0,
+              "changes": 103,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "run": {
+              "docs": 420,
+              "exact": 323,
+              "dirty": 980,
+              "fixed": 871,
+              "changes": 875,
+              "precision": 0.9954285714285714,
+              "recall": 0.8887755102040816
+            },
+            "swap": {
+              "docs": 420,
+              "exact": 308,
+              "dirty": 420,
+              "fixed": 308,
+              "changes": 310,
+              "precision": 0.9935483870967742,
+              "recall": 0.7333333333333333
+            }
+          }
+        },
+        "max3": {
+          "dirty": 3077,
+          "fixed": 2247,
+          "changes": 2422,
+          "false_clean_tokens": 57,
+          "controls": 2100,
+          "control_damage": 33,
+          "dirty_docs": 2100,
+          "dirty_exact": 1285,
+          "total_docs": 4200,
+          "exact": 3352,
+          "recall": 0.7302567435814105,
+          "precision": 0.9277456647398844,
+          "control_rate": 0.015714285714285715,
+          "exact_dirty": 0.611904761904762,
+          "by": {
+            "both": {
+              "docs": 420,
+              "exact": 276,
+              "dirty": 837,
+              "fixed": 683,
+              "changes": 696,
+              "precision": 0.9813218390804598,
+              "recall": 0.8160095579450418
+            },
+            "clean": {
+              "docs": 2100,
+              "exact": 2067,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 33,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "layout": {
+              "docs": 420,
+              "exact": 356,
+              "dirty": 420,
+              "fixed": 360,
+              "changes": 368,
+              "precision": 0.9782608695652174,
+              "recall": 0.8571428571428571
+            },
+            "layoutswap": {
+              "docs": 420,
+              "exact": 0,
+              "dirty": 420,
+              "fixed": 0,
+              "changes": 109,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "run": {
+              "docs": 420,
+              "exact": 322,
+              "dirty": 980,
+              "fixed": 871,
+              "changes": 878,
+              "precision": 0.9920273348519362,
+              "recall": 0.8887755102040816
+            },
+            "swap": {
+              "docs": 420,
+              "exact": 331,
+              "dirty": 420,
+              "fixed": 333,
+              "changes": 338,
+              "precision": 0.985207100591716,
+              "recall": 0.7928571428571428
+            }
+          }
+        },
+        "oracle": {
+          "dirty": 3077,
+          "available": 3072,
+          "unavailable_by_kind": {
+            "both": 3,
+            "run": 2
+          }
+        }
+      },
+      "a_oracle": {
+        "dirty": 3077,
+        "available": 2924,
+        "unavailable_by_kind": {
+          "both": 60,
+          "layoutswap": 16,
+          "swap": 41,
+          "run": 18,
+          "layout": 18
+        }
+      }
+    },
+    "syn_final": {
+      "a": {
+        "balanced": {
+          "dirty": 3122,
+          "fixed": 2926,
+          "changes": 2936,
+          "false_clean_tokens": 1,
+          "controls": 2100,
+          "control_damage": 1,
+          "dirty_docs": 2100,
+          "dirty_exact": 1910,
+          "total_docs": 4200,
+          "exact": 4009,
+          "recall": 0.9372197309417041,
+          "precision": 0.9965940054495913,
+          "control_rate": 0.0004761904761904762,
+          "exact_dirty": 0.9095238095238095,
+          "by": {
+            "both": {
+              "docs": 420,
+              "exact": 351,
+              "dirty": 840,
+              "fixed": 768,
+              "changes": 770,
+              "precision": 0.9974025974025974,
+              "recall": 0.9142857142857143
+            },
+            "clean": {
+              "docs": 2100,
+              "exact": 2099,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 1,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "layout": {
+              "docs": 420,
+              "exact": 402,
+              "dirty": 420,
+              "fixed": 402,
+              "changes": 403,
+              "precision": 0.9975186104218362,
+              "recall": 0.9571428571428572
+            },
+            "layoutswap": {
+              "docs": 420,
+              "exact": 390,
+              "dirty": 420,
+              "fixed": 390,
+              "changes": 393,
+              "precision": 0.9923664122137404,
+              "recall": 0.9285714285714286
+            },
+            "run": {
+              "docs": 420,
+              "exact": 388,
+              "dirty": 1022,
+              "fixed": 987,
+              "changes": 990,
+              "precision": 0.996969696969697,
+              "recall": 0.9657534246575342
+            },
+            "swap": {
+              "docs": 420,
+              "exact": 379,
+              "dirty": 420,
+              "fixed": 379,
+              "changes": 379,
+              "precision": 1.0,
+              "recall": 0.9023809523809524
+            }
+          }
+        },
+        "conservative": {
+          "dirty": 3122,
+          "fixed": 2756,
+          "changes": 2760,
+          "false_clean_tokens": 0,
+          "controls": 2100,
+          "control_damage": 0,
+          "dirty_docs": 2100,
+          "dirty_exact": 1751,
+          "total_docs": 4200,
+          "exact": 3851,
+          "recall": 0.8827674567584881,
+          "precision": 0.9985507246376811,
+          "control_rate": 0.0,
+          "exact_dirty": 0.8338095238095238,
+          "by": {
+            "both": {
+              "docs": 420,
+              "exact": 316,
+              "dirty": 840,
+              "fixed": 723,
+              "changes": 724,
+              "precision": 0.9986187845303868,
+              "recall": 0.8607142857142858
+            },
+            "clean": {
+              "docs": 2100,
+              "exact": 2100,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "layout": {
+              "docs": 420,
+              "exact": 387,
+              "dirty": 420,
+              "fixed": 387,
+              "changes": 387,
+              "precision": 1.0,
+              "recall": 0.9214285714285714
+            },
+            "layoutswap": {
+              "docs": 420,
+              "exact": 330,
+              "dirty": 420,
+              "fixed": 330,
+              "changes": 332,
+              "precision": 0.9939759036144579,
+              "recall": 0.7857142857142857
+            },
+            "run": {
+              "docs": 420,
+              "exact": 362,
+              "dirty": 1022,
+              "fixed": 960,
+              "changes": 961,
+              "precision": 0.9989594172736732,
+              "recall": 0.9393346379647749
+            },
+            "swap": {
+              "docs": 420,
+              "exact": 356,
+              "dirty": 420,
+              "fixed": 356,
+              "changes": 356,
+              "precision": 1.0,
+              "recall": 0.8476190476190476
+            }
+          }
+        },
+        "max_recall": {
+          "dirty": 3122,
+          "fixed": 2928,
+          "changes": 2952,
+          "false_clean_tokens": 15,
+          "controls": 2100,
+          "control_damage": 9,
+          "dirty_docs": 2100,
+          "dirty_exact": 1906,
+          "total_docs": 4200,
+          "exact": 3997,
+          "recall": 0.9378603459320948,
+          "precision": 0.991869918699187,
+          "control_rate": 0.004285714285714286,
+          "exact_dirty": 0.9076190476190477,
+          "by": {
+            "both": {
+              "docs": 420,
+              "exact": 353,
+              "dirty": 840,
+              "fixed": 770,
+              "changes": 772,
+              "precision": 0.9974093264248705,
+              "recall": 0.9166666666666666
+            },
+            "clean": {
+              "docs": 2100,
+              "exact": 2091,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 9,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "layout": {
+              "docs": 420,
+              "exact": 401,
+              "dirty": 420,
+              "fixed": 402,
+              "changes": 404,
+              "precision": 0.995049504950495,
+              "recall": 0.9571428571428572
+            },
+            "layoutswap": {
+              "docs": 420,
+              "exact": 390,
+              "dirty": 420,
+              "fixed": 390,
+              "changes": 393,
+              "precision": 0.9923664122137404,
+              "recall": 0.9285714285714286
+            },
+            "run": {
+              "docs": 420,
+              "exact": 386,
+              "dirty": 1022,
+              "fixed": 987,
+              "changes": 992,
+              "precision": 0.9949596774193549,
+              "recall": 0.9657534246575342
+            },
+            "swap": {
+              "docs": 420,
+              "exact": 376,
+              "dirty": 420,
+              "fixed": 379,
+              "changes": 382,
+              "precision": 0.9921465968586387,
+              "recall": 0.9023809523809524
+            }
+          }
+        }
+      },
+      "b": {
+        "balanced": {
+          "dirty": 3122,
+          "fixed": 3107,
+          "changes": 3119,
+          "false_clean_tokens": 3,
+          "controls": 2100,
+          "control_damage": 2,
+          "dirty_docs": 2100,
+          "dirty_exact": 2084,
+          "total_docs": 4200,
+          "exact": 4182,
+          "recall": 0.9951953875720692,
+          "precision": 0.9961526130169926,
+          "control_rate": 0.0009523809523809524,
+          "exact_dirty": 0.9923809523809524,
+          "by": {
+            "both": {
+              "docs": 420,
+              "exact": 415,
+              "dirty": 840,
+              "fixed": 835,
+              "changes": 837,
+              "precision": 0.997610513739546,
+              "recall": 0.9940476190476191
+            },
+            "clean": {
+              "docs": 2100,
+              "exact": 2098,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 2,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "layout": {
+              "docs": 420,
+              "exact": 419,
+              "dirty": 420,
+              "fixed": 419,
+              "changes": 420,
+              "precision": 0.9976190476190476,
+              "recall": 0.9976190476190476
+            },
+            "layoutswap": {
+              "docs": 420,
+              "exact": 415,
+              "dirty": 420,
+              "fixed": 415,
+              "changes": 418,
+              "precision": 0.992822966507177,
+              "recall": 0.9880952380952381
+            },
+            "run": {
+              "docs": 420,
+              "exact": 415,
+              "dirty": 1022,
+              "fixed": 1018,
+              "changes": 1022,
+              "precision": 0.9960861056751468,
+              "recall": 0.9960861056751468
+            },
+            "swap": {
+              "docs": 420,
+              "exact": 420,
+              "dirty": 420,
+              "fixed": 420,
+              "changes": 420,
+              "precision": 1.0,
+              "recall": 1.0
+            }
+          }
+        },
+        "conservative": {
+          "dirty": 3122,
+          "fixed": 2938,
+          "changes": 2940,
+          "false_clean_tokens": 0,
+          "controls": 2100,
+          "control_damage": 0,
+          "dirty_docs": 2100,
+          "dirty_exact": 1919,
+          "total_docs": 4200,
+          "exact": 4019,
+          "recall": 0.9410634208840487,
+          "precision": 0.9993197278911564,
+          "control_rate": 0.0,
+          "exact_dirty": 0.9138095238095238,
+          "by": {
+            "both": {
+              "docs": 420,
+              "exact": 367,
+              "dirty": 840,
+              "fixed": 785,
+              "changes": 786,
+              "precision": 0.9987277353689568,
+              "recall": 0.9345238095238095
+            },
+            "clean": {
+              "docs": 2100,
+              "exact": 2100,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "layout": {
+              "docs": 420,
+              "exact": 407,
+              "dirty": 420,
+              "fixed": 407,
+              "changes": 407,
+              "precision": 1.0,
+              "recall": 0.969047619047619
+            },
+            "layoutswap": {
+              "docs": 420,
+              "exact": 358,
+              "dirty": 420,
+              "fixed": 358,
+              "changes": 359,
+              "precision": 0.9972144846796658,
+              "recall": 0.8523809523809524
+            },
+            "run": {
+              "docs": 420,
+              "exact": 391,
+              "dirty": 1022,
+              "fixed": 992,
+              "changes": 992,
+              "precision": 1.0,
+              "recall": 0.9706457925636007
+            },
+            "swap": {
+              "docs": 420,
+              "exact": 396,
+              "dirty": 420,
+              "fixed": 396,
+              "changes": 396,
+              "precision": 1.0,
+              "recall": 0.9428571428571428
+            }
+          }
+        },
+        "max_recall": {
+          "dirty": 3122,
+          "fixed": 3108,
+          "changes": 3136,
+          "false_clean_tokens": 19,
+          "controls": 2100,
+          "control_damage": 10,
+          "dirty_docs": 2100,
+          "dirty_exact": 2079,
+          "total_docs": 4200,
+          "exact": 4169,
+          "recall": 0.9955156950672646,
+          "precision": 0.9910714285714286,
+          "control_rate": 0.004761904761904762,
+          "exact_dirty": 0.99,
+          "by": {
+            "both": {
+              "docs": 420,
+              "exact": 415,
+              "dirty": 840,
+              "fixed": 836,
+              "changes": 839,
+              "precision": 0.9964243146603099,
+              "recall": 0.9952380952380953
+            },
+            "clean": {
+              "docs": 2100,
+              "exact": 2090,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 11,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "layout": {
+              "docs": 420,
+              "exact": 418,
+              "dirty": 420,
+              "fixed": 419,
+              "changes": 422,
+              "precision": 0.9928909952606635,
+              "recall": 0.9976190476190476
+            },
+            "layoutswap": {
+              "docs": 420,
+              "exact": 415,
+              "dirty": 420,
+              "fixed": 415,
+              "changes": 418,
+              "precision": 0.992822966507177,
+              "recall": 0.9880952380952381
+            },
+            "run": {
+              "docs": 420,
+              "exact": 413,
+              "dirty": 1022,
+              "fixed": 1018,
+              "changes": 1024,
+              "precision": 0.994140625,
+              "recall": 0.9960861056751468
+            },
+            "swap": {
+              "docs": 420,
+              "exact": 418,
+              "dirty": 420,
+              "fixed": 420,
+              "changes": 422,
+              "precision": 0.995260663507109,
+              "recall": 1.0
+            }
+          }
+        }
+      },
+      "v3": {
+        "safe3": {
+          "dirty": 3122,
+          "fixed": 2228,
+          "changes": 2364,
+          "false_clean_tokens": 15,
+          "controls": 2100,
+          "control_damage": 8,
+          "dirty_docs": 2100,
+          "dirty_exact": 1237,
+          "total_docs": 4200,
+          "exact": 3329,
+          "recall": 0.7136450992953235,
+          "precision": 0.9424703891708968,
+          "control_rate": 0.0038095238095238095,
+          "exact_dirty": 0.589047619047619,
+          "by": {
+            "both": {
+              "docs": 420,
+              "exact": 257,
+              "dirty": 840,
+              "fixed": 652,
+              "changes": 664,
+              "precision": 0.9819277108433735,
+              "recall": 0.7761904761904762
+            },
+            "clean": {
+              "docs": 2100,
+              "exact": 2092,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 8,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "layout": {
+              "docs": 420,
+              "exact": 362,
+              "dirty": 420,
+              "fixed": 362,
+              "changes": 365,
+              "precision": 0.9917808219178083,
+              "recall": 0.861904761904762
+            },
+            "layoutswap": {
+              "docs": 420,
+              "exact": 0,
+              "dirty": 420,
+              "fixed": 0,
+              "changes": 107,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "run": {
+              "docs": 420,
+              "exact": 319,
+              "dirty": 1022,
+              "fixed": 913,
+              "changes": 916,
+              "precision": 0.9967248908296943,
+              "recall": 0.8933463796477495
+            },
+            "swap": {
+              "docs": 420,
+              "exact": 299,
+              "dirty": 420,
+              "fixed": 301,
+              "changes": 304,
+              "precision": 0.9901315789473685,
+              "recall": 0.7166666666666667
+            }
+          }
+        },
+        "max3": {
+          "dirty": 3122,
+          "fixed": 2287,
+          "changes": 2452,
+          "false_clean_tokens": 41,
+          "controls": 2100,
+          "control_damage": 23,
+          "dirty_docs": 2100,
+          "dirty_exact": 1280,
+          "total_docs": 4200,
+          "exact": 3357,
+          "recall": 0.7325432415118514,
+          "precision": 0.9327079934747146,
+          "control_rate": 0.010952380952380953,
+          "exact_dirty": 0.6095238095238096,
+          "by": {
+            "both": {
+              "docs": 420,
+              "exact": 281,
+              "dirty": 840,
+              "fixed": 683,
+              "changes": 696,
+              "precision": 0.9813218390804598,
+              "recall": 0.8130952380952381
+            },
+            "clean": {
+              "docs": 2100,
+              "exact": 2077,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 23,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "layout": {
+              "docs": 420,
+              "exact": 358,
+              "dirty": 420,
+              "fixed": 362,
+              "changes": 369,
+              "precision": 0.981029810298103,
+              "recall": 0.861904761904762
+            },
+            "layoutswap": {
+              "docs": 420,
+              "exact": 0,
+              "dirty": 420,
+              "fixed": 0,
+              "changes": 110,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "run": {
+              "docs": 420,
+              "exact": 316,
+              "dirty": 1022,
+              "fixed": 913,
+              "changes": 920,
+              "precision": 0.9923913043478261,
+              "recall": 0.8933463796477495
+            },
+            "swap": {
+              "docs": 420,
+              "exact": 325,
+              "dirty": 420,
+              "fixed": 329,
+              "changes": 334,
+              "precision": 0.9850299401197605,
+              "recall": 0.7833333333333333
+            }
+          }
+        },
+        "oracle": {
+          "dirty": 3122,
+          "available": 3122,
+          "unavailable_by_kind": {}
+        }
+      },
+      "a_oracle": {
+        "dirty": 3122,
+        "available": 2943,
+        "unavailable_by_kind": {
+          "layoutswap": 25,
+          "run": 30,
+          "both": 66,
+          "swap": 41,
+          "layout": 17
+        }
+      }
+    },
+    "gh_test": {
+      "a": {
+        "balanced": {
+          "dirty": 20,
+          "fixed": 15,
+          "changes": 15,
+          "false_clean_tokens": 0,
+          "controls": 20,
+          "control_damage": 0,
+          "dirty_docs": 20,
+          "dirty_exact": 15,
+          "total_docs": 40,
+          "exact": 35,
+          "recall": 0.75,
+          "precision": 1.0,
+          "control_rate": 0.0,
+          "exact_dirty": 0.75,
+          "by": {
+            "clean": {
+              "docs": 20,
+              "exact": 20,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "natural_swap": {
+              "docs": 20,
+              "exact": 15,
+              "dirty": 20,
+              "fixed": 15,
+              "changes": 15,
+              "precision": 1.0,
+              "recall": 0.75
+            }
+          }
+        },
+        "conservative": {
+          "dirty": 20,
+          "fixed": 15,
+          "changes": 15,
+          "false_clean_tokens": 0,
+          "controls": 20,
+          "control_damage": 0,
+          "dirty_docs": 20,
+          "dirty_exact": 15,
+          "total_docs": 40,
+          "exact": 35,
+          "recall": 0.75,
+          "precision": 1.0,
+          "control_rate": 0.0,
+          "exact_dirty": 0.75,
+          "by": {
+            "clean": {
+              "docs": 20,
+              "exact": 20,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "natural_swap": {
+              "docs": 20,
+              "exact": 15,
+              "dirty": 20,
+              "fixed": 15,
+              "changes": 15,
+              "precision": 1.0,
+              "recall": 0.75
+            }
+          }
+        },
+        "max_recall": {
+          "dirty": 20,
+          "fixed": 17,
+          "changes": 17,
+          "false_clean_tokens": 0,
+          "controls": 20,
+          "control_damage": 0,
+          "dirty_docs": 20,
+          "dirty_exact": 17,
+          "total_docs": 40,
+          "exact": 37,
+          "recall": 0.85,
+          "precision": 1.0,
+          "control_rate": 0.0,
+          "exact_dirty": 0.85,
+          "by": {
+            "clean": {
+              "docs": 20,
+              "exact": 20,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "natural_swap": {
+              "docs": 20,
+              "exact": 17,
+              "dirty": 20,
+              "fixed": 17,
+              "changes": 17,
+              "precision": 1.0,
+              "recall": 0.85
+            }
+          }
+        }
+      },
+      "b": {
+        "balanced": {
+          "dirty": 20,
+          "fixed": 16,
+          "changes": 18,
+          "false_clean_tokens": 2,
+          "controls": 20,
+          "control_damage": 1,
+          "dirty_docs": 20,
+          "dirty_exact": 15,
+          "total_docs": 40,
+          "exact": 34,
+          "recall": 0.8,
+          "precision": 0.8888888888888888,
+          "control_rate": 0.05,
+          "exact_dirty": 0.75,
+          "by": {
+            "clean": {
+              "docs": 20,
+              "exact": 19,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 1,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "natural_swap": {
+              "docs": 20,
+              "exact": 15,
+              "dirty": 20,
+              "fixed": 16,
+              "changes": 17,
+              "precision": 0.9411764705882353,
+              "recall": 0.8
+            }
+          }
+        },
+        "conservative": {
+          "dirty": 20,
+          "fixed": 15,
+          "changes": 15,
+          "false_clean_tokens": 0,
+          "controls": 20,
+          "control_damage": 0,
+          "dirty_docs": 20,
+          "dirty_exact": 15,
+          "total_docs": 40,
+          "exact": 35,
+          "recall": 0.75,
+          "precision": 1.0,
+          "control_rate": 0.0,
+          "exact_dirty": 0.75,
+          "by": {
+            "clean": {
+              "docs": 20,
+              "exact": 20,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "natural_swap": {
+              "docs": 20,
+              "exact": 15,
+              "dirty": 20,
+              "fixed": 15,
+              "changes": 15,
+              "precision": 1.0,
+              "recall": 0.75
+            }
+          }
+        },
+        "max_recall": {
+          "dirty": 20,
+          "fixed": 17,
+          "changes": 21,
+          "false_clean_tokens": 4,
+          "controls": 20,
+          "control_damage": 2,
+          "dirty_docs": 20,
+          "dirty_exact": 15,
+          "total_docs": 40,
+          "exact": 33,
+          "recall": 0.85,
+          "precision": 0.8095238095238095,
+          "control_rate": 0.1,
+          "exact_dirty": 0.75,
+          "by": {
+            "clean": {
+              "docs": 20,
+              "exact": 18,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 2,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "natural_swap": {
+              "docs": 20,
+              "exact": 15,
+              "dirty": 20,
+              "fixed": 17,
+              "changes": 19,
+              "precision": 0.8947368421052632,
+              "recall": 0.85
+            }
+          }
+        }
+      },
+      "v3": {
+        "safe3": {
+          "dirty": 20,
+          "fixed": 17,
+          "changes": 17,
+          "false_clean_tokens": 0,
+          "controls": 20,
+          "control_damage": 0,
+          "dirty_docs": 20,
+          "dirty_exact": 17,
+          "total_docs": 40,
+          "exact": 37,
+          "recall": 0.85,
+          "precision": 1.0,
+          "control_rate": 0.0,
+          "exact_dirty": 0.85,
+          "by": {
+            "clean": {
+              "docs": 20,
+              "exact": 20,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "natural_swap": {
+              "docs": 20,
+              "exact": 17,
+              "dirty": 20,
+              "fixed": 17,
+              "changes": 17,
+              "precision": 1.0,
+              "recall": 0.85
+            }
+          }
+        },
+        "max3": {
+          "dirty": 20,
+          "fixed": 17,
+          "changes": 17,
+          "false_clean_tokens": 0,
+          "controls": 20,
+          "control_damage": 0,
+          "dirty_docs": 20,
+          "dirty_exact": 17,
+          "total_docs": 40,
+          "exact": 37,
+          "recall": 0.85,
+          "precision": 1.0,
+          "control_rate": 0.0,
+          "exact_dirty": 0.85,
+          "by": {
+            "clean": {
+              "docs": 20,
+              "exact": 20,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "natural_swap": {
+              "docs": 20,
+              "exact": 17,
+              "dirty": 20,
+              "fixed": 17,
+              "changes": 17,
+              "precision": 1.0,
+              "recall": 0.85
+            }
+          }
+        },
+        "oracle": {
+          "dirty": 20,
+          "available": 18,
+          "unavailable_by_kind": {
+            "natural_swap": 2
+          }
+        }
+      },
+      "a_oracle": {
+        "dirty": 20,
+        "available": 18,
+        "unavailable_by_kind": {
+          "natural_swap": 2
+        }
+      }
+    },
+    "mobile_test": {
+      "a": {
+        "balanced": {
+          "dirty": 158,
+          "fixed": 134,
+          "changes": 140,
+          "false_clean_tokens": 1,
+          "controls": 158,
+          "control_damage": 1,
+          "dirty_docs": 158,
+          "dirty_exact": 134,
+          "total_docs": 316,
+          "exact": 291,
+          "recall": 0.8481012658227848,
+          "precision": 0.9571428571428572,
+          "control_rate": 0.006329113924050633,
+          "exact_dirty": 0.8481012658227848,
+          "by": {
+            "clean": {
+              "docs": 158,
+              "exact": 157,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 1,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "natural_swap": {
+              "docs": 158,
+              "exact": 134,
+              "dirty": 158,
+              "fixed": 134,
+              "changes": 139,
+              "precision": 0.9640287769784173,
+              "recall": 0.8481012658227848
+            }
+          }
+        },
+        "conservative": {
+          "dirty": 158,
+          "fixed": 112,
+          "changes": 114,
+          "false_clean_tokens": 0,
+          "controls": 158,
+          "control_damage": 0,
+          "dirty_docs": 158,
+          "dirty_exact": 112,
+          "total_docs": 316,
+          "exact": 270,
+          "recall": 0.7088607594936709,
+          "precision": 0.9824561403508771,
+          "control_rate": 0.0,
+          "exact_dirty": 0.7088607594936709,
+          "by": {
+            "clean": {
+              "docs": 158,
+              "exact": 158,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "natural_swap": {
+              "docs": 158,
+              "exact": 112,
+              "dirty": 158,
+              "fixed": 112,
+              "changes": 114,
+              "precision": 0.9824561403508771,
+              "recall": 0.7088607594936709
+            }
+          }
+        },
+        "max_recall": {
+          "dirty": 158,
+          "fixed": 138,
+          "changes": 165,
+          "false_clean_tokens": 15,
+          "controls": 158,
+          "control_damage": 9,
+          "dirty_docs": 158,
+          "dirty_exact": 132,
+          "total_docs": 316,
+          "exact": 281,
+          "recall": 0.8734177215189873,
+          "precision": 0.8363636363636363,
+          "control_rate": 0.056962025316455694,
+          "exact_dirty": 0.8354430379746836,
+          "by": {
+            "clean": {
+              "docs": 158,
+              "exact": 149,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 9,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "natural_swap": {
+              "docs": 158,
+              "exact": 132,
+              "dirty": 158,
+              "fixed": 138,
+              "changes": 156,
+              "precision": 0.8846153846153846,
+              "recall": 0.8734177215189873
+            }
+          }
+        }
+      },
+      "b": {
+        "balanced": {
+          "dirty": 158,
+          "fixed": 133,
+          "changes": 140,
+          "false_clean_tokens": 1,
+          "controls": 158,
+          "control_damage": 1,
+          "dirty_docs": 158,
+          "dirty_exact": 133,
+          "total_docs": 316,
+          "exact": 290,
+          "recall": 0.8417721518987342,
+          "precision": 0.95,
+          "control_rate": 0.006329113924050633,
+          "exact_dirty": 0.8417721518987342,
+          "by": {
+            "clean": {
+              "docs": 158,
+              "exact": 157,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 1,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "natural_swap": {
+              "docs": 158,
+              "exact": 133,
+              "dirty": 158,
+              "fixed": 133,
+              "changes": 139,
+              "precision": 0.9568345323741008,
+              "recall": 0.8417721518987342
+            }
+          }
+        },
+        "conservative": {
+          "dirty": 158,
+          "fixed": 111,
+          "changes": 113,
+          "false_clean_tokens": 0,
+          "controls": 158,
+          "control_damage": 0,
+          "dirty_docs": 158,
+          "dirty_exact": 111,
+          "total_docs": 316,
+          "exact": 269,
+          "recall": 0.7025316455696202,
+          "precision": 0.9823008849557522,
+          "control_rate": 0.0,
+          "exact_dirty": 0.7025316455696202,
+          "by": {
+            "clean": {
+              "docs": 158,
+              "exact": 158,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "natural_swap": {
+              "docs": 158,
+              "exact": 111,
+              "dirty": 158,
+              "fixed": 111,
+              "changes": 113,
+              "precision": 0.9823008849557522,
+              "recall": 0.7025316455696202
+            }
+          }
+        },
+        "max_recall": {
+          "dirty": 158,
+          "fixed": 138,
+          "changes": 153,
+          "false_clean_tokens": 3,
+          "controls": 158,
+          "control_damage": 2,
+          "dirty_docs": 158,
+          "dirty_exact": 137,
+          "total_docs": 316,
+          "exact": 293,
+          "recall": 0.8734177215189873,
+          "precision": 0.9019607843137255,
+          "control_rate": 0.012658227848101266,
+          "exact_dirty": 0.8670886075949367,
+          "by": {
+            "clean": {
+              "docs": 158,
+              "exact": 156,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 2,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "natural_swap": {
+              "docs": 158,
+              "exact": 137,
+              "dirty": 158,
+              "fixed": 138,
+              "changes": 151,
+              "precision": 0.9139072847682119,
+              "recall": 0.8734177215189873
+            }
+          }
+        }
+      },
+      "v3": {
+        "safe3": {
+          "dirty": 158,
+          "fixed": 118,
+          "changes": 129,
+          "false_clean_tokens": 0,
+          "controls": 158,
+          "control_damage": 0,
+          "dirty_docs": 158,
+          "dirty_exact": 118,
+          "total_docs": 316,
+          "exact": 276,
+          "recall": 0.7468354430379747,
+          "precision": 0.9147286821705426,
+          "control_rate": 0.0,
+          "exact_dirty": 0.7468354430379747,
+          "by": {
+            "clean": {
+              "docs": 158,
+              "exact": 158,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "natural_swap": {
+              "docs": 158,
+              "exact": 118,
+              "dirty": 158,
+              "fixed": 118,
+              "changes": 129,
+              "precision": 0.9147286821705426,
+              "recall": 0.7468354430379747
+            }
+          }
+        },
+        "max3": {
+          "dirty": 158,
+          "fixed": 135,
+          "changes": 158,
+          "false_clean_tokens": 11,
+          "controls": 158,
+          "control_damage": 7,
+          "dirty_docs": 158,
+          "dirty_exact": 131,
+          "total_docs": 316,
+          "exact": 282,
+          "recall": 0.8544303797468354,
+          "precision": 0.8544303797468354,
+          "control_rate": 0.04430379746835443,
+          "exact_dirty": 0.8291139240506329,
+          "by": {
+            "clean": {
+              "docs": 158,
+              "exact": 151,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 7,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "natural_swap": {
+              "docs": 158,
+              "exact": 131,
+              "dirty": 158,
+              "fixed": 135,
+              "changes": 151,
+              "precision": 0.8940397350993378,
+              "recall": 0.8544303797468354
+            }
+          }
+        },
+        "oracle": {
+          "dirty": 158,
+          "available": 143,
+          "unavailable_by_kind": {
+            "natural_swap": 15
+          }
+        }
+      },
+      "a_oracle": {
+        "dirty": 158,
+        "available": 143,
+        "unavailable_by_kind": {
+          "natural_swap": 15
+        }
+      }
+    },
+    "gh_clean": {
+      "a": {
+        "balanced": {
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 13,
+          "false_clean_tokens": 13,
+          "controls": 400,
+          "control_damage": 10,
+          "dirty_docs": 0,
+          "dirty_exact": 0,
+          "total_docs": 400,
+          "exact": 390,
+          "recall": 0.0,
+          "precision": 0.0,
+          "control_rate": 0.025,
+          "exact_dirty": 0.0,
+          "by": {
+            "clean": {
+              "docs": 400,
+              "exact": 390,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 13,
+              "precision": 0.0,
+              "recall": 0.0
+            }
+          }
+        },
+        "conservative": {
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 2,
+          "false_clean_tokens": 2,
+          "controls": 400,
+          "control_damage": 2,
+          "dirty_docs": 0,
+          "dirty_exact": 0,
+          "total_docs": 400,
+          "exact": 398,
+          "recall": 0.0,
+          "precision": 0.0,
+          "control_rate": 0.005,
+          "exact_dirty": 0.0,
+          "by": {
+            "clean": {
+              "docs": 400,
+              "exact": 398,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 2,
+              "precision": 0.0,
+              "recall": 0.0
+            }
+          }
+        },
+        "max_recall": {
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 26,
+          "false_clean_tokens": 26,
+          "controls": 400,
+          "control_damage": 23,
+          "dirty_docs": 0,
+          "dirty_exact": 0,
+          "total_docs": 400,
+          "exact": 377,
+          "recall": 0.0,
+          "precision": 0.0,
+          "control_rate": 0.0575,
+          "exact_dirty": 0.0,
+          "by": {
+            "clean": {
+              "docs": 400,
+              "exact": 377,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 26,
+              "precision": 0.0,
+              "recall": 0.0
+            }
+          }
+        }
+      },
+      "b": {
+        "balanced": {
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 39,
+          "false_clean_tokens": 39,
+          "controls": 400,
+          "control_damage": 27,
+          "dirty_docs": 0,
+          "dirty_exact": 0,
+          "total_docs": 400,
+          "exact": 373,
+          "recall": 0.0,
+          "precision": 0.0,
+          "control_rate": 0.0675,
+          "exact_dirty": 0.0,
+          "by": {
+            "clean": {
+              "docs": 400,
+              "exact": 373,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 39,
+              "precision": 0.0,
+              "recall": 0.0
+            }
+          }
+        },
+        "conservative": {
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 4,
+          "false_clean_tokens": 4,
+          "controls": 400,
+          "control_damage": 4,
+          "dirty_docs": 0,
+          "dirty_exact": 0,
+          "total_docs": 400,
+          "exact": 396,
+          "recall": 0.0,
+          "precision": 0.0,
+          "control_rate": 0.01,
+          "exact_dirty": 0.0,
+          "by": {
+            "clean": {
+              "docs": 400,
+              "exact": 396,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 4,
+              "precision": 0.0,
+              "recall": 0.0
+            }
+          }
+        },
+        "max_recall": {
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 67,
+          "false_clean_tokens": 67,
+          "controls": 400,
+          "control_damage": 46,
+          "dirty_docs": 0,
+          "dirty_exact": 0,
+          "total_docs": 400,
+          "exact": 354,
+          "recall": 0.0,
+          "precision": 0.0,
+          "control_rate": 0.115,
+          "exact_dirty": 0.0,
+          "by": {
+            "clean": {
+              "docs": 400,
+              "exact": 354,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 67,
+              "precision": 0.0,
+              "recall": 0.0
+            }
+          }
+        }
+      },
+      "v3": {
+        "safe3": {
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 11,
+          "false_clean_tokens": 11,
+          "controls": 400,
+          "control_damage": 9,
+          "dirty_docs": 0,
+          "dirty_exact": 0,
+          "total_docs": 400,
+          "exact": 391,
+          "recall": 0.0,
+          "precision": 0.0,
+          "control_rate": 0.0225,
+          "exact_dirty": 0.0,
+          "by": {
+            "clean": {
+              "docs": 400,
+              "exact": 391,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 11,
+              "precision": 0.0,
+              "recall": 0.0
+            }
+          }
+        },
+        "max3": {
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 20,
+          "false_clean_tokens": 20,
+          "controls": 400,
+          "control_damage": 15,
+          "dirty_docs": 0,
+          "dirty_exact": 0,
+          "total_docs": 400,
+          "exact": 385,
+          "recall": 0.0,
+          "precision": 0.0,
+          "control_rate": 0.0375,
+          "exact_dirty": 0.0,
+          "by": {
+            "clean": {
+              "docs": 400,
+              "exact": 385,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 20,
+              "precision": 0.0,
+              "recall": 0.0
+            }
+          }
+        },
+        "oracle": {
+          "dirty": 0,
+          "available": 0,
+          "unavailable_by_kind": {}
+        }
+      },
+      "a_oracle": {
+        "dirty": 0,
+        "available": 0,
+        "unavailable_by_kind": {}
+      }
+    },
+    "med_test": {
+      "a": {
+        "balanced": {
+          "dirty": 24,
+          "fixed": 24,
+          "changes": 24,
+          "false_clean_tokens": 0,
+          "controls": 24,
+          "control_damage": 0,
+          "dirty_docs": 24,
+          "dirty_exact": 24,
+          "total_docs": 48,
+          "exact": 48,
+          "recall": 1.0,
+          "precision": 1.0,
+          "control_rate": 0.0,
+          "exact_dirty": 1.0,
+          "by": {
+            "clean": {
+              "docs": 24,
+              "exact": 24,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "natural_swap": {
+              "docs": 24,
+              "exact": 24,
+              "dirty": 24,
+              "fixed": 24,
+              "changes": 24,
+              "precision": 1.0,
+              "recall": 1.0
+            }
+          }
+        },
+        "conservative": {
+          "dirty": 24,
+          "fixed": 21,
+          "changes": 21,
+          "false_clean_tokens": 0,
+          "controls": 24,
+          "control_damage": 0,
+          "dirty_docs": 24,
+          "dirty_exact": 21,
+          "total_docs": 48,
+          "exact": 45,
+          "recall": 0.875,
+          "precision": 1.0,
+          "control_rate": 0.0,
+          "exact_dirty": 0.875,
+          "by": {
+            "clean": {
+              "docs": 24,
+              "exact": 24,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "natural_swap": {
+              "docs": 24,
+              "exact": 21,
+              "dirty": 24,
+              "fixed": 21,
+              "changes": 21,
+              "precision": 1.0,
+              "recall": 0.875
+            }
+          }
+        },
+        "max_recall": {
+          "dirty": 24,
+          "fixed": 24,
+          "changes": 24,
+          "false_clean_tokens": 0,
+          "controls": 24,
+          "control_damage": 0,
+          "dirty_docs": 24,
+          "dirty_exact": 24,
+          "total_docs": 48,
+          "exact": 48,
+          "recall": 1.0,
+          "precision": 1.0,
+          "control_rate": 0.0,
+          "exact_dirty": 1.0,
+          "by": {
+            "clean": {
+              "docs": 24,
+              "exact": 24,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "natural_swap": {
+              "docs": 24,
+              "exact": 24,
+              "dirty": 24,
+              "fixed": 24,
+              "changes": 24,
+              "precision": 1.0,
+              "recall": 1.0
+            }
+          }
+        }
+      },
+      "b": {
+        "balanced": {
+          "dirty": 24,
+          "fixed": 24,
+          "changes": 24,
+          "false_clean_tokens": 0,
+          "controls": 24,
+          "control_damage": 0,
+          "dirty_docs": 24,
+          "dirty_exact": 24,
+          "total_docs": 48,
+          "exact": 48,
+          "recall": 1.0,
+          "precision": 1.0,
+          "control_rate": 0.0,
+          "exact_dirty": 1.0,
+          "by": {
+            "clean": {
+              "docs": 24,
+              "exact": 24,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "natural_swap": {
+              "docs": 24,
+              "exact": 24,
+              "dirty": 24,
+              "fixed": 24,
+              "changes": 24,
+              "precision": 1.0,
+              "recall": 1.0
+            }
+          }
+        },
+        "conservative": {
+          "dirty": 24,
+          "fixed": 21,
+          "changes": 21,
+          "false_clean_tokens": 0,
+          "controls": 24,
+          "control_damage": 0,
+          "dirty_docs": 24,
+          "dirty_exact": 21,
+          "total_docs": 48,
+          "exact": 45,
+          "recall": 0.875,
+          "precision": 1.0,
+          "control_rate": 0.0,
+          "exact_dirty": 0.875,
+          "by": {
+            "clean": {
+              "docs": 24,
+              "exact": 24,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "natural_swap": {
+              "docs": 24,
+              "exact": 21,
+              "dirty": 24,
+              "fixed": 21,
+              "changes": 21,
+              "precision": 1.0,
+              "recall": 0.875
+            }
+          }
+        },
+        "max_recall": {
+          "dirty": 24,
+          "fixed": 24,
+          "changes": 24,
+          "false_clean_tokens": 0,
+          "controls": 24,
+          "control_damage": 0,
+          "dirty_docs": 24,
+          "dirty_exact": 24,
+          "total_docs": 48,
+          "exact": 48,
+          "recall": 1.0,
+          "precision": 1.0,
+          "control_rate": 0.0,
+          "exact_dirty": 1.0,
+          "by": {
+            "clean": {
+              "docs": 24,
+              "exact": 24,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "natural_swap": {
+              "docs": 24,
+              "exact": 24,
+              "dirty": 24,
+              "fixed": 24,
+              "changes": 24,
+              "precision": 1.0,
+              "recall": 1.0
+            }
+          }
+        }
+      },
+      "v3": {
+        "safe3": {
+          "dirty": 24,
+          "fixed": 24,
+          "changes": 24,
+          "false_clean_tokens": 0,
+          "controls": 24,
+          "control_damage": 0,
+          "dirty_docs": 24,
+          "dirty_exact": 24,
+          "total_docs": 48,
+          "exact": 48,
+          "recall": 1.0,
+          "precision": 1.0,
+          "control_rate": 0.0,
+          "exact_dirty": 1.0,
+          "by": {
+            "clean": {
+              "docs": 24,
+              "exact": 24,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "natural_swap": {
+              "docs": 24,
+              "exact": 24,
+              "dirty": 24,
+              "fixed": 24,
+              "changes": 24,
+              "precision": 1.0,
+              "recall": 1.0
+            }
+          }
+        },
+        "max3": {
+          "dirty": 24,
+          "fixed": 24,
+          "changes": 26,
+          "false_clean_tokens": 2,
+          "controls": 24,
+          "control_damage": 1,
+          "dirty_docs": 24,
+          "dirty_exact": 23,
+          "total_docs": 48,
+          "exact": 46,
+          "recall": 1.0,
+          "precision": 0.9230769230769231,
+          "control_rate": 0.041666666666666664,
+          "exact_dirty": 0.9583333333333334,
+          "by": {
+            "clean": {
+              "docs": 24,
+              "exact": 23,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 1,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "natural_swap": {
+              "docs": 24,
+              "exact": 23,
+              "dirty": 24,
+              "fixed": 24,
+              "changes": 25,
+              "precision": 0.96,
+              "recall": 1.0
+            }
+          }
+        },
+        "oracle": {
+          "dirty": 24,
+          "available": 24,
+          "unavailable_by_kind": {}
+        }
+      },
+      "a_oracle": {
+        "dirty": 24,
+        "available": 24,
+        "unavailable_by_kind": {}
+      }
+    },
+    "mobile_full_test": {
+      "a": {
+        "balanced": {
+          "dirty": 107,
+          "fixed": 90,
+          "changes": 94,
+          "false_clean_tokens": 1,
+          "controls": 105,
+          "control_damage": 1,
+          "dirty_docs": 105,
+          "dirty_exact": 88,
+          "total_docs": 210,
+          "exact": 192,
+          "recall": 0.8411214953271028,
+          "precision": 0.9574468085106383,
+          "control_rate": 0.009523809523809525,
+          "exact_dirty": 0.8380952380952381,
+          "by": {
+            "clean": {
+              "docs": 105,
+              "exact": 104,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 1,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "natural_full": {
+              "docs": 105,
+              "exact": 88,
+              "dirty": 107,
+              "fixed": 90,
+              "changes": 93,
+              "precision": 0.967741935483871,
+              "recall": 0.8411214953271028
+            }
+          }
+        },
+        "conservative": {
+          "dirty": 107,
+          "fixed": 79,
+          "changes": 81,
+          "false_clean_tokens": 0,
+          "controls": 105,
+          "control_damage": 0,
+          "dirty_docs": 105,
+          "dirty_exact": 77,
+          "total_docs": 210,
+          "exact": 182,
+          "recall": 0.7383177570093458,
+          "precision": 0.9753086419753086,
+          "control_rate": 0.0,
+          "exact_dirty": 0.7333333333333333,
+          "by": {
+            "clean": {
+              "docs": 105,
+              "exact": 105,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "natural_full": {
+              "docs": 105,
+              "exact": 77,
+              "dirty": 107,
+              "fixed": 79,
+              "changes": 81,
+              "precision": 0.9753086419753086,
+              "recall": 0.7383177570093458
+            }
+          }
+        },
+        "max_recall": {
+          "dirty": 107,
+          "fixed": 94,
+          "changes": 109,
+          "false_clean_tokens": 6,
+          "controls": 105,
+          "control_damage": 4,
+          "dirty_docs": 105,
+          "dirty_exact": 90,
+          "total_docs": 210,
+          "exact": 191,
+          "recall": 0.8785046728971962,
+          "precision": 0.8623853211009175,
+          "control_rate": 0.0380952380952381,
+          "exact_dirty": 0.8571428571428571,
+          "by": {
+            "clean": {
+              "docs": 105,
+              "exact": 101,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 4,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "natural_full": {
+              "docs": 105,
+              "exact": 90,
+              "dirty": 107,
+              "fixed": 94,
+              "changes": 105,
+              "precision": 0.8952380952380953,
+              "recall": 0.8785046728971962
+            }
+          }
+        }
+      },
+      "b": {
+        "balanced": {
+          "dirty": 107,
+          "fixed": 90,
+          "changes": 94,
+          "false_clean_tokens": 1,
+          "controls": 105,
+          "control_damage": 1,
+          "dirty_docs": 105,
+          "dirty_exact": 88,
+          "total_docs": 210,
+          "exact": 192,
+          "recall": 0.8411214953271028,
+          "precision": 0.9574468085106383,
+          "control_rate": 0.009523809523809525,
+          "exact_dirty": 0.8380952380952381,
+          "by": {
+            "clean": {
+              "docs": 105,
+              "exact": 104,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 1,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "natural_full": {
+              "docs": 105,
+              "exact": 88,
+              "dirty": 107,
+              "fixed": 90,
+              "changes": 93,
+              "precision": 0.967741935483871,
+              "recall": 0.8411214953271028
+            }
+          }
+        },
+        "conservative": {
+          "dirty": 107,
+          "fixed": 77,
+          "changes": 78,
+          "false_clean_tokens": 0,
+          "controls": 105,
+          "control_damage": 0,
+          "dirty_docs": 105,
+          "dirty_exact": 75,
+          "total_docs": 210,
+          "exact": 180,
+          "recall": 0.719626168224299,
+          "precision": 0.9871794871794872,
+          "control_rate": 0.0,
+          "exact_dirty": 0.7142857142857143,
+          "by": {
+            "clean": {
+              "docs": 105,
+              "exact": 105,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "natural_full": {
+              "docs": 105,
+              "exact": 75,
+              "dirty": 107,
+              "fixed": 77,
+              "changes": 78,
+              "precision": 0.9871794871794872,
+              "recall": 0.719626168224299
+            }
+          }
+        },
+        "max_recall": {
+          "dirty": 107,
+          "fixed": 94,
+          "changes": 103,
+          "false_clean_tokens": 1,
+          "controls": 105,
+          "control_damage": 1,
+          "dirty_docs": 105,
+          "dirty_exact": 92,
+          "total_docs": 210,
+          "exact": 196,
+          "recall": 0.8785046728971962,
+          "precision": 0.912621359223301,
+          "control_rate": 0.009523809523809525,
+          "exact_dirty": 0.8761904761904762,
+          "by": {
+            "clean": {
+              "docs": 105,
+              "exact": 104,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 1,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "natural_full": {
+              "docs": 105,
+              "exact": 92,
+              "dirty": 107,
+              "fixed": 94,
+              "changes": 102,
+              "precision": 0.9215686274509803,
+              "recall": 0.8785046728971962
+            }
+          }
+        }
+      },
+      "v3": {
+        "safe3": {
+          "dirty": 107,
+          "fixed": 78,
+          "changes": 84,
+          "false_clean_tokens": 0,
+          "controls": 105,
+          "control_damage": 0,
+          "dirty_docs": 105,
+          "dirty_exact": 76,
+          "total_docs": 210,
+          "exact": 181,
+          "recall": 0.7289719626168224,
+          "precision": 0.9285714285714286,
+          "control_rate": 0.0,
+          "exact_dirty": 0.7238095238095238,
+          "by": {
+            "clean": {
+              "docs": 105,
+              "exact": 105,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 0,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "natural_full": {
+              "docs": 105,
+              "exact": 76,
+              "dirty": 107,
+              "fixed": 78,
+              "changes": 84,
+              "precision": 0.9285714285714286,
+              "recall": 0.7289719626168224
+            }
+          }
+        },
+        "max3": {
+          "dirty": 107,
+          "fixed": 91,
+          "changes": 103,
+          "false_clean_tokens": 5,
+          "controls": 105,
+          "control_damage": 4,
+          "dirty_docs": 105,
+          "dirty_exact": 88,
+          "total_docs": 210,
+          "exact": 189,
+          "recall": 0.8504672897196262,
+          "precision": 0.883495145631068,
+          "control_rate": 0.0380952380952381,
+          "exact_dirty": 0.8380952380952381,
+          "by": {
+            "clean": {
+              "docs": 105,
+              "exact": 101,
+              "dirty": 0,
+              "fixed": 0,
+              "changes": 4,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "natural_full": {
+              "docs": 105,
+              "exact": 88,
+              "dirty": 107,
+              "fixed": 91,
+              "changes": 99,
+              "precision": 0.9191919191919192,
+              "recall": 0.8504672897196262
+            }
+          }
+        },
+        "oracle": {
+          "dirty": 107,
+          "available": 98,
+          "unavailable_by_kind": {
+            "natural_full": 9
+          }
+        }
+      },
+      "a_oracle": {
+        "dirty": 107,
+        "available": 98,
+        "unavailable_by_kind": {
+          "natural_full": 9
+        }
+      }
+    }
+  },
+  "latency_ms": {
+    "n": 200,
+    "p50": 1.4858880000474528,
+    "p95": 3.0798092000168245,
+    "p99": 3.6608068200962376
+  }
+}

@@ -1,0 +1,829 @@
+{
+  "mask": 8,
+  "flags": [
+    "structural",
+    "term",
+    "short_symbol",
+    "local_language"
+  ],
+  "validation": {
+    "syn_val": {
+      "fixed": 1614,
+      "dirty": 1631,
+      "changes": 1627,
+      "controls": 1100,
+      "control_damage": 4,
+      "dirty_docs": 1100,
+      "dirty_exact": 1079,
+      "recall": 0.9895769466584917,
+      "precision": 0.9920098340503996,
+      "control_rate": 0.0036363636363636364,
+      "exact_dirty": 0.980909090909091
+    },
+    "nat_val": {
+      "fixed": 118,
+      "dirty": 142,
+      "changes": 123,
+      "controls": 142,
+      "control_damage": 0,
+      "dirty_docs": 142,
+      "dirty_exact": 118,
+      "recall": 0.8309859154929577,
+      "precision": 0.959349593495935,
+      "control_rate": 0.0,
+      "exact_dirty": 0.8309859154929577
+    },
+    "tech_val": {
+      "fixed": 0,
+      "dirty": 0,
+      "changes": 19,
+      "controls": 207,
+      "control_damage": 13,
+      "dirty_docs": 0,
+      "dirty_exact": 0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "control_rate": 0.06280193236714976,
+      "exact_dirty": 0.0
+    }
+  },
+  "baseline_validation": {
+    "syn_val": {
+      "fixed": 1622,
+      "dirty": 1631,
+      "changes": 1635,
+      "controls": 1100,
+      "control_damage": 4,
+      "dirty_docs": 1100,
+      "dirty_exact": 1087,
+      "recall": 0.9944819129368485,
+      "precision": 0.9920489296636086,
+      "control_rate": 0.0036363636363636364,
+      "exact_dirty": 0.9881818181818182
+    },
+    "nat_val": {
+      "fixed": 118,
+      "dirty": 142,
+      "changes": 123,
+      "controls": 142,
+      "control_damage": 0,
+      "dirty_docs": 142,
+      "dirty_exact": 118,
+      "recall": 0.8309859154929577,
+      "precision": 0.959349593495935,
+      "control_rate": 0.0,
+      "exact_dirty": 0.8309859154929577
+    },
+    "tech_val": {
+      "fixed": 0,
+      "dirty": 0,
+      "changes": 22,
+      "controls": 207,
+      "control_damage": 14,
+      "dirty_docs": 0,
+      "dirty_exact": 0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "control_rate": 0.06763285024154589,
+      "exact_dirty": 0.0
+    }
+  },
+  "catalog_terms": 2894,
+  "tech_final": {
+    "baseline": {
+      "fixed": 0,
+      "dirty": 0,
+      "changes": 16,
+      "controls": 208,
+      "control_damage": 13,
+      "dirty_docs": 0,
+      "dirty_exact": 0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "control_rate": 0.0625,
+      "exact_dirty": 0.0,
+      "by": {
+        "clean": {
+          "docs": 208,
+          "exact": 195,
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 16
+        }
+      }
+    },
+    "guard": {
+      "fixed": 0,
+      "dirty": 0,
+      "changes": 13,
+      "controls": 208,
+      "control_damage": 11,
+      "dirty_docs": 0,
+      "dirty_exact": 0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "control_rate": 0.052884615384615384,
+      "exact_dirty": 0.0,
+      "by": {
+        "clean": {
+          "docs": 208,
+          "exact": 197,
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 13
+        }
+      }
+    },
+    "v3safe": {
+      "dirty": 0,
+      "fixed": 0,
+      "changes": 3,
+      "false_clean_tokens": 3,
+      "controls": 208,
+      "control_damage": 3,
+      "dirty_docs": 0,
+      "dirty_exact": 0,
+      "total_docs": 208,
+      "exact": 205,
+      "recall": 0.0,
+      "precision": 0.0,
+      "control_rate": 0.014423076923076924,
+      "exact_dirty": 0.0,
+      "by": {
+        "clean": {
+          "docs": 208,
+          "exact": 205,
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 3,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    "scoped_guard": null
+  },
+  "gh_clean": {
+    "baseline": {
+      "fixed": 0,
+      "dirty": 0,
+      "changes": 39,
+      "controls": 400,
+      "control_damage": 27,
+      "dirty_docs": 0,
+      "dirty_exact": 0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "control_rate": 0.0675,
+      "exact_dirty": 0.0,
+      "by": {
+        "clean": {
+          "docs": 400,
+          "exact": 373,
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 39
+        }
+      }
+    },
+    "guard": {
+      "fixed": 0,
+      "dirty": 0,
+      "changes": 38,
+      "controls": 400,
+      "control_damage": 26,
+      "dirty_docs": 0,
+      "dirty_exact": 0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "control_rate": 0.065,
+      "exact_dirty": 0.0,
+      "by": {
+        "clean": {
+          "docs": 400,
+          "exact": 374,
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 38
+        }
+      }
+    },
+    "v3safe": {
+      "dirty": 0,
+      "fixed": 0,
+      "changes": 11,
+      "false_clean_tokens": 11,
+      "controls": 400,
+      "control_damage": 9,
+      "dirty_docs": 0,
+      "dirty_exact": 0,
+      "total_docs": 400,
+      "exact": 391,
+      "recall": 0.0,
+      "precision": 0.0,
+      "control_rate": 0.0225,
+      "exact_dirty": 0.0,
+      "by": {
+        "clean": {
+          "docs": 400,
+          "exact": 391,
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 11,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    "scoped_guard": null
+  },
+  "syn_final": {
+    "baseline": {
+      "fixed": 3107,
+      "dirty": 3122,
+      "changes": 3119,
+      "controls": 2100,
+      "control_damage": 2,
+      "dirty_docs": 2100,
+      "dirty_exact": 2084,
+      "recall": 0.9951953875720692,
+      "precision": 0.9961526130169926,
+      "control_rate": 0.0009523809523809524,
+      "exact_dirty": 0.9923809523809524,
+      "by": {
+        "both": {
+          "docs": 420,
+          "exact": 415,
+          "dirty": 840,
+          "fixed": 835,
+          "changes": 837
+        },
+        "clean": {
+          "docs": 2100,
+          "exact": 2098,
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 2
+        },
+        "layout": {
+          "docs": 420,
+          "exact": 419,
+          "dirty": 420,
+          "fixed": 419,
+          "changes": 420
+        },
+        "layoutswap": {
+          "docs": 420,
+          "exact": 415,
+          "dirty": 420,
+          "fixed": 415,
+          "changes": 418
+        },
+        "run": {
+          "docs": 420,
+          "exact": 415,
+          "dirty": 1022,
+          "fixed": 1018,
+          "changes": 1022
+        },
+        "swap": {
+          "docs": 420,
+          "exact": 420,
+          "dirty": 420,
+          "fixed": 420,
+          "changes": 420
+        }
+      }
+    },
+    "guard": {
+      "fixed": 3089,
+      "dirty": 3122,
+      "changes": 3101,
+      "controls": 2100,
+      "control_damage": 2,
+      "dirty_docs": 2100,
+      "dirty_exact": 2066,
+      "recall": 0.9894298526585522,
+      "precision": 0.9961302805546598,
+      "control_rate": 0.0009523809523809524,
+      "exact_dirty": 0.9838095238095238,
+      "by": {
+        "both": {
+          "docs": 420,
+          "exact": 404,
+          "dirty": 840,
+          "fixed": 824,
+          "changes": 826
+        },
+        "clean": {
+          "docs": 2100,
+          "exact": 2098,
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 2
+        },
+        "layout": {
+          "docs": 420,
+          "exact": 413,
+          "dirty": 420,
+          "fixed": 413,
+          "changes": 414
+        },
+        "layoutswap": {
+          "docs": 420,
+          "exact": 414,
+          "dirty": 420,
+          "fixed": 414,
+          "changes": 417
+        },
+        "run": {
+          "docs": 420,
+          "exact": 415,
+          "dirty": 1022,
+          "fixed": 1018,
+          "changes": 1022
+        },
+        "swap": {
+          "docs": 420,
+          "exact": 420,
+          "dirty": 420,
+          "fixed": 420,
+          "changes": 420
+        }
+      }
+    },
+    "v3safe": {
+      "dirty": 3122,
+      "fixed": 2228,
+      "changes": 2364,
+      "false_clean_tokens": 15,
+      "controls": 2100,
+      "control_damage": 8,
+      "dirty_docs": 2100,
+      "dirty_exact": 1237,
+      "total_docs": 4200,
+      "exact": 3329,
+      "recall": 0.7136450992953235,
+      "precision": 0.9424703891708968,
+      "control_rate": 0.0038095238095238095,
+      "exact_dirty": 0.589047619047619,
+      "by": {
+        "both": {
+          "docs": 420,
+          "exact": 257,
+          "dirty": 840,
+          "fixed": 652,
+          "changes": 664,
+          "precision": 0.9819277108433735,
+          "recall": 0.7761904761904762
+        },
+        "clean": {
+          "docs": 2100,
+          "exact": 2092,
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 8,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "layout": {
+          "docs": 420,
+          "exact": 362,
+          "dirty": 420,
+          "fixed": 362,
+          "changes": 365,
+          "precision": 0.9917808219178083,
+          "recall": 0.861904761904762
+        },
+        "layoutswap": {
+          "docs": 420,
+          "exact": 0,
+          "dirty": 420,
+          "fixed": 0,
+          "changes": 107,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "run": {
+          "docs": 420,
+          "exact": 319,
+          "dirty": 1022,
+          "fixed": 913,
+          "changes": 916,
+          "precision": 0.9967248908296943,
+          "recall": 0.8933463796477495
+        },
+        "swap": {
+          "docs": 420,
+          "exact": 299,
+          "dirty": 420,
+          "fixed": 301,
+          "changes": 304,
+          "precision": 0.9901315789473685,
+          "recall": 0.7166666666666667
+        }
+      }
+    },
+    "scoped_guard": null
+  },
+  "mobile_test": {
+    "baseline": {
+      "fixed": 133,
+      "dirty": 158,
+      "changes": 140,
+      "controls": 158,
+      "control_damage": 1,
+      "dirty_docs": 158,
+      "dirty_exact": 133,
+      "recall": 0.8417721518987342,
+      "precision": 0.95,
+      "control_rate": 0.006329113924050633,
+      "exact_dirty": 0.8417721518987342,
+      "by": {
+        "clean": {
+          "docs": 158,
+          "exact": 157,
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 1
+        },
+        "natural_swap": {
+          "docs": 158,
+          "exact": 133,
+          "dirty": 158,
+          "fixed": 133,
+          "changes": 139
+        }
+      }
+    },
+    "guard": {
+      "fixed": 133,
+      "dirty": 158,
+      "changes": 140,
+      "controls": 158,
+      "control_damage": 1,
+      "dirty_docs": 158,
+      "dirty_exact": 133,
+      "recall": 0.8417721518987342,
+      "precision": 0.95,
+      "control_rate": 0.006329113924050633,
+      "exact_dirty": 0.8417721518987342,
+      "by": {
+        "clean": {
+          "docs": 158,
+          "exact": 157,
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 1
+        },
+        "natural_swap": {
+          "docs": 158,
+          "exact": 133,
+          "dirty": 158,
+          "fixed": 133,
+          "changes": 139
+        }
+      }
+    },
+    "v3safe": {
+      "dirty": 158,
+      "fixed": 118,
+      "changes": 129,
+      "false_clean_tokens": 0,
+      "controls": 158,
+      "control_damage": 0,
+      "dirty_docs": 158,
+      "dirty_exact": 118,
+      "total_docs": 316,
+      "exact": 276,
+      "recall": 0.7468354430379747,
+      "precision": 0.9147286821705426,
+      "control_rate": 0.0,
+      "exact_dirty": 0.7468354430379747,
+      "by": {
+        "clean": {
+          "docs": 158,
+          "exact": 158,
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "natural_swap": {
+          "docs": 158,
+          "exact": 118,
+          "dirty": 158,
+          "fixed": 118,
+          "changes": 129,
+          "precision": 0.9147286821705426,
+          "recall": 0.7468354430379747
+        }
+      }
+    },
+    "scoped_guard": {
+      "n": 145,
+      "fixed": 133
+    }
+  },
+  "gh_test": {
+    "baseline": {
+      "fixed": 16,
+      "dirty": 20,
+      "changes": 18,
+      "controls": 20,
+      "control_damage": 1,
+      "dirty_docs": 20,
+      "dirty_exact": 15,
+      "recall": 0.8,
+      "precision": 0.8888888888888888,
+      "control_rate": 0.05,
+      "exact_dirty": 0.75,
+      "by": {
+        "clean": {
+          "docs": 20,
+          "exact": 19,
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 1
+        },
+        "natural_swap": {
+          "docs": 20,
+          "exact": 15,
+          "dirty": 20,
+          "fixed": 16,
+          "changes": 17
+        }
+      }
+    },
+    "guard": {
+      "fixed": 16,
+      "dirty": 20,
+      "changes": 18,
+      "controls": 20,
+      "control_damage": 1,
+      "dirty_docs": 20,
+      "dirty_exact": 15,
+      "recall": 0.8,
+      "precision": 0.8888888888888888,
+      "control_rate": 0.05,
+      "exact_dirty": 0.75,
+      "by": {
+        "clean": {
+          "docs": 20,
+          "exact": 19,
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 1
+        },
+        "natural_swap": {
+          "docs": 20,
+          "exact": 15,
+          "dirty": 20,
+          "fixed": 16,
+          "changes": 17
+        }
+      }
+    },
+    "v3safe": {
+      "dirty": 20,
+      "fixed": 17,
+      "changes": 17,
+      "false_clean_tokens": 0,
+      "controls": 20,
+      "control_damage": 0,
+      "dirty_docs": 20,
+      "dirty_exact": 17,
+      "total_docs": 40,
+      "exact": 37,
+      "recall": 0.85,
+      "precision": 1.0,
+      "control_rate": 0.0,
+      "exact_dirty": 0.85,
+      "by": {
+        "clean": {
+          "docs": 20,
+          "exact": 20,
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "natural_swap": {
+          "docs": 20,
+          "exact": 17,
+          "dirty": 20,
+          "fixed": 17,
+          "changes": 17,
+          "precision": 1.0,
+          "recall": 0.85
+        }
+      }
+    },
+    "scoped_guard": {
+      "n": 20,
+      "fixed": 16
+    }
+  },
+  "med_test": {
+    "baseline": {
+      "fixed": 24,
+      "dirty": 24,
+      "changes": 24,
+      "controls": 24,
+      "control_damage": 0,
+      "dirty_docs": 24,
+      "dirty_exact": 24,
+      "recall": 1.0,
+      "precision": 1.0,
+      "control_rate": 0.0,
+      "exact_dirty": 1.0,
+      "by": {
+        "clean": {
+          "docs": 24,
+          "exact": 24,
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 0
+        },
+        "natural_swap": {
+          "docs": 24,
+          "exact": 24,
+          "dirty": 24,
+          "fixed": 24,
+          "changes": 24
+        }
+      }
+    },
+    "guard": {
+      "fixed": 24,
+      "dirty": 24,
+      "changes": 24,
+      "controls": 24,
+      "control_damage": 0,
+      "dirty_docs": 24,
+      "dirty_exact": 24,
+      "recall": 1.0,
+      "precision": 1.0,
+      "control_rate": 0.0,
+      "exact_dirty": 1.0,
+      "by": {
+        "clean": {
+          "docs": 24,
+          "exact": 24,
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 0
+        },
+        "natural_swap": {
+          "docs": 24,
+          "exact": 24,
+          "dirty": 24,
+          "fixed": 24,
+          "changes": 24
+        }
+      }
+    },
+    "v3safe": {
+      "dirty": 24,
+      "fixed": 24,
+      "changes": 24,
+      "false_clean_tokens": 0,
+      "controls": 24,
+      "control_damage": 0,
+      "dirty_docs": 24,
+      "dirty_exact": 24,
+      "total_docs": 48,
+      "exact": 48,
+      "recall": 1.0,
+      "precision": 1.0,
+      "control_rate": 0.0,
+      "exact_dirty": 1.0,
+      "by": {
+        "clean": {
+          "docs": 24,
+          "exact": 24,
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "natural_swap": {
+          "docs": 24,
+          "exact": 24,
+          "dirty": 24,
+          "fixed": 24,
+          "changes": 24,
+          "precision": 1.0,
+          "recall": 1.0
+        }
+      }
+    },
+    "scoped_guard": {
+      "n": 24,
+      "fixed": 24
+    }
+  },
+  "mobile_full_test": {
+    "baseline": {
+      "fixed": 90,
+      "dirty": 107,
+      "changes": 94,
+      "controls": 105,
+      "control_damage": 1,
+      "dirty_docs": 105,
+      "dirty_exact": 88,
+      "recall": 0.8411214953271028,
+      "precision": 0.9574468085106383,
+      "control_rate": 0.009523809523809525,
+      "exact_dirty": 0.8380952380952381,
+      "by": {
+        "clean": {
+          "docs": 105,
+          "exact": 104,
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 1
+        },
+        "natural_full": {
+          "docs": 105,
+          "exact": 88,
+          "dirty": 107,
+          "fixed": 90,
+          "changes": 93
+        }
+      }
+    },
+    "guard": {
+      "fixed": 90,
+      "dirty": 107,
+      "changes": 94,
+      "controls": 105,
+      "control_damage": 1,
+      "dirty_docs": 105,
+      "dirty_exact": 88,
+      "recall": 0.8411214953271028,
+      "precision": 0.9574468085106383,
+      "control_rate": 0.009523809523809525,
+      "exact_dirty": 0.8380952380952381,
+      "by": {
+        "clean": {
+          "docs": 105,
+          "exact": 104,
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 1
+        },
+        "natural_full": {
+          "docs": 105,
+          "exact": 88,
+          "dirty": 107,
+          "fixed": 90,
+          "changes": 93
+        }
+      }
+    },
+    "v3safe": {
+      "dirty": 107,
+      "fixed": 78,
+      "changes": 84,
+      "false_clean_tokens": 0,
+      "controls": 105,
+      "control_damage": 0,
+      "dirty_docs": 105,
+      "dirty_exact": 76,
+      "total_docs": 210,
+      "exact": 181,
+      "recall": 0.7289719626168224,
+      "precision": 0.9285714285714286,
+      "control_rate": 0.0,
+      "exact_dirty": 0.7238095238095238,
+      "by": {
+        "clean": {
+          "docs": 105,
+          "exact": 105,
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "natural_full": {
+          "docs": 105,
+          "exact": 76,
+          "dirty": 107,
+          "fixed": 78,
+          "changes": 84,
+          "precision": 0.9285714285714286,
+          "recall": 0.7289719626168224
+        }
+      }
+    },
+    "scoped_guard": {
+      "n": 100,
+      "fixed": 90
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "mask": 10,
+  "flags": [
+    "structural",
+    "term",
+    "short_symbol",
+    "local_language"
+  ],
+  "validation": {
+    "syn_val": {
+      "fixed": 1596,
+      "dirty": 1631,
+      "changes": 1609,
+      "controls": 1100,
+      "control_damage": 4,
+      "dirty_docs": 1100,
+      "dirty_exact": 1061,
+      "recall": 0.9785407725321889,
+      "precision": 0.9919204474829086,
+      "control_rate": 0.0036363636363636364,
+      "exact_dirty": 0.9645454545454546
+    },
+    "nat_val": {
+      "fixed": 118,
+      "dirty": 142,
+      "changes": 123,
+      "controls": 142,
+      "control_damage": 0,
+      "dirty_docs": 142,
+      "dirty_exact": 118,
+      "recall": 0.8309859154929577,
+      "precision": 0.959349593495935,
+      "control_rate": 0.0,
+      "exact_dirty": 0.8309859154929577
+    },
+    "tech_val": {
+      "fixed": 0,
+      "dirty": 0,
+      "changes": 6,
+      "controls": 207,
+      "control_damage": 5,
+      "dirty_docs": 0,
+      "dirty_exact": 0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "control_rate": 0.024154589371980676,
+      "exact_dirty": 0.0
+    }
+  },
+  "baseline_validation": {
+    "syn_val": {
+      "fixed": 1622,
+      "dirty": 1631,
+      "changes": 1635,
+      "controls": 1100,
+      "control_damage": 4,
+      "dirty_docs": 1100,
+      "dirty_exact": 1087,
+      "recall": 0.9944819129368485,
+      "precision": 0.9920489296636086,
+      "control_rate": 0.0036363636363636364,
+      "exact_dirty": 0.9881818181818182
+    },
+    "nat_val": {
+      "fixed": 118,
+      "dirty": 142,
+      "changes": 123,
+      "controls": 142,
+      "control_damage": 0,
+      "dirty_docs": 142,
+      "dirty_exact": 118,
+      "recall": 0.8309859154929577,
+      "precision": 0.959349593495935,
+      "control_rate": 0.0,
+      "exact_dirty": 0.8309859154929577
+    },
+    "tech_val": {
+      "fixed": 0,
+      "dirty": 0,
+      "changes": 22,
+      "controls": 207,
+      "control_damage": 14,
+      "dirty_docs": 0,
+      "dirty_exact": 0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "control_rate": 0.06763285024154589,
+      "exact_dirty": 0.0
+    }
+  },
+  "catalog_terms": 2894
+}

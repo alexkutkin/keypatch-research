@@ -1,0 +1,330 @@
+{
+  "sage_guarded": {
+    "clean_total": 18348,
+    "clean_rows": 1274,
+    "all_total": 32,
+    "oov_total": 25,
+    "physical_total": 18,
+    "dirty_rows": 31,
+    "changes": 98,
+    "correct": 21,
+    "all_fixed": 21,
+    "oov_fixed": 21,
+    "physical_fixed": 16,
+    "wrong": 77,
+    "clean_damage": 77,
+    "clean_rows_changed": 73,
+    "all_fixed_rows": 18,
+    "precision": 0.21428571428571427,
+    "recall": 0.65625,
+    "oov_recall": 0.84,
+    "physical_recall": 0.8888888888888888,
+    "clean_damage_rate": 0.004196642685851319,
+    "by_type": {
+      "missing": {
+        "total": 19,
+        "fixed": 13
+      },
+      "substitution": {
+        "total": 11,
+        "fixed": 6
+      },
+      "extra": {
+        "total": 1,
+        "fixed": 1
+      },
+      "swap": {
+        "total": 1,
+        "fixed": 1
+      }
+    },
+    "by_domain": {
+      "GERA": {
+        "clean_total": 18348,
+        "clean_rows": 1274,
+        "all_total": 32,
+        "oov_total": 25,
+        "physical_total": 18,
+        "dirty_rows": 31,
+        "changes": 98,
+        "correct": 21,
+        "all_fixed": 21,
+        "oov_fixed": 21,
+        "physical_fixed": 16,
+        "wrong": 77,
+        "clean_damage": 77,
+        "clean_rows_changed": 73,
+        "all_fixed_rows": 18,
+        "precision": 0.21428571428571427,
+        "recall": 0.65625,
+        "oov_recall": 0.84,
+        "physical_recall": 0.8888888888888888,
+        "clean_damage_rate": 0.004196642685851319,
+        "by_type": {
+          "missing": {
+            "total": 19,
+            "fixed": 13
+          },
+          "substitution": {
+            "total": 11,
+            "fixed": 6
+          },
+          "extra": {
+            "total": 1,
+            "fixed": 1
+          },
+          "swap": {
+            "total": 1,
+            "fixed": 1
+          }
+        }
+      }
+    }
+  },
+  "sage_raw_projected": {
+    "clean_total": 18348,
+    "clean_rows": 1274,
+    "all_total": 32,
+    "oov_total": 25,
+    "physical_total": 18,
+    "dirty_rows": 31,
+    "changes": 192,
+    "wrong": 165,
+    "clean_damage": 165,
+    "correct": 27,
+    "all_fixed": 27,
+    "oov_fixed": 21,
+    "physical_fixed": 16,
+    "clean_rows_changed": 140,
+    "all_fixed_rows": 23,
+    "precision": 0.140625,
+    "recall": 0.84375,
+    "oov_recall": 0.84,
+    "physical_recall": 0.8888888888888888,
+    "clean_damage_rate": 0.008992805755395683,
+    "by_type": {
+      "missing": {
+        "total": 19,
+        "fixed": 17
+      },
+      "substitution": {
+        "total": 11,
+        "fixed": 8
+      },
+      "extra": {
+        "total": 1,
+        "fixed": 1
+      },
+      "swap": {
+        "total": 1,
+        "fixed": 1
+      }
+    },
+    "by_domain": {
+      "GERA": {
+        "clean_total": 18348,
+        "clean_rows": 1274,
+        "all_total": 32,
+        "oov_total": 25,
+        "physical_total": 18,
+        "dirty_rows": 31,
+        "changes": 192,
+        "wrong": 165,
+        "clean_damage": 165,
+        "correct": 27,
+        "all_fixed": 27,
+        "oov_fixed": 21,
+        "physical_fixed": 16,
+        "clean_rows_changed": 140,
+        "all_fixed_rows": 23,
+        "precision": 0.140625,
+        "recall": 0.84375,
+        "oov_recall": 0.84,
+        "physical_recall": 0.8888888888888888,
+        "clean_damage_rate": 0.008992805755395683,
+        "by_type": {
+          "missing": {
+            "total": 19,
+            "fixed": 17
+          },
+          "substitution": {
+            "total": 11,
+            "fixed": 8
+          },
+          "extra": {
+            "total": 1,
+            "fixed": 1
+          },
+          "swap": {
+            "total": 1,
+            "fixed": 1
+          }
+        }
+      }
+    }
+  },
+  "ruspell_guarded": {
+    "clean_total": 18348,
+    "clean_rows": 1274,
+    "all_total": 32,
+    "oov_total": 25,
+    "physical_total": 18,
+    "dirty_rows": 31,
+    "changes": 75,
+    "wrong": 60,
+    "clean_damage": 57,
+    "correct": 15,
+    "all_fixed": 15,
+    "oov_fixed": 15,
+    "physical_fixed": 12,
+    "clean_rows_changed": 53,
+    "all_fixed_rows": 12,
+    "precision": 0.2,
+    "recall": 0.46875,
+    "oov_recall": 0.6,
+    "physical_recall": 0.6666666666666666,
+    "clean_damage_rate": 0.003106605624591236,
+    "by_type": {
+      "missing": {
+        "total": 19,
+        "fixed": 9
+      },
+      "substitution": {
+        "total": 11,
+        "fixed": 4
+      },
+      "extra": {
+        "total": 1,
+        "fixed": 1
+      },
+      "swap": {
+        "total": 1,
+        "fixed": 1
+      }
+    },
+    "by_domain": {
+      "GERA": {
+        "clean_total": 18348,
+        "clean_rows": 1274,
+        "all_total": 32,
+        "oov_total": 25,
+        "physical_total": 18,
+        "dirty_rows": 31,
+        "changes": 75,
+        "wrong": 60,
+        "clean_damage": 57,
+        "correct": 15,
+        "all_fixed": 15,
+        "oov_fixed": 15,
+        "physical_fixed": 12,
+        "clean_rows_changed": 53,
+        "all_fixed_rows": 12,
+        "precision": 0.2,
+        "recall": 0.46875,
+        "oov_recall": 0.6,
+        "physical_recall": 0.6666666666666666,
+        "clean_damage_rate": 0.003106605624591236,
+        "by_type": {
+          "missing": {
+            "total": 19,
+            "fixed": 9
+          },
+          "substitution": {
+            "total": 11,
+            "fixed": 4
+          },
+          "extra": {
+            "total": 1,
+            "fixed": 1
+          },
+          "swap": {
+            "total": 1,
+            "fixed": 1
+          }
+        }
+      }
+    }
+  },
+  "ruspell_raw_projected": {
+    "clean_total": 18348,
+    "clean_rows": 1274,
+    "all_total": 32,
+    "oov_total": 25,
+    "physical_total": 18,
+    "dirty_rows": 31,
+    "changes": 75,
+    "wrong": 60,
+    "clean_damage": 57,
+    "correct": 15,
+    "all_fixed": 15,
+    "oov_fixed": 15,
+    "physical_fixed": 12,
+    "clean_rows_changed": 53,
+    "all_fixed_rows": 12,
+    "precision": 0.2,
+    "recall": 0.46875,
+    "oov_recall": 0.6,
+    "physical_recall": 0.6666666666666666,
+    "clean_damage_rate": 0.003106605624591236,
+    "by_type": {
+      "missing": {
+        "total": 19,
+        "fixed": 9
+      },
+      "substitution": {
+        "total": 11,
+        "fixed": 4
+      },
+      "extra": {
+        "total": 1,
+        "fixed": 1
+      },
+      "swap": {
+        "total": 1,
+        "fixed": 1
+      }
+    },
+    "by_domain": {
+      "GERA": {
+        "clean_total": 18348,
+        "clean_rows": 1274,
+        "all_total": 32,
+        "oov_total": 25,
+        "physical_total": 18,
+        "dirty_rows": 31,
+        "changes": 75,
+        "wrong": 60,
+        "clean_damage": 57,
+        "correct": 15,
+        "all_fixed": 15,
+        "oov_fixed": 15,
+        "physical_fixed": 12,
+        "clean_rows_changed": 53,
+        "all_fixed_rows": 12,
+        "precision": 0.2,
+        "recall": 0.46875,
+        "oov_recall": 0.6,
+        "physical_recall": 0.6666666666666666,
+        "clean_damage_rate": 0.003106605624591236,
+        "by_type": {
+          "missing": {
+            "total": 19,
+            "fixed": 9
+          },
+          "substitution": {
+            "total": 11,
+            "fixed": 4
+          },
+          "extra": {
+            "total": 1,
+            "fixed": 1
+          },
+          "swap": {
+            "total": 1,
+            "fixed": 1
+          }
+        }
+      }
+    }
+  }
+}

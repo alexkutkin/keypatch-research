@@ -1,0 +1,186 @@
+{
+  "GitHubTypoCorpusRu_test": {
+    "totals": {
+      "rows": 868,
+      "raw_exact": 8,
+      "word_exact": 149,
+      "aligned_rows": 715,
+      "clean_words": 10888,
+      "clean_words_damaged": 4,
+      "skip_token_count": 153,
+      "skip_unaligned_blocks": 25,
+      "unchanged_rows": 1,
+      "unchanged_rows_damaged": 0
+    },
+    "classes": {
+      "substitution": {
+        "total": 227,
+        "fixed": 0,
+        "changed": 0,
+        "wrong_change": 0
+      },
+      "other": {
+        "total": 152,
+        "fixed": 0,
+        "changed": 1,
+        "wrong_change": 1
+      },
+      "missing": {
+        "total": 167,
+        "fixed": 0,
+        "changed": 1,
+        "wrong_change": 1
+      },
+      "extra": {
+        "total": 90,
+        "fixed": 0,
+        "changed": 1,
+        "wrong_change": 1
+      },
+      "swap": {
+        "total": 25,
+        "fixed": 22,
+        "changed": 22,
+        "wrong_change": 0
+      }
+    },
+    "sha256": "3d07df181fdd625590628d359e1c695f5a68052a20fddd221ec709bf3439daf3"
+  },
+  "MedSpellchecker_test": {
+    "totals": {
+      "rows": 1054,
+      "raw_exact": 0,
+      "word_exact": 439,
+      "aligned_rows": 991,
+      "clean_words": 13793,
+      "clean_words_damaged": 3,
+      "skip_token_count": 63,
+      "skip_unaligned_blocks": 2
+    },
+    "classes": {
+      "substitution": {
+        "total": 439,
+        "fixed": 0,
+        "changed": 0,
+        "wrong_change": 0
+      },
+      "extra": {
+        "total": 43,
+        "fixed": 0,
+        "changed": 1,
+        "wrong_change": 1
+      },
+      "missing": {
+        "total": 95,
+        "fixed": 0,
+        "changed": 2,
+        "wrong_change": 2
+      },
+      "swap": {
+        "total": 28,
+        "fixed": 19,
+        "changed": 19,
+        "wrong_change": 0
+      },
+      "other": {
+        "total": 37,
+        "fixed": 0,
+        "changed": 0,
+        "wrong_change": 0
+      }
+    },
+    "sha256": "97044be89df51ec308e4d8253fae2ea2b8bc3982461728e914c13ae44854ef7c"
+  },
+  "MultidomainGold_test": {
+    "totals": {
+      "rows": 4106,
+      "raw_exact": 572,
+      "word_exact": 1291,
+      "aligned_rows": 3422,
+      "clean_words": 72735,
+      "clean_words_damaged": 122,
+      "skip_token_count": 684,
+      "unchanged_rows": 536,
+      "unchanged_rows_damaged": 7,
+      "skip_unaligned_blocks": 107
+    },
+    "classes": {
+      "missing": {
+        "total": 639,
+        "fixed": 0,
+        "changed": 9,
+        "wrong_change": 9
+      },
+      "other": {
+        "total": 370,
+        "fixed": 0,
+        "changed": 6,
+        "wrong_change": 6
+      },
+      "substitution": {
+        "total": 1712,
+        "fixed": 0,
+        "changed": 12,
+        "wrong_change": 12
+      },
+      "extra": {
+        "total": 351,
+        "fixed": 0,
+        "changed": 1,
+        "wrong_change": 1
+      },
+      "swap": {
+        "total": 118,
+        "fixed": 105,
+        "changed": 105,
+        "wrong_change": 0
+      }
+    },
+    "sha256": "b44a099763704acc4a96bb0e6ef2a396f90db500d9369703f96d59a994e40e04"
+  },
+  "RUSpellRU_test": {
+    "totals": {
+      "rows": 2008,
+      "raw_exact": 0,
+      "word_exact": 650,
+      "aligned_rows": 1609,
+      "clean_words": 20510,
+      "clean_words_damaged": 27,
+      "skip_token_count": 399,
+      "skip_unaligned_blocks": 28
+    },
+    "classes": {
+      "extra": {
+        "total": 137,
+        "fixed": 0,
+        "changed": 0,
+        "wrong_change": 0
+      },
+      "substitution": {
+        "total": 856,
+        "fixed": 0,
+        "changed": 8,
+        "wrong_change": 8
+      },
+      "missing": {
+        "total": 238,
+        "fixed": 0,
+        "changed": 5,
+        "wrong_change": 5
+      },
+      "swap": {
+        "total": 42,
+        "fixed": 37,
+        "changed": 37,
+        "wrong_change": 0
+      },
+      "other": {
+        "total": 225,
+        "fixed": 0,
+        "changed": 6,
+        "wrong_change": 6
+      }
+    },
+    "sha256": "bf8dc840e9bcaef4ce3285a041dc7ef83f59566679c9a85231c0984e9cf6278f"
+  }
+}

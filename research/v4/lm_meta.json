@@ -1,0 +1,9 @@
+{
+  "documents": {
+    "rus": 858126,
+    "eng": 1499890
+  },
+  "vocabulary": 197106,
+  "bigrams": 2201527,
+  "trigrams": 5537565
+}

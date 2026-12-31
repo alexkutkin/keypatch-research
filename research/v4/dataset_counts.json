@@ -1,0 +1,50 @@
+{
+  "syn_train": {
+    "swap": 880,
+    "clean": 4399,
+    "layout": 880,
+    "both": 880,
+    "layoutswap": 880,
+    "run": 879
+  },
+  "syn_val": {
+    "swap": 220,
+    "clean": 1100,
+    "layout": 220,
+    "both": 220,
+    "layoutswap": 220,
+    "run": 220
+  },
+  "syn_test": {
+    "swap": 420,
+    "clean": 2100,
+    "layout": 420,
+    "both": 420,
+    "layoutswap": 420,
+    "run": 420
+  },
+  "old_nat_train": {
+    "natural_swap": 40,
+    "clean": 40
+  },
+  "old_nat_val": {
+    "natural_swap": 14,
+    "clean": 14
+  },
+  "gh_test": {
+    "natural_swap": 20,
+    "clean": 20
+  },
+  "mobile_train": {
+    "natural_swap": 773,
+    "clean": 773
+  },
+  "mobile_test": {
+    "natural_swap": 158,
+    "clean": 158
+  },
+  "mobile_val": {
+    "natural_swap": 128,
+    "clean": 128
+  }
+}

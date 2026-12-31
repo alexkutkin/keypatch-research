@@ -1,0 +1,112 @@
+{
+  "RUSpellRU": {
+    "native": {
+      "fixed": 34,
+      "dirty": 40,
+      "changes": 39,
+      "precision": 0.8717948717948718,
+      "recall": 0.85,
+      "controls": 40,
+      "control_damage": 2,
+      "control_rate": 0.05
+    },
+    "experiment": {
+      "fixed": 35,
+      "dirty": 40,
+      "changes": 39,
+      "precision": 0.8974358974358975,
+      "recall": 0.875,
+      "controls": 40,
+      "control_damage": 1,
+      "control_rate": 0.025
+    }
+  },
+  "MultidomainGold": {
+    "native": {
+      "fixed": 99,
+      "dirty": 114,
+      "changes": 104,
+      "precision": 0.9519230769230769,
+      "recall": 0.868421052631579,
+      "controls": 114,
+      "control_damage": 1,
+      "control_rate": 0.008771929824561403
+    },
+    "experiment": {
+      "fixed": 100,
+      "dirty": 114,
+      "changes": 105,
+      "precision": 0.9523809523809523,
+      "recall": 0.8771929824561403,
+      "controls": 114,
+      "control_damage": 1,
+      "control_rate": 0.008771929824561403
+    }
+  },
+  "MedSpellchecker": {
+    "native": {
+      "fixed": 17,
+      "dirty": 24,
+      "changes": 17,
+      "precision": 1.0,
+      "recall": 0.7083333333333334,
+      "controls": 24,
+      "control_damage": 0,
+      "control_rate": 0.0
+    },
+    "experiment": {
+      "fixed": 18,
+      "dirty": 24,
+      "changes": 18,
+      "precision": 1.0,
+      "recall": 0.75,
+      "controls": 24,
+      "control_damage": 0,
+      "control_rate": 0.0
+    }
+  },
+  "GitHubRU": {
+    "native": {
+      "fixed": 14,
+      "dirty": 20,
+      "changes": 14,
+      "precision": 1.0,
+      "recall": 0.7,
+      "controls": 20,
+      "control_damage": 0,
+      "control_rate": 0.0
+    },
+    "experiment": {
+      "fixed": 14,
+      "dirty": 20,
+      "changes": 16,
+      "precision": 0.875,
+      "recall": 0.7,
+      "controls": 20,
+      "control_damage": 1,
+      "control_rate": 0.05
+    }
+  },
+  "all": {
+    "native": {
+      "fixed": 164,
+      "dirty": 198,
+      "changes": 174,
+      "precision": 0.9425287356321839,
+      "recall": 0.8282828282828283,
+      "controls": 198,
+      "control_damage": 3,
+      "control_rate": 0.015151515151515152
+    },
+    "experiment": {
+      "fixed": 167,
+      "dirty": 198,
+      "changes": 178,
+      "precision": 0.9382022471910112,
+      "recall": 0.8434343434343434,
+      "controls": 198,
+      "control_damage": 3,
+      "control_rate": 0.015151515151515152
+    }
+  }
+}

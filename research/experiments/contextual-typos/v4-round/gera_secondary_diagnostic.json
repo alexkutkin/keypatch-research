@@ -1,0 +1,19 @@
+{
+  "selected": {
+    "strict_typo_correct": 18,
+    "other_annotated_S:ORTH": 81,
+    "no_matching_single_word_annotation": 3,
+    "other_annotated_G:NOUN:CASE": 1
+  },
+  "physical": {
+    "strict_typo_correct": 18,
+    "other_annotated_S:ORTH": 28,
+    "no_matching_single_word_annotation": 1
+  },
+  "balanced": {
+    "strict_typo_correct": 23,
+    "other_annotated_S:ORTH": 89,
+    "no_matching_single_word_annotation": 13,
+    "other_annotated_G:NOUN:CASE": 1
+  }
+}

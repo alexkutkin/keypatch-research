@@ -1,0 +1,209 @@
+{
+  "selection_seed": 918273645,
+  "used_ids_excluded": 45257,
+  "old_text_hashes_excluded": 43180,
+  "rows": 3598,
+  "frozen_threshold": 1.75,
+  "frozen_gap": 0.0,
+  "model_sha256": "92dacb0b986257807dee6de1dc55a4eb8a4a336e4469d6c90952ce8035bd6dc3",
+  "by_language": {
+    "fresh_ru": {
+      "baseline": {
+        "fixed": 1038,
+        "dirty": 1331,
+        "changes": 1090,
+        "precision": 0.9522935779816514,
+        "recall": 0.7798647633358378,
+        "controls": 899,
+        "control_damage": 2,
+        "control_rate": 0.002224694104560623
+      },
+      "experiment": {
+        "fixed": 1285,
+        "dirty": 1331,
+        "changes": 1289,
+        "precision": 0.9968968192397207,
+        "recall": 0.9654395191585274,
+        "controls": 899,
+        "control_damage": 1,
+        "control_rate": 0.0011123470522803114
+      },
+      "oracle": {
+        "fixed": 1315,
+        "dirty": 1331,
+        "changes": 1315,
+        "precision": 1.0,
+        "recall": 0.9879789631855748,
+        "controls": 899,
+        "control_damage": 0,
+        "control_rate": 0.0
+      }
+    },
+    "fresh_en": {
+      "baseline": {
+        "fixed": 1179,
+        "dirty": 1315,
+        "changes": 1186,
+        "precision": 0.9940978077571669,
+        "recall": 0.8965779467680608,
+        "controls": 900,
+        "control_damage": 1,
+        "control_rate": 0.0011111111111111111
+      },
+      "experiment": {
+        "fixed": 1255,
+        "dirty": 1315,
+        "changes": 1257,
+        "precision": 0.9984089101034208,
+        "recall": 0.9543726235741445,
+        "controls": 900,
+        "control_damage": 1,
+        "control_rate": 0.0011111111111111111
+      },
+      "oracle": {
+        "fixed": 1281,
+        "dirty": 1315,
+        "changes": 1281,
+        "precision": 1.0,
+        "recall": 0.9741444866920153,
+        "controls": 900,
+        "control_damage": 0,
+        "control_rate": 0.0
+      }
+    }
+  },
+  "ru_by_class": {
+    "fresh_ru_both": {
+      "experiment": {
+        "fixed": 366,
+        "dirty": 376,
+        "changes": 366,
+        "precision": 1.0,
+        "recall": 0.973404255319149,
+        "controls": 0,
+        "control_damage": 0,
+        "control_rate": 0.0
+      },
+      "baseline": {
+        "fixed": 310,
+        "dirty": 376,
+        "changes": 321,
+        "precision": 0.9657320872274143,
+        "recall": 0.824468085106383,
+        "controls": 0,
+        "control_damage": 0,
+        "control_rate": 0.0
+      }
+    },
+    "fresh_ru_clean": {
+      "experiment": {
+        "fixed": 0,
+        "dirty": 0,
+        "changes": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "controls": 899,
+        "control_damage": 1,
+        "control_rate": 0.0011123470522803114
+      },
+      "baseline": {
+        "fixed": 0,
+        "dirty": 0,
+        "changes": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "controls": 899,
+        "control_damage": 2,
+        "control_rate": 0.002224694104560623
+      }
+    },
+    "fresh_ru_layout": {
+      "experiment": {
+        "fixed": 171,
+        "dirty": 177,
+        "changes": 173,
+        "precision": 0.9884393063583815,
+        "recall": 0.9661016949152542,
+        "controls": 0,
+        "control_damage": 0,
+        "control_rate": 0.0
+      },
+      "baseline": {
+        "fixed": 133,
+        "dirty": 177,
+        "changes": 145,
+        "precision": 0.9172413793103448,
+        "recall": 0.751412429378531,
+        "controls": 0,
+        "control_damage": 0,
+        "control_rate": 0.0
+      }
+    },
+    "fresh_ru_layoutswap": {
+      "experiment": {
+        "fixed": 174,
+        "dirty": 184,
+        "changes": 174,
+        "precision": 1.0,
+        "recall": 0.9456521739130435,
+        "controls": 0,
+        "control_damage": 0,
+        "control_rate": 0.0
+      },
+      "baseline": {
+        "fixed": 135,
+        "dirty": 184,
+        "changes": 140,
+        "precision": 0.9642857142857143,
+        "recall": 0.7336956521739131,
+        "controls": 0,
+        "control_damage": 0,
+        "control_rate": 0.0
+      }
+    },
+    "fresh_ru_run": {
+      "experiment": {
+        "fixed": 408,
+        "dirty": 424,
+        "changes": 409,
+        "precision": 0.9975550122249389,
+        "recall": 0.9622641509433962,
+        "controls": 0,
+        "control_damage": 0,
+        "control_rate": 0.0
+      },
+      "baseline": {
+        "fixed": 299,
+        "dirty": 424,
+        "changes": 321,
+        "precision": 0.9314641744548287,
+        "recall": 0.7051886792452831,
+        "controls": 0,
+        "control_damage": 0,
+        "control_rate": 0.0
+      }
+    },
+    "fresh_ru_swap": {
+      "experiment": {
+        "fixed": 166,
+        "dirty": 170,
+        "changes": 166,
+        "precision": 1.0,
+        "recall": 0.9764705882352941,
+        "controls": 0,
+        "control_damage": 0,
+        "control_rate": 0.0
+      },
+      "baseline": {
+        "fixed": 161,
+        "dirty": 170,
+        "changes": 161,
+        "precision": 1.0,
+        "recall": 0.9470588235294117,
+        "controls": 0,
+        "control_damage": 0,
+        "control_rate": 0.0
+      }
+    }
+  }
+}

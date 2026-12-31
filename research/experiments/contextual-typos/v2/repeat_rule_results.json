@@ -1,0 +1,27 @@
+{
+  "dev": {
+    "changed": 7,
+    "correct": 6,
+    "clean_damage": 1
+  },
+  "train": {
+    "changed": 20,
+    "correct": 19,
+    "clean_damage": 0
+  },
+  "MedSpellchecker_test": {
+    "changed": 2,
+    "correct": 2,
+    "clean_damage": 0
+  },
+  "MultidomainGold_test": {
+    "changed": 5,
+    "correct": 5,
+    "clean_damage": 0
+  },
+  "RUSpellRU_test": {
+    "changed": 2,
+    "correct": 1,
+    "clean_damage": 0
+  }
+}

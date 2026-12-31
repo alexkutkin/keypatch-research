@@ -1,0 +1,454 @@
+{
+  "chosen": [
+    8,
+    0,
+    0,
+    0
+  ],
+  "calibration": {
+    "baseline": {
+      "synthetic": {
+        "fixed": 399,
+        "dirty": 416,
+        "changes": 401,
+        "controls": 275,
+        "control_damage": 0,
+        "dirty_docs": 275,
+        "dirty_exact": 258,
+        "recall": 0.9591346153846154,
+        "precision": 0.9950124688279302,
+        "control_rate": 0.0,
+        "exact_dirty": 0.9381818181818182,
+        "by": {
+          "both": {
+            "docs": 74,
+            "exact": 63,
+            "dirty": 148,
+            "fixed": 137,
+            "changes": 137
+          },
+          "clean": {
+            "docs": 275,
+            "exact": 275,
+            "dirty": 0,
+            "fixed": 0,
+            "changes": 0
+          },
+          "layout": {
+            "docs": 42,
+            "exact": 39,
+            "dirty": 42,
+            "fixed": 39,
+            "changes": 39
+          },
+          "layoutswap": {
+            "docs": 50,
+            "exact": 49,
+            "dirty": 50,
+            "fixed": 49,
+            "changes": 49
+          },
+          "run": {
+            "docs": 53,
+            "exact": 51,
+            "dirty": 120,
+            "fixed": 118,
+            "changes": 120
+          },
+          "swap": {
+            "docs": 56,
+            "exact": 56,
+            "dirty": 56,
+            "fixed": 56,
+            "changes": 56
+          }
+        }
+      },
+      "natural": {
+        "fixed": 7,
+        "dirty": 7,
+        "changes": 7,
+        "controls": 7,
+        "control_damage": 0,
+        "dirty_docs": 7,
+        "dirty_exact": 7,
+        "recall": 1.0,
+        "precision": 1.0,
+        "control_rate": 0.0,
+        "exact_dirty": 1.0,
+        "by": {
+          "clean": {
+            "docs": 7,
+            "exact": 7,
+            "dirty": 0,
+            "fixed": 0,
+            "changes": 0
+          },
+          "natural_swap": {
+            "docs": 7,
+            "exact": 7,
+            "dirty": 7,
+            "fixed": 7,
+            "changes": 7
+          }
+        }
+      },
+      "technical": {
+        "fixed": 0,
+        "dirty": 0,
+        "changes": 2,
+        "controls": 92,
+        "control_damage": 2,
+        "dirty_docs": 0,
+        "dirty_exact": 0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "control_rate": 0.021739130434782608,
+        "exact_dirty": 0.0,
+        "by": {
+          "clean": {
+            "docs": 92,
+            "exact": 90,
+            "dirty": 0,
+            "fixed": 0,
+            "changes": 2
+          }
+        }
+      }
+    },
+    "chosen": {
+      "synthetic": {
+        "fixed": 413,
+        "dirty": 416,
+        "changes": 415,
+        "controls": 275,
+        "control_damage": 0,
+        "dirty_docs": 275,
+        "dirty_exact": 272,
+        "recall": 0.9927884615384616,
+        "precision": 0.9951807228915662,
+        "control_rate": 0.0,
+        "exact_dirty": 0.9890909090909091,
+        "by": {
+          "both": {
+            "docs": 74,
+            "exact": 74,
+            "dirty": 148,
+            "fixed": 148,
+            "changes": 148
+          },
+          "clean": {
+            "docs": 275,
+            "exact": 275,
+            "dirty": 0,
+            "fixed": 0,
+            "changes": 0
+          },
+          "layout": {
+            "docs": 42,
+            "exact": 42,
+            "dirty": 42,
+            "fixed": 42,
+            "changes": 42
+          },
+          "layoutswap": {
+            "docs": 50,
+            "exact": 49,
+            "dirty": 50,
+            "fixed": 49,
+            "changes": 49
+          },
+          "run": {
+            "docs": 53,
+            "exact": 51,
+            "dirty": 120,
+            "fixed": 118,
+            "changes": 120
+          },
+          "swap": {
+            "docs": 56,
+            "exact": 56,
+            "dirty": 56,
+            "fixed": 56,
+            "changes": 56
+          }
+        }
+      },
+      "natural": {
+        "fixed": 7,
+        "dirty": 7,
+        "changes": 7,
+        "controls": 7,
+        "control_damage": 0,
+        "dirty_docs": 7,
+        "dirty_exact": 7,
+        "recall": 1.0,
+        "precision": 1.0,
+        "control_rate": 0.0,
+        "exact_dirty": 1.0,
+        "by": {
+          "clean": {
+            "docs": 7,
+            "exact": 7,
+            "dirty": 0,
+            "fixed": 0,
+            "changes": 0
+          },
+          "natural_swap": {
+            "docs": 7,
+            "exact": 7,
+            "dirty": 7,
+            "fixed": 7,
+            "changes": 7
+          }
+        }
+      },
+      "technical": {
+        "fixed": 0,
+        "dirty": 0,
+        "changes": 2,
+        "controls": 92,
+        "control_damage": 2,
+        "dirty_docs": 0,
+        "dirty_exact": 0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "control_rate": 0.021739130434782608,
+        "exact_dirty": 0.0,
+        "by": {
+          "clean": {
+            "docs": 92,
+            "exact": 90,
+            "dirty": 0,
+            "fixed": 0,
+            "changes": 2
+          }
+        }
+      }
+    }
+  },
+  "audit": {
+    "synthetic": {
+      "baseline": {
+        "fixed": 378,
+        "dirty": 392,
+        "changes": 378,
+        "controls": 275,
+        "control_damage": 0,
+        "dirty_docs": 275,
+        "dirty_exact": 261,
+        "recall": 0.9642857142857143,
+        "precision": 1.0,
+        "control_rate": 0.0,
+        "exact_dirty": 0.9490909090909091,
+        "by": {
+          "both": {
+            "docs": 46,
+            "exact": 38,
+            "dirty": 92,
+            "fixed": 84,
+            "changes": 84
+          },
+          "clean": {
+            "docs": 275,
+            "exact": 275,
+            "dirty": 0,
+            "fixed": 0,
+            "changes": 0
+          },
+          "layout": {
+            "docs": 65,
+            "exact": 61,
+            "dirty": 65,
+            "fixed": 61,
+            "changes": 61
+          },
+          "layoutswap": {
+            "docs": 67,
+            "exact": 66,
+            "dirty": 67,
+            "fixed": 66,
+            "changes": 66
+          },
+          "run": {
+            "docs": 52,
+            "exact": 52,
+            "dirty": 123,
+            "fixed": 123,
+            "changes": 123
+          },
+          "swap": {
+            "docs": 45,
+            "exact": 44,
+            "dirty": 45,
+            "fixed": 44,
+            "changes": 44
+          }
+        }
+      },
+      "chosen": {
+        "fixed": 389,
+        "dirty": 392,
+        "changes": 389,
+        "controls": 275,
+        "control_damage": 0,
+        "dirty_docs": 275,
+        "dirty_exact": 272,
+        "recall": 0.9923469387755102,
+        "precision": 1.0,
+        "control_rate": 0.0,
+        "exact_dirty": 0.9890909090909091,
+        "by": {
+          "both": {
+            "docs": 46,
+            "exact": 45,
+            "dirty": 92,
+            "fixed": 91,
+            "changes": 91
+          },
+          "clean": {
+            "docs": 275,
+            "exact": 275,
+            "dirty": 0,
+            "fixed": 0,
+            "changes": 0
+          },
+          "layout": {
+            "docs": 65,
+            "exact": 65,
+            "dirty": 65,
+            "fixed": 65,
+            "changes": 65
+          },
+          "layoutswap": {
+            "docs": 67,
+            "exact": 66,
+            "dirty": 67,
+            "fixed": 66,
+            "changes": 66
+          },
+          "run": {
+            "docs": 52,
+            "exact": 52,
+            "dirty": 123,
+            "fixed": 123,
+            "changes": 123
+          },
+          "swap": {
+            "docs": 45,
+            "exact": 44,
+            "dirty": 45,
+            "fixed": 44,
+            "changes": 44
+          }
+        }
+      }
+    },
+    "natural": {
+      "baseline": {
+        "fixed": 7,
+        "dirty": 7,
+        "changes": 7,
+        "controls": 7,
+        "control_damage": 0,
+        "dirty_docs": 7,
+        "dirty_exact": 7,
+        "recall": 1.0,
+        "precision": 1.0,
+        "control_rate": 0.0,
+        "exact_dirty": 1.0,
+        "by": {
+          "clean": {
+            "docs": 7,
+            "exact": 7,
+            "dirty": 0,
+            "fixed": 0,
+            "changes": 0
+          },
+          "natural_swap": {
+            "docs": 7,
+            "exact": 7,
+            "dirty": 7,
+            "fixed": 7,
+            "changes": 7
+          }
+        }
+      },
+      "chosen": {
+        "fixed": 7,
+        "dirty": 7,
+        "changes": 7,
+        "controls": 7,
+        "control_damage": 0,
+        "dirty_docs": 7,
+        "dirty_exact": 7,
+        "recall": 1.0,
+        "precision": 1.0,
+        "control_rate": 0.0,
+        "exact_dirty": 1.0,
+        "by": {
+          "clean": {
+            "docs": 7,
+            "exact": 7,
+            "dirty": 0,
+            "fixed": 0,
+            "changes": 0
+          },
+          "natural_swap": {
+            "docs": 7,
+            "exact": 7,
+            "dirty": 7,
+            "fixed": 7,
+            "changes": 7
+          }
+        }
+      }
+    },
+    "technical": {
+      "baseline": {
+        "fixed": 0,
+        "dirty": 0,
+        "changes": 4,
+        "controls": 115,
+        "control_damage": 3,
+        "dirty_docs": 0,
+        "dirty_exact": 0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "control_rate": 0.02608695652173913,
+        "exact_dirty": 0.0,
+        "by": {
+          "clean": {
+            "docs": 115,
+            "exact": 112,
+            "dirty": 0,
+            "fixed": 0,
+            "changes": 4
+          }
+        }
+      },
+      "chosen": {
+        "fixed": 0,
+        "dirty": 0,
+        "changes": 5,
+        "controls": 115,
+        "control_damage": 4,
+        "dirty_docs": 0,
+        "dirty_exact": 0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "control_rate": 0.034782608695652174,
+        "exact_dirty": 0.0,
+        "by": {
+          "clean": {
+            "docs": 115,
+            "exact": 111,
+            "dirty": 0,
+            "fixed": 0,
+            "changes": 5
+          }
+        }
+      }
+    }
+  }
+}

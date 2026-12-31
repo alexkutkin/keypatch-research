@@ -1,0 +1,531 @@
+{
+  "stage": "oov",
+  "gate_met_dev": true,
+  "dev": {
+    "method": "gate",
+    "threshold": 0.762421052631579,
+    "margin": 0.0,
+    "changes": 181,
+    "correct": 172,
+    "wrong": 9,
+    "precision": 0.9502762430939227,
+    "clean_damage": 3,
+    "clean_total": 5635,
+    "mechanical_fixed": 172,
+    "mechanical_total": 312,
+    "recall": 0.5512820512820513,
+    "oov_fixed": 170,
+    "oov_total": 222,
+    "oov_recall": 0.7657657657657657,
+    "by": {
+      "same": {
+        "changed": 3,
+        "wrong": 3
+      },
+      "extra": {
+        "changed": 47,
+        "fixed": 47
+      },
+      "missing": {
+        "changed": 60,
+        "fixed": 58,
+        "wrong": 2
+      },
+      "swap": {
+        "changed": 12,
+        "fixed": 12
+      },
+      "substitution": {
+        "changed": 55,
+        "fixed": 55
+      },
+      "other": {
+        "changed": 4,
+        "wrong": 4
+      }
+    }
+  },
+  "dev_exploratory": {
+    "method": "gate",
+    "threshold": 0.3369473684210526,
+    "margin": 0.0,
+    "changes": 218,
+    "correct": 195,
+    "wrong": 23,
+    "precision": 0.8944954128440367,
+    "clean_damage": 10,
+    "clean_total": 5635,
+    "mechanical_fixed": 195,
+    "mechanical_total": 312,
+    "recall": 0.625,
+    "oov_fixed": 193,
+    "oov_total": 222,
+    "oov_recall": 0.8693693693693694,
+    "by": {
+      "same": {
+        "changed": 10,
+        "wrong": 10
+      },
+      "extra": {
+        "changed": 47,
+        "fixed": 47
+      },
+      "substitution": {
+        "changed": 73,
+        "fixed": 71,
+        "wrong": 2
+      },
+      "missing": {
+        "changed": 68,
+        "fixed": 64,
+        "wrong": 4
+      },
+      "swap": {
+        "changed": 13,
+        "fixed": 13
+      },
+      "other": {
+        "changed": 7,
+        "wrong": 7
+      }
+    }
+  },
+  "test": {
+    "GitHubTypoCorpusRu_test": {
+      "safe": {
+        "method": "gate",
+        "threshold": 0.762421052631579,
+        "margin": 0.0,
+        "changes": 79,
+        "correct": 75,
+        "wrong": 4,
+        "precision": 0.9493670886075949,
+        "clean_damage": 2,
+        "clean_total": 3368,
+        "mechanical_fixed": 75,
+        "mechanical_total": 125,
+        "recall": 0.6,
+        "oov_fixed": 75,
+        "oov_total": 87,
+        "oov_recall": 0.8620689655172413,
+        "by": {
+          "substitution": {
+            "changed": 24,
+            "fixed": 24
+          },
+          "extra": {
+            "changed": 15,
+            "fixed": 15
+          },
+          "missing": {
+            "changed": 27,
+            "fixed": 27
+          },
+          "swap": {
+            "changed": 9,
+            "fixed": 9
+          },
+          "same": {
+            "changed": 2,
+            "wrong": 2
+          },
+          "other": {
+            "changed": 2,
+            "wrong": 2
+          }
+        }
+      },
+      "exploratory": {
+        "method": "gate",
+        "threshold": 0.3369473684210526,
+        "margin": 0.0,
+        "changes": 85,
+        "correct": 79,
+        "wrong": 6,
+        "precision": 0.9294117647058824,
+        "clean_damage": 2,
+        "clean_total": 3368,
+        "mechanical_fixed": 79,
+        "mechanical_total": 125,
+        "recall": 0.632,
+        "oov_fixed": 79,
+        "oov_total": 87,
+        "oov_recall": 0.9080459770114943,
+        "by": {
+          "substitution": {
+            "changed": 26,
+            "fixed": 26
+          },
+          "extra": {
+            "changed": 16,
+            "fixed": 16
+          },
+          "missing": {
+            "changed": 30,
+            "fixed": 28,
+            "wrong": 2
+          },
+          "swap": {
+            "changed": 9,
+            "fixed": 9
+          },
+          "same": {
+            "changed": 2,
+            "wrong": 2
+          },
+          "other": {
+            "changed": 2,
+            "wrong": 2
+          }
+        }
+      },
+      "oracle": 82
+    },
+    "MedSpellchecker_test": {
+      "safe": {
+        "method": "gate",
+        "threshold": 0.762421052631579,
+        "margin": 0.0,
+        "changes": 30,
+        "correct": 27,
+        "wrong": 3,
+        "precision": 0.9,
+        "clean_damage": 0,
+        "clean_total": 2399,
+        "mechanical_fixed": 27,
+        "mechanical_total": 114,
+        "recall": 0.23684210526315788,
+        "oov_fixed": 27,
+        "oov_total": 37,
+        "oov_recall": 0.7297297297297297,
+        "by": {
+          "swap": {
+            "changed": 6,
+            "fixed": 6
+          },
+          "extra": {
+            "changed": 11,
+            "fixed": 10,
+            "wrong": 1
+          },
+          "missing": {
+            "changed": 11,
+            "fixed": 10,
+            "wrong": 1
+          },
+          "substitution": {
+            "changed": 1,
+            "fixed": 1
+          },
+          "other": {
+            "changed": 1,
+            "wrong": 1
+          }
+        }
+      },
+      "exploratory": {
+        "method": "gate",
+        "threshold": 0.3369473684210526,
+        "margin": 0.0,
+        "changes": 36,
+        "correct": 30,
+        "wrong": 6,
+        "precision": 0.8333333333333334,
+        "clean_damage": 3,
+        "clean_total": 2399,
+        "mechanical_fixed": 30,
+        "mechanical_total": 114,
+        "recall": 0.2631578947368421,
+        "oov_fixed": 30,
+        "oov_total": 37,
+        "oov_recall": 0.8108108108108109,
+        "by": {
+          "swap": {
+            "changed": 6,
+            "fixed": 6
+          },
+          "extra": {
+            "changed": 11,
+            "fixed": 10,
+            "wrong": 1
+          },
+          "same": {
+            "changed": 3,
+            "wrong": 3
+          },
+          "missing": {
+            "changed": 13,
+            "fixed": 12,
+            "wrong": 1
+          },
+          "substitution": {
+            "changed": 2,
+            "fixed": 2
+          },
+          "other": {
+            "changed": 1,
+            "wrong": 1
+          }
+        }
+      },
+      "oracle": 33
+    },
+    "MultidomainGold_test": {
+      "safe": {
+        "method": "gate",
+        "threshold": 0.762421052631579,
+        "margin": 0.0,
+        "changes": 68,
+        "correct": 59,
+        "wrong": 9,
+        "precision": 0.8676470588235294,
+        "clean_damage": 7,
+        "clean_total": 2707,
+        "mechanical_fixed": 59,
+        "mechanical_total": 127,
+        "recall": 0.4645669291338583,
+        "oov_fixed": 59,
+        "oov_total": 81,
+        "oov_recall": 0.7283950617283951,
+        "by": {
+          "same": {
+            "changed": 7,
+            "wrong": 7
+          },
+          "substitution": {
+            "changed": 18,
+            "fixed": 18
+          },
+          "missing": {
+            "changed": 25,
+            "fixed": 25
+          },
+          "extra": {
+            "changed": 10,
+            "fixed": 10
+          },
+          "swap": {
+            "changed": 6,
+            "fixed": 6
+          },
+          "other": {
+            "changed": 2,
+            "wrong": 2
+          }
+        }
+      },
+      "exploratory": {
+        "method": "gate",
+        "threshold": 0.3369473684210526,
+        "margin": 0.0,
+        "changes": 84,
+        "correct": 69,
+        "wrong": 15,
+        "precision": 0.8214285714285714,
+        "clean_damage": 10,
+        "clean_total": 2707,
+        "mechanical_fixed": 69,
+        "mechanical_total": 127,
+        "recall": 0.5433070866141733,
+        "oov_fixed": 69,
+        "oov_total": 81,
+        "oov_recall": 0.8518518518518519,
+        "by": {
+          "same": {
+            "changed": 10,
+            "wrong": 10
+          },
+          "substitution": {
+            "changed": 25,
+            "fixed": 24,
+            "wrong": 1
+          },
+          "missing": {
+            "changed": 28,
+            "fixed": 28
+          },
+          "extra": {
+            "changed": 12,
+            "fixed": 11,
+            "wrong": 1
+          },
+          "swap": {
+            "changed": 6,
+            "fixed": 6
+          },
+          "other": {
+            "changed": 3,
+            "wrong": 3
+          }
+        }
+      },
+      "oracle": 79
+    },
+    "RUSpellRU_test": {
+      "safe": {
+        "method": "gate",
+        "threshold": 0.762421052631579,
+        "margin": 0.0,
+        "changes": 67,
+        "correct": 64,
+        "wrong": 3,
+        "precision": 0.9552238805970149,
+        "clean_damage": 1,
+        "clean_total": 2482,
+        "mechanical_fixed": 64,
+        "mechanical_total": 144,
+        "recall": 0.4444444444444444,
+        "oov_fixed": 63,
+        "oov_total": 80,
+        "oov_recall": 0.7875,
+        "by": {
+          "extra": {
+            "changed": 18,
+            "fixed": 18
+          },
+          "swap": {
+            "changed": 6,
+            "fixed": 6
+          },
+          "missing": {
+            "changed": 15,
+            "fixed": 15
+          },
+          "substitution": {
+            "changed": 25,
+            "fixed": 25
+          },
+          "other": {
+            "changed": 2,
+            "wrong": 2
+          },
+          "same": {
+            "changed": 1,
+            "wrong": 1
+          }
+        }
+      },
+      "exploratory": {
+        "method": "gate",
+        "threshold": 0.3369473684210526,
+        "margin": 0.0,
+        "changes": 79,
+        "correct": 73,
+        "wrong": 6,
+        "precision": 0.9240506329113924,
+        "clean_damage": 1,
+        "clean_total": 2482,
+        "mechanical_fixed": 73,
+        "mechanical_total": 144,
+        "recall": 0.5069444444444444,
+        "oov_fixed": 72,
+        "oov_total": 80,
+        "oov_recall": 0.9,
+        "by": {
+          "extra": {
+            "changed": 19,
+            "fixed": 19
+          },
+          "swap": {
+            "changed": 6,
+            "fixed": 6
+          },
+          "other": {
+            "changed": 4,
+            "wrong": 4
+          },
+          "missing": {
+            "changed": 16,
+            "fixed": 16
+          },
+          "substitution": {
+            "changed": 33,
+            "fixed": 32,
+            "wrong": 1
+          },
+          "same": {
+            "changed": 1,
+            "wrong": 1
+          }
+        }
+      },
+      "oracle": 79
+    },
+    "RNC": {
+      "safe": {
+        "method": "gate",
+        "threshold": 0.762421052631579,
+        "margin": 0.0,
+        "changes": 11,
+        "correct": 11,
+        "wrong": 0,
+        "precision": 1.0,
+        "clean_damage": 0,
+        "clean_total": 2237,
+        "mechanical_fixed": 11,
+        "mechanical_total": 67,
+        "recall": 0.16417910447761194,
+        "oov_fixed": 11,
+        "oov_total": 28,
+        "oov_recall": 0.39285714285714285,
+        "by": {
+          "substitution": {
+            "changed": 6,
+            "fixed": 6
+          },
+          "missing": {
+            "changed": 4,
+            "fixed": 4
+          },
+          "extra": {
+            "changed": 1,
+            "fixed": 1
+          },
+          "swap": {}
+        }
+      },
+      "exploratory": {
+        "method": "gate",
+        "threshold": 0.3369473684210526,
+        "margin": 0.0,
+        "changes": 26,
+        "correct": 17,
+        "wrong": 9,
+        "precision": 0.6538461538461539,
+        "clean_damage": 5,
+        "clean_total": 2237,
+        "mechanical_fixed": 17,
+        "mechanical_total": 67,
+        "recall": 0.2537313432835821,
+        "oov_fixed": 17,
+        "oov_total": 28,
+        "oov_recall": 0.6071428571428571,
+        "by": {
+          "substitution": {
+            "changed": 10,
+            "fixed": 9,
+            "wrong": 1
+          },
+          "same": {
+            "changed": 5,
+            "wrong": 5
+          },
+          "other": {
+            "changed": 3,
+            "wrong": 3
+          },
+          "missing": {
+            "changed": 6,
+            "fixed": 6
+          },
+          "extra": {
+            "changed": 2,
+            "fixed": 2
+          },
+          "swap": {}
+        }
+      },
+      "oracle": 24
+    }
+  }
+}

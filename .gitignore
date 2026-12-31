@@ -1,0 +1,27 @@
+# Local experiment state
+.venv/
+deps/
+__pycache__/
+*.pyc
+*.log
+.vscode/
+.DS_Store
+# Research downloads, count arrays and local corpora
+research/v2/*.bz2
+research/v3/*.dat
+research/v3/*.jsonl
+research/v3/*_train.json
+research/v3/*_test.json
+research/v3/jfleg_*
+research/v4/github_ru.json
+research/v4/med_ru.json
+research/v4/typing_en.jsonl
+research/v4/*.jsonl
+research/v4/*_keys.npy
+research/v4/*_vals.npy
+research/v4/unigram.npy
+research/v4/vocab.json
+research/hf-cache/
+
+research/data/*.tsv
+research/data/terms.txt

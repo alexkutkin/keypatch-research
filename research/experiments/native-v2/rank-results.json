@@ -1,0 +1,2280 @@
+{
+  "frozen_linear": {
+    "syn": {
+      "fixed": 1371,
+      "dirty": 1631,
+      "changes": 1409,
+      "precision": 0.9730305180979418,
+      "recall": 0.8405885959534029,
+      "controls": 1100,
+      "control_damage": 3,
+      "control_rate": 0.0027272727272727275
+    },
+    "natural": {
+      "fixed": 106,
+      "dirty": 142,
+      "changes": 115,
+      "precision": 0.9217391304347826,
+      "recall": 0.7464788732394366,
+      "controls": 142,
+      "control_damage": 1,
+      "control_rate": 0.007042253521126761
+    },
+    "tech": {
+      "fixed": 0,
+      "dirty": 0,
+      "changes": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "controls": 207,
+      "control_damage": 1,
+      "control_rate": 0.004830917874396135
+    }
+  },
+  "candidate_oracle": {
+    "syn": {
+      "fixed": 1401,
+      "dirty": 1631,
+      "changes": 1439,
+      "precision": 0.9735927727588604,
+      "recall": 0.858982219497241,
+      "controls": 1100,
+      "control_damage": 0,
+      "control_rate": 0.0
+    },
+    "natural": {
+      "fixed": 116,
+      "dirty": 142,
+      "changes": 116,
+      "precision": 1.0,
+      "recall": 0.8169014084507042,
+      "controls": 142,
+      "control_damage": 0,
+      "control_rate": 0.0
+    },
+    "tech": {
+      "fixed": 0,
+      "dirty": 0,
+      "changes": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "controls": 207,
+      "control_damage": 0,
+      "control_rate": 0.0
+    }
+  },
+  "baseline_breakdown": {
+    "syn_en_both": {
+      "fixed": 237,
+      "dirty": 268,
+      "changes": 239,
+      "precision": 0.9916317991631799,
+      "recall": 0.8843283582089553,
+      "controls": 0,
+      "control_damage": 0,
+      "control_rate": 0.0
+    },
+    "syn_en_clean": {
+      "fixed": 0,
+      "dirty": 0,
+      "changes": 2,
+      "precision": 0.0,
+      "recall": 0.0,
+      "controls": 697,
+      "control_damage": 2,
+      "control_rate": 0.0028694404591104736
+    },
+    "syn_en_layout": {
+      "fixed": 119,
+      "dirty": 141,
+      "changes": 121,
+      "precision": 0.9834710743801653,
+      "recall": 0.8439716312056738,
+      "controls": 0,
+      "control_damage": 0,
+      "control_rate": 0.0
+    },
+    "syn_en_layoutswap": {
+      "fixed": 115,
+      "dirty": 136,
+      "changes": 122,
+      "precision": 0.9426229508196722,
+      "recall": 0.8455882352941176,
+      "controls": 0,
+      "control_damage": 0,
+      "control_rate": 0.0
+    },
+    "syn_en_run": {
+      "fixed": 303,
+      "dirty": 345,
+      "changes": 306,
+      "precision": 0.9901960784313726,
+      "recall": 0.8782608695652174,
+      "controls": 0,
+      "control_damage": 0,
+      "control_rate": 0.0
+    },
+    "syn_en_swap": {
+      "fixed": 137,
+      "dirty": 148,
+      "changes": 137,
+      "precision": 1.0,
+      "recall": 0.9256756756756757,
+      "controls": 0,
+      "control_damage": 0,
+      "control_rate": 0.0
+    },
+    "syn_ru_both": {
+      "fixed": 143,
+      "dirty": 172,
+      "changes": 146,
+      "precision": 0.9794520547945206,
+      "recall": 0.8313953488372093,
+      "controls": 0,
+      "control_damage": 0,
+      "control_rate": 0.0
+    },
+    "syn_ru_clean": {
+      "fixed": 0,
+      "dirty": 0,
+      "changes": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "controls": 403,
+      "control_damage": 1,
+      "control_rate": 0.0024813895781637717
+    },
+    "syn_ru_layout": {
+      "fixed": 60,
+      "dirty": 79,
+      "changes": 64,
+      "precision": 0.9375,
+      "recall": 0.759493670886076,
+      "controls": 0,
+      "control_damage": 0,
+      "control_rate": 0.0
+    },
+    "syn_ru_layoutswap": {
+      "fixed": 55,
+      "dirty": 84,
+      "changes": 61,
+      "precision": 0.9016393442622951,
+      "recall": 0.6547619047619048,
+      "controls": 0,
+      "control_damage": 0,
+      "control_rate": 0.0
+    },
+    "syn_ru_run": {
+      "fixed": 134,
+      "dirty": 186,
+      "changes": 142,
+      "precision": 0.9436619718309859,
+      "recall": 0.7204301075268817,
+      "controls": 0,
+      "control_damage": 0,
+      "control_rate": 0.0
+    },
+    "syn_ru_swap": {
+      "fixed": 68,
+      "dirty": 72,
+      "changes": 68,
+      "precision": 1.0,
+      "recall": 0.9444444444444444,
+      "controls": 0,
+      "control_damage": 0,
+      "control_rate": 0.0
+    }
+  },
+  "oracle_breakdown": {
+    "syn_en_both": {
+      "fixed": 243,
+      "dirty": 268,
+      "changes": 247,
+      "precision": 0.9838056680161943,
+      "recall": 0.9067164179104478,
+      "controls": 0,
+      "control_damage": 0,
+      "control_rate": 0.0
+    },
+    "syn_en_clean": {
+      "fixed": 0,
+      "dirty": 0,
+      "changes": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "controls": 697,
+      "control_damage": 0,
+      "control_rate": 0.0
+    },
+    "syn_en_layout": {
+      "fixed": 119,
+      "dirty": 141,
+      "changes": 123,
+      "precision": 0.967479674796748,
+      "recall": 0.8439716312056738,
+      "controls": 0,
+      "control_damage": 0,
+      "control_rate": 0.0
+    },
+    "syn_en_layoutswap": {
+      "fixed": 124,
+      "dirty": 136,
+      "changes": 127,
+      "precision": 0.9763779527559056,
+      "recall": 0.9117647058823529,
+      "controls": 0,
+      "control_damage": 0,
+      "control_rate": 0.0
+    },
+    "syn_en_run": {
+      "fixed": 303,
+      "dirty": 345,
+      "changes": 307,
+      "precision": 0.9869706840390879,
+      "recall": 0.8782608695652174,
+      "controls": 0,
+      "control_damage": 0,
+      "control_rate": 0.0
+    },
+    "syn_en_swap": {
+      "fixed": 142,
+      "dirty": 148,
+      "changes": 142,
+      "precision": 1.0,
+      "recall": 0.9594594594594594,
+      "controls": 0,
+      "control_damage": 0,
+      "control_rate": 0.0
+    },
+    "syn_ru_both": {
+      "fixed": 145,
+      "dirty": 172,
+      "changes": 150,
+      "precision": 0.9666666666666667,
+      "recall": 0.8430232558139535,
+      "controls": 0,
+      "control_damage": 0,
+      "control_rate": 0.0
+    },
+    "syn_ru_clean": {
+      "fixed": 0,
+      "dirty": 0,
+      "changes": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "controls": 403,
+      "control_damage": 0,
+      "control_rate": 0.0
+    },
+    "syn_ru_layout": {
+      "fixed": 60,
+      "dirty": 79,
+      "changes": 65,
+      "precision": 0.9230769230769231,
+      "recall": 0.759493670886076,
+      "controls": 0,
+      "control_damage": 0,
+      "control_rate": 0.0
+    },
+    "syn_ru_layoutswap": {
+      "fixed": 63,
+      "dirty": 84,
+      "changes": 68,
+      "precision": 0.9264705882352942,
+      "recall": 0.75,
+      "controls": 0,
+      "control_damage": 0,
+      "control_rate": 0.0
+    },
+    "syn_ru_run": {
+      "fixed": 134,
+      "dirty": 186,
+      "changes": 142,
+      "precision": 0.9436619718309859,
+      "recall": 0.7204301075268817,
+      "controls": 0,
+      "control_damage": 0,
+      "control_rate": 0.0
+    },
+    "syn_ru_swap": {
+      "fixed": 68,
+      "dirty": 72,
+      "changes": 68,
+      "precision": 1.0,
+      "recall": 0.9444444444444444,
+      "controls": 0,
+      "control_damage": 0,
+      "control_rate": 0.0
+    }
+  },
+  "models": [
+    {
+      "extra_context": false,
+      "leaves": 8,
+      "iters": 100,
+      "positive_weight": 1,
+      "threshold": 1.75,
+      "gap": 0.0,
+      "objective": 0.8109120387561419,
+      "metrics": {
+        "syn": {
+          "fixed": 1373,
+          "dirty": 1631,
+          "changes": 1406,
+          "precision": 0.9765291607396871,
+          "recall": 0.841814837522992,
+          "controls": 1100,
+          "control_damage": 1,
+          "control_rate": 0.0009090909090909091
+        },
+        "natural": {
+          "fixed": 107,
+          "dirty": 142,
+          "changes": 114,
+          "precision": 0.9385964912280702,
+          "recall": 0.7535211267605634,
+          "controls": 142,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "tech": {
+          "fixed": 0,
+          "dirty": 0,
+          "changes": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "controls": 207,
+          "control_damage": 1,
+          "control_rate": 0.004830917874396135
+        }
+      },
+      "breakdown": {
+        "syn_en_both": {
+          "fixed": 239,
+          "dirty": 268,
+          "changes": 241,
+          "precision": 0.991701244813278,
+          "recall": 0.8917910447761194,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_clean": {
+          "fixed": 0,
+          "dirty": 0,
+          "changes": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "controls": 697,
+          "control_damage": 1,
+          "control_rate": 0.0014347202295552368
+        },
+        "syn_en_layout": {
+          "fixed": 119,
+          "dirty": 141,
+          "changes": 121,
+          "precision": 0.9834710743801653,
+          "recall": 0.8439716312056738,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_layoutswap": {
+          "fixed": 115,
+          "dirty": 136,
+          "changes": 120,
+          "precision": 0.9583333333333334,
+          "recall": 0.8455882352941176,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_run": {
+          "fixed": 303,
+          "dirty": 345,
+          "changes": 305,
+          "precision": 0.9934426229508196,
+          "recall": 0.8782608695652174,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_swap": {
+          "fixed": 138,
+          "dirty": 148,
+          "changes": 139,
+          "precision": 0.9928057553956835,
+          "recall": 0.9324324324324325,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_both": {
+          "fixed": 143,
+          "dirty": 172,
+          "changes": 145,
+          "precision": 0.9862068965517241,
+          "recall": 0.8313953488372093,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_clean": {
+          "fixed": 0,
+          "dirty": 0,
+          "changes": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "controls": 403,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_layout": {
+          "fixed": 60,
+          "dirty": 79,
+          "changes": 64,
+          "precision": 0.9375,
+          "recall": 0.759493670886076,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_layoutswap": {
+          "fixed": 55,
+          "dirty": 84,
+          "changes": 61,
+          "precision": 0.9016393442622951,
+          "recall": 0.6547619047619048,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_run": {
+          "fixed": 133,
+          "dirty": 186,
+          "changes": 141,
+          "precision": 0.9432624113475178,
+          "recall": 0.7150537634408602,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_swap": {
+          "fixed": 68,
+          "dirty": 72,
+          "changes": 68,
+          "precision": 1.0,
+          "recall": 0.9444444444444444,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        }
+      },
+      "elapsed_s": 0.3931053469999597
+    },
+    {
+      "extra_context": false,
+      "leaves": 8,
+      "iters": 100,
+      "positive_weight": 4,
+      "threshold": 2.5,
+      "gap": 0.0,
+      "objective": 0.8218931615443735,
+      "metrics": {
+        "syn": {
+          "fixed": 1382,
+          "dirty": 1631,
+          "changes": 1422,
+          "precision": 0.9718706047819972,
+          "recall": 0.8473329245861435,
+          "controls": 1100,
+          "control_damage": 2,
+          "control_rate": 0.0018181818181818182
+        },
+        "natural": {
+          "fixed": 110,
+          "dirty": 142,
+          "changes": 119,
+          "precision": 0.9243697478991597,
+          "recall": 0.7746478873239436,
+          "controls": 142,
+          "control_damage": 1,
+          "control_rate": 0.007042253521126761
+        },
+        "tech": {
+          "fixed": 0,
+          "dirty": 0,
+          "changes": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "controls": 207,
+          "control_damage": 2,
+          "control_rate": 0.00966183574879227
+        }
+      },
+      "breakdown": {
+        "syn_en_both": {
+          "fixed": 242,
+          "dirty": 268,
+          "changes": 247,
+          "precision": 0.979757085020243,
+          "recall": 0.9029850746268657,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_clean": {
+          "fixed": 0,
+          "dirty": 0,
+          "changes": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "controls": 697,
+          "control_damage": 2,
+          "control_rate": 0.0028694404591104736
+        },
+        "syn_en_layout": {
+          "fixed": 119,
+          "dirty": 141,
+          "changes": 122,
+          "precision": 0.9754098360655737,
+          "recall": 0.8439716312056738,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_layoutswap": {
+          "fixed": 117,
+          "dirty": 136,
+          "changes": 122,
+          "precision": 0.9590163934426229,
+          "recall": 0.8602941176470589,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_run": {
+          "fixed": 301,
+          "dirty": 345,
+          "changes": 305,
+          "precision": 0.9868852459016394,
+          "recall": 0.8724637681159421,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_swap": {
+          "fixed": 139,
+          "dirty": 148,
+          "changes": 139,
+          "precision": 1.0,
+          "recall": 0.9391891891891891,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_both": {
+          "fixed": 143,
+          "dirty": 172,
+          "changes": 146,
+          "precision": 0.9794520547945206,
+          "recall": 0.8313953488372093,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_clean": {
+          "fixed": 0,
+          "dirty": 0,
+          "changes": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "controls": 403,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_layout": {
+          "fixed": 60,
+          "dirty": 79,
+          "changes": 64,
+          "precision": 0.9375,
+          "recall": 0.759493670886076,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_layoutswap": {
+          "fixed": 59,
+          "dirty": 84,
+          "changes": 65,
+          "precision": 0.9076923076923077,
+          "recall": 0.7023809523809523,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_run": {
+          "fixed": 134,
+          "dirty": 186,
+          "changes": 142,
+          "precision": 0.9436619718309859,
+          "recall": 0.7204301075268817,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_swap": {
+          "fixed": 68,
+          "dirty": 72,
+          "changes": 68,
+          "precision": 1.0,
+          "recall": 0.9444444444444444,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        }
+      },
+      "elapsed_s": 0.33312343200003625
+    },
+    {
+      "extra_context": false,
+      "leaves": 15,
+      "iters": 160,
+      "positive_weight": 1,
+      "threshold": 2.5,
+      "gap": 0.0,
+      "objective": 0.7787657274116805,
+      "metrics": {
+        "syn": {
+          "fixed": 1348,
+          "dirty": 1631,
+          "changes": 1372,
+          "precision": 0.9825072886297376,
+          "recall": 0.826486817903127,
+          "controls": 1100,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "natural": {
+          "fixed": 98,
+          "dirty": 142,
+          "changes": 102,
+          "precision": 0.9607843137254902,
+          "recall": 0.6901408450704225,
+          "controls": 142,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "tech": {
+          "fixed": 0,
+          "dirty": 0,
+          "changes": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "controls": 207,
+          "control_damage": 1,
+          "control_rate": 0.004830917874396135
+        }
+      },
+      "breakdown": {
+        "syn_en_both": {
+          "fixed": 231,
+          "dirty": 268,
+          "changes": 233,
+          "precision": 0.9914163090128756,
+          "recall": 0.8619402985074627,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_clean": {
+          "fixed": 0,
+          "dirty": 0,
+          "changes": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "controls": 697,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_layout": {
+          "fixed": 119,
+          "dirty": 141,
+          "changes": 121,
+          "precision": 0.9834710743801653,
+          "recall": 0.8439716312056738,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_layoutswap": {
+          "fixed": 110,
+          "dirty": 136,
+          "changes": 114,
+          "precision": 0.9649122807017544,
+          "recall": 0.8088235294117647,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_run": {
+          "fixed": 301,
+          "dirty": 345,
+          "changes": 303,
+          "precision": 0.9933993399339934,
+          "recall": 0.8724637681159421,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_swap": {
+          "fixed": 131,
+          "dirty": 148,
+          "changes": 131,
+          "precision": 1.0,
+          "recall": 0.8851351351351351,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_both": {
+          "fixed": 142,
+          "dirty": 172,
+          "changes": 143,
+          "precision": 0.993006993006993,
+          "recall": 0.8255813953488372,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_clean": {
+          "fixed": 0,
+          "dirty": 0,
+          "changes": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "controls": 403,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_layout": {
+          "fixed": 59,
+          "dirty": 79,
+          "changes": 61,
+          "precision": 0.9672131147540983,
+          "recall": 0.7468354430379747,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_layoutswap": {
+          "fixed": 55,
+          "dirty": 84,
+          "changes": 58,
+          "precision": 0.9482758620689655,
+          "recall": 0.6547619047619048,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_run": {
+          "fixed": 132,
+          "dirty": 186,
+          "changes": 140,
+          "precision": 0.9428571428571428,
+          "recall": 0.7096774193548387,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_swap": {
+          "fixed": 68,
+          "dirty": 72,
+          "changes": 68,
+          "precision": 1.0,
+          "recall": 0.9444444444444444,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        }
+      },
+      "elapsed_s": 0.45299516199997925
+    },
+    {
+      "extra_context": false,
+      "leaves": 15,
+      "iters": 160,
+      "positive_weight": 4,
+      "threshold": 3.75,
+      "gap": 0.0,
+      "objective": 0.7901453787100283,
+      "metrics": {
+        "syn": {
+          "fixed": 1358,
+          "dirty": 1631,
+          "changes": 1383,
+          "precision": 0.9819233550253073,
+          "recall": 0.8326180257510729,
+          "controls": 1100,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "natural": {
+          "fixed": 101,
+          "dirty": 142,
+          "changes": 106,
+          "precision": 0.9528301886792453,
+          "recall": 0.7112676056338029,
+          "controls": 142,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "tech": {
+          "fixed": 0,
+          "dirty": 0,
+          "changes": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "controls": 207,
+          "control_damage": 1,
+          "control_rate": 0.004830917874396135
+        }
+      },
+      "breakdown": {
+        "syn_en_both": {
+          "fixed": 232,
+          "dirty": 268,
+          "changes": 234,
+          "precision": 0.9914529914529915,
+          "recall": 0.8656716417910447,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_clean": {
+          "fixed": 0,
+          "dirty": 0,
+          "changes": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "controls": 697,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_layout": {
+          "fixed": 119,
+          "dirty": 141,
+          "changes": 121,
+          "precision": 0.9834710743801653,
+          "recall": 0.8439716312056738,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_layoutswap": {
+          "fixed": 112,
+          "dirty": 136,
+          "changes": 116,
+          "precision": 0.9655172413793104,
+          "recall": 0.8235294117647058,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_run": {
+          "fixed": 301,
+          "dirty": 345,
+          "changes": 303,
+          "precision": 0.9933993399339934,
+          "recall": 0.8724637681159421,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_swap": {
+          "fixed": 136,
+          "dirty": 148,
+          "changes": 136,
+          "precision": 1.0,
+          "recall": 0.918918918918919,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_both": {
+          "fixed": 142,
+          "dirty": 172,
+          "changes": 144,
+          "precision": 0.9861111111111112,
+          "recall": 0.8255813953488372,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_clean": {
+          "fixed": 0,
+          "dirty": 0,
+          "changes": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "controls": 403,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_layout": {
+          "fixed": 59,
+          "dirty": 79,
+          "changes": 61,
+          "precision": 0.9672131147540983,
+          "recall": 0.7468354430379747,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_layoutswap": {
+          "fixed": 57,
+          "dirty": 84,
+          "changes": 61,
+          "precision": 0.9344262295081968,
+          "recall": 0.6785714285714286,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_run": {
+          "fixed": 132,
+          "dirty": 186,
+          "changes": 139,
+          "precision": 0.9496402877697842,
+          "recall": 0.7096774193548387,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_swap": {
+          "fixed": 68,
+          "dirty": 72,
+          "changes": 68,
+          "precision": 1.0,
+          "recall": 0.9444444444444444,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        }
+      },
+      "elapsed_s": 0.414040215
+    },
+    {
+      "extra_context": false,
+      "leaves": 31,
+      "iters": 150,
+      "positive_weight": 1,
+      "threshold": 2.25,
+      "gap": 0.0,
+      "objective": 0.7867362976140102,
+      "metrics": {
+        "syn": {
+          "fixed": 1368,
+          "dirty": 1631,
+          "changes": 1400,
+          "precision": 0.9771428571428571,
+          "recall": 0.838749233599019,
+          "controls": 1100,
+          "control_damage": 1,
+          "control_rate": 0.0009090909090909091
+        },
+        "natural": {
+          "fixed": 98,
+          "dirty": 142,
+          "changes": 104,
+          "precision": 0.9423076923076923,
+          "recall": 0.6901408450704225,
+          "controls": 142,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "tech": {
+          "fixed": 0,
+          "dirty": 0,
+          "changes": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "controls": 207,
+          "control_damage": 1,
+          "control_rate": 0.004830917874396135
+        }
+      },
+      "breakdown": {
+        "syn_en_both": {
+          "fixed": 235,
+          "dirty": 268,
+          "changes": 239,
+          "precision": 0.9832635983263598,
+          "recall": 0.8768656716417911,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_clean": {
+          "fixed": 0,
+          "dirty": 0,
+          "changes": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "controls": 697,
+          "control_damage": 1,
+          "control_rate": 0.0014347202295552368
+        },
+        "syn_en_layout": {
+          "fixed": 119,
+          "dirty": 141,
+          "changes": 122,
+          "precision": 0.9754098360655737,
+          "recall": 0.8439716312056738,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_layoutswap": {
+          "fixed": 115,
+          "dirty": 136,
+          "changes": 120,
+          "precision": 0.9583333333333334,
+          "recall": 0.8455882352941176,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_run": {
+          "fixed": 301,
+          "dirty": 345,
+          "changes": 304,
+          "precision": 0.9901315789473685,
+          "recall": 0.8724637681159421,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_swap": {
+          "fixed": 137,
+          "dirty": 148,
+          "changes": 137,
+          "precision": 1.0,
+          "recall": 0.9256756756756757,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_both": {
+          "fixed": 144,
+          "dirty": 172,
+          "changes": 146,
+          "precision": 0.9863013698630136,
+          "recall": 0.8372093023255814,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_clean": {
+          "fixed": 0,
+          "dirty": 0,
+          "changes": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "controls": 403,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_layout": {
+          "fixed": 60,
+          "dirty": 79,
+          "changes": 62,
+          "precision": 0.967741935483871,
+          "recall": 0.759493670886076,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_layoutswap": {
+          "fixed": 57,
+          "dirty": 84,
+          "changes": 61,
+          "precision": 0.9344262295081968,
+          "recall": 0.6785714285714286,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_run": {
+          "fixed": 132,
+          "dirty": 186,
+          "changes": 140,
+          "precision": 0.9428571428571428,
+          "recall": 0.7096774193548387,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_swap": {
+          "fixed": 68,
+          "dirty": 72,
+          "changes": 68,
+          "precision": 1.0,
+          "recall": 0.9444444444444444,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        }
+      },
+      "elapsed_s": 0.5456469480000123
+    },
+    {
+      "extra_context": false,
+      "leaves": 31,
+      "iters": 150,
+      "positive_weight": 4,
+      "threshold": 3.25,
+      "gap": 0.0,
+      "objective": 0.7969939810537042,
+      "metrics": {
+        "syn": {
+          "fixed": 1369,
+          "dirty": 1631,
+          "changes": 1403,
+          "precision": 0.9757662152530292,
+          "recall": 0.8393623543838136,
+          "controls": 1100,
+          "control_damage": 1,
+          "control_rate": 0.0009090909090909091
+        },
+        "natural": {
+          "fixed": 102,
+          "dirty": 142,
+          "changes": 108,
+          "precision": 0.9444444444444444,
+          "recall": 0.7183098591549296,
+          "controls": 142,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "tech": {
+          "fixed": 0,
+          "dirty": 0,
+          "changes": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "controls": 207,
+          "control_damage": 1,
+          "control_rate": 0.004830917874396135
+        }
+      },
+      "breakdown": {
+        "syn_en_both": {
+          "fixed": 234,
+          "dirty": 268,
+          "changes": 238,
+          "precision": 0.9831932773109243,
+          "recall": 0.8731343283582089,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_clean": {
+          "fixed": 0,
+          "dirty": 0,
+          "changes": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "controls": 697,
+          "control_damage": 1,
+          "control_rate": 0.0014347202295552368
+        },
+        "syn_en_layout": {
+          "fixed": 119,
+          "dirty": 141,
+          "changes": 122,
+          "precision": 0.9754098360655737,
+          "recall": 0.8439716312056738,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_layoutswap": {
+          "fixed": 115,
+          "dirty": 136,
+          "changes": 120,
+          "precision": 0.9583333333333334,
+          "recall": 0.8455882352941176,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_run": {
+          "fixed": 301,
+          "dirty": 345,
+          "changes": 305,
+          "precision": 0.9868852459016394,
+          "recall": 0.8724637681159421,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_swap": {
+          "fixed": 137,
+          "dirty": 148,
+          "changes": 138,
+          "precision": 0.9927536231884058,
+          "recall": 0.9256756756756757,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_both": {
+          "fixed": 144,
+          "dirty": 172,
+          "changes": 146,
+          "precision": 0.9863013698630136,
+          "recall": 0.8372093023255814,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_clean": {
+          "fixed": 0,
+          "dirty": 0,
+          "changes": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "controls": 403,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_layout": {
+          "fixed": 59,
+          "dirty": 79,
+          "changes": 61,
+          "precision": 0.9672131147540983,
+          "recall": 0.7468354430379747,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_layoutswap": {
+          "fixed": 59,
+          "dirty": 84,
+          "changes": 63,
+          "precision": 0.9365079365079365,
+          "recall": 0.7023809523809523,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_run": {
+          "fixed": 133,
+          "dirty": 186,
+          "changes": 141,
+          "precision": 0.9432624113475178,
+          "recall": 0.7150537634408602,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_swap": {
+          "fixed": 68,
+          "dirty": 72,
+          "changes": 68,
+          "precision": 1.0,
+          "recall": 0.9444444444444444,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        }
+      },
+      "elapsed_s": 0.46966279400004396
+    },
+    {
+      "extra_context": true,
+      "leaves": 8,
+      "iters": 100,
+      "positive_weight": 1,
+      "threshold": 1.75,
+      "gap": 0.0,
+      "objective": 0.8145724130188858,
+      "metrics": {
+        "syn": {
+          "fixed": 1376,
+          "dirty": 1631,
+          "changes": 1405,
+          "precision": 0.9793594306049822,
+          "recall": 0.8436541998773759,
+          "controls": 1100,
+          "control_damage": 1,
+          "control_rate": 0.0009090909090909091
+        },
+        "natural": {
+          "fixed": 108,
+          "dirty": 142,
+          "changes": 115,
+          "precision": 0.9391304347826087,
+          "recall": 0.7605633802816901,
+          "controls": 142,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "tech": {
+          "fixed": 0,
+          "dirty": 0,
+          "changes": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "controls": 207,
+          "control_damage": 1,
+          "control_rate": 0.004830917874396135
+        }
+      },
+      "breakdown": {
+        "syn_en_both": {
+          "fixed": 239,
+          "dirty": 268,
+          "changes": 241,
+          "precision": 0.991701244813278,
+          "recall": 0.8917910447761194,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_clean": {
+          "fixed": 0,
+          "dirty": 0,
+          "changes": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "controls": 697,
+          "control_damage": 1,
+          "control_rate": 0.0014347202295552368
+        },
+        "syn_en_layout": {
+          "fixed": 119,
+          "dirty": 141,
+          "changes": 120,
+          "precision": 0.9916666666666667,
+          "recall": 0.8439716312056738,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_layoutswap": {
+          "fixed": 115,
+          "dirty": 136,
+          "changes": 120,
+          "precision": 0.9583333333333334,
+          "recall": 0.8455882352941176,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_run": {
+          "fixed": 302,
+          "dirty": 345,
+          "changes": 304,
+          "precision": 0.993421052631579,
+          "recall": 0.8753623188405797,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_swap": {
+          "fixed": 138,
+          "dirty": 148,
+          "changes": 139,
+          "precision": 0.9928057553956835,
+          "recall": 0.9324324324324325,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_both": {
+          "fixed": 145,
+          "dirty": 172,
+          "changes": 147,
+          "precision": 0.9863945578231292,
+          "recall": 0.8430232558139535,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_clean": {
+          "fixed": 0,
+          "dirty": 0,
+          "changes": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "controls": 403,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_layout": {
+          "fixed": 60,
+          "dirty": 79,
+          "changes": 63,
+          "precision": 0.9523809523809523,
+          "recall": 0.759493670886076,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_layoutswap": {
+          "fixed": 58,
+          "dirty": 84,
+          "changes": 62,
+          "precision": 0.9354838709677419,
+          "recall": 0.6904761904761905,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_run": {
+          "fixed": 132,
+          "dirty": 186,
+          "changes": 140,
+          "precision": 0.9428571428571428,
+          "recall": 0.7096774193548387,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_swap": {
+          "fixed": 68,
+          "dirty": 72,
+          "changes": 68,
+          "precision": 1.0,
+          "recall": 0.9444444444444444,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        }
+      },
+      "elapsed_s": 0.41903340900000785
+    },
+    {
+      "extra_context": true,
+      "leaves": 8,
+      "iters": 100,
+      "positive_weight": 4,
+      "threshold": 2.25,
+      "gap": 0.0,
+      "objective": 0.8242843326050725,
+      "metrics": {
+        "syn": {
+          "fixed": 1388,
+          "dirty": 1631,
+          "changes": 1430,
+          "precision": 0.9706293706293706,
+          "recall": 0.8510116492949111,
+          "controls": 1100,
+          "control_damage": 3,
+          "control_rate": 0.0027272727272727275
+        },
+        "natural": {
+          "fixed": 110,
+          "dirty": 142,
+          "changes": 119,
+          "precision": 0.9243697478991597,
+          "recall": 0.7746478873239436,
+          "controls": 142,
+          "control_damage": 1,
+          "control_rate": 0.007042253521126761
+        },
+        "tech": {
+          "fixed": 0,
+          "dirty": 0,
+          "changes": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "controls": 207,
+          "control_damage": 2,
+          "control_rate": 0.00966183574879227
+        }
+      },
+      "breakdown": {
+        "syn_en_both": {
+          "fixed": 243,
+          "dirty": 268,
+          "changes": 248,
+          "precision": 0.9798387096774194,
+          "recall": 0.9067164179104478,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_clean": {
+          "fixed": 0,
+          "dirty": 0,
+          "changes": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "controls": 697,
+          "control_damage": 3,
+          "control_rate": 0.00430416068866571
+        },
+        "syn_en_layout": {
+          "fixed": 119,
+          "dirty": 141,
+          "changes": 122,
+          "precision": 0.9754098360655737,
+          "recall": 0.8439716312056738,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_layoutswap": {
+          "fixed": 118,
+          "dirty": 136,
+          "changes": 123,
+          "precision": 0.959349593495935,
+          "recall": 0.8676470588235294,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_run": {
+          "fixed": 303,
+          "dirty": 345,
+          "changes": 307,
+          "precision": 0.9869706840390879,
+          "recall": 0.8782608695652174,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_swap": {
+          "fixed": 139,
+          "dirty": 148,
+          "changes": 140,
+          "precision": 0.9928571428571429,
+          "recall": 0.9391891891891891,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_both": {
+          "fixed": 145,
+          "dirty": 172,
+          "changes": 148,
+          "precision": 0.9797297297297297,
+          "recall": 0.8430232558139535,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_clean": {
+          "fixed": 0,
+          "dirty": 0,
+          "changes": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "controls": 403,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_layout": {
+          "fixed": 60,
+          "dirty": 79,
+          "changes": 64,
+          "precision": 0.9375,
+          "recall": 0.759493670886076,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_layoutswap": {
+          "fixed": 60,
+          "dirty": 84,
+          "changes": 66,
+          "precision": 0.9090909090909091,
+          "recall": 0.7142857142857143,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_run": {
+          "fixed": 133,
+          "dirty": 186,
+          "changes": 141,
+          "precision": 0.9432624113475178,
+          "recall": 0.7150537634408602,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_swap": {
+          "fixed": 68,
+          "dirty": 72,
+          "changes": 68,
+          "precision": 1.0,
+          "recall": 0.9444444444444444,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        }
+      },
+      "elapsed_s": 0.4191173550000258
+    },
+    {
+      "extra_context": true,
+      "leaves": 15,
+      "iters": 160,
+      "positive_weight": 1,
+      "threshold": 2.25,
+      "gap": 0.0,
+      "objective": 0.7926101674424227,
+      "metrics": {
+        "syn": {
+          "fixed": 1358,
+          "dirty": 1631,
+          "changes": 1383,
+          "precision": 0.9819233550253073,
+          "recall": 0.8326180257510729,
+          "controls": 1100,
+          "control_damage": 1,
+          "control_rate": 0.0009090909090909091
+        },
+        "natural": {
+          "fixed": 102,
+          "dirty": 142,
+          "changes": 106,
+          "precision": 0.9622641509433962,
+          "recall": 0.7183098591549296,
+          "controls": 142,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "tech": {
+          "fixed": 0,
+          "dirty": 0,
+          "changes": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "controls": 207,
+          "control_damage": 1,
+          "control_rate": 0.004830917874396135
+        }
+      },
+      "breakdown": {
+        "syn_en_both": {
+          "fixed": 233,
+          "dirty": 268,
+          "changes": 235,
+          "precision": 0.9914893617021276,
+          "recall": 0.8694029850746269,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_clean": {
+          "fixed": 0,
+          "dirty": 0,
+          "changes": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "controls": 697,
+          "control_damage": 1,
+          "control_rate": 0.0014347202295552368
+        },
+        "syn_en_layout": {
+          "fixed": 118,
+          "dirty": 141,
+          "changes": 120,
+          "precision": 0.9833333333333333,
+          "recall": 0.8368794326241135,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_layoutswap": {
+          "fixed": 113,
+          "dirty": 136,
+          "changes": 117,
+          "precision": 0.9658119658119658,
+          "recall": 0.8308823529411765,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_run": {
+          "fixed": 302,
+          "dirty": 345,
+          "changes": 305,
+          "precision": 0.9901639344262295,
+          "recall": 0.8753623188405797,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_swap": {
+          "fixed": 135,
+          "dirty": 148,
+          "changes": 135,
+          "precision": 1.0,
+          "recall": 0.9121621621621622,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_both": {
+          "fixed": 141,
+          "dirty": 172,
+          "changes": 142,
+          "precision": 0.9929577464788732,
+          "recall": 0.8197674418604651,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_clean": {
+          "fixed": 0,
+          "dirty": 0,
+          "changes": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "controls": 403,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_layout": {
+          "fixed": 59,
+          "dirty": 79,
+          "changes": 61,
+          "precision": 0.9672131147540983,
+          "recall": 0.7468354430379747,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_layoutswap": {
+          "fixed": 57,
+          "dirty": 84,
+          "changes": 60,
+          "precision": 0.95,
+          "recall": 0.6785714285714286,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_run": {
+          "fixed": 132,
+          "dirty": 186,
+          "changes": 139,
+          "precision": 0.9496402877697842,
+          "recall": 0.7096774193548387,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_swap": {
+          "fixed": 68,
+          "dirty": 72,
+          "changes": 68,
+          "precision": 1.0,
+          "recall": 0.9444444444444444,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        }
+      },
+      "elapsed_s": 0.5382055819999891
+    },
+    {
+      "extra_context": true,
+      "leaves": 15,
+      "iters": 160,
+      "positive_weight": 4,
+      "threshold": 3.25,
+      "gap": 0.0,
+      "objective": 0.8011265014982599,
+      "metrics": {
+        "syn": {
+          "fixed": 1367,
+          "dirty": 1631,
+          "changes": 1392,
+          "precision": 0.9820402298850575,
+          "recall": 0.8381361128142244,
+          "controls": 1100,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "natural": {
+          "fixed": 104,
+          "dirty": 142,
+          "changes": 109,
+          "precision": 0.9541284403669725,
+          "recall": 0.7323943661971831,
+          "controls": 142,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "tech": {
+          "fixed": 0,
+          "dirty": 0,
+          "changes": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "controls": 207,
+          "control_damage": 1,
+          "control_rate": 0.004830917874396135
+        }
+      },
+      "breakdown": {
+        "syn_en_both": {
+          "fixed": 236,
+          "dirty": 268,
+          "changes": 238,
+          "precision": 0.9915966386554622,
+          "recall": 0.8805970149253731,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_clean": {
+          "fixed": 0,
+          "dirty": 0,
+          "changes": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "controls": 697,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_layout": {
+          "fixed": 119,
+          "dirty": 141,
+          "changes": 121,
+          "precision": 0.9834710743801653,
+          "recall": 0.8439716312056738,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_layoutswap": {
+          "fixed": 113,
+          "dirty": 136,
+          "changes": 117,
+          "precision": 0.9658119658119658,
+          "recall": 0.8308823529411765,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_run": {
+          "fixed": 302,
+          "dirty": 345,
+          "changes": 305,
+          "precision": 0.9901639344262295,
+          "recall": 0.8753623188405797,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_swap": {
+          "fixed": 136,
+          "dirty": 148,
+          "changes": 136,
+          "precision": 1.0,
+          "recall": 0.918918918918919,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_both": {
+          "fixed": 143,
+          "dirty": 172,
+          "changes": 144,
+          "precision": 0.9930555555555556,
+          "recall": 0.8313953488372093,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_clean": {
+          "fixed": 0,
+          "dirty": 0,
+          "changes": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "controls": 403,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_layout": {
+          "fixed": 59,
+          "dirty": 79,
+          "changes": 61,
+          "precision": 0.9672131147540983,
+          "recall": 0.7468354430379747,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_layoutswap": {
+          "fixed": 59,
+          "dirty": 84,
+          "changes": 62,
+          "precision": 0.9516129032258065,
+          "recall": 0.7023809523809523,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_run": {
+          "fixed": 132,
+          "dirty": 186,
+          "changes": 140,
+          "precision": 0.9428571428571428,
+          "recall": 0.7096774193548387,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_swap": {
+          "fixed": 68,
+          "dirty": 72,
+          "changes": 68,
+          "precision": 1.0,
+          "recall": 0.9444444444444444,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        }
+      },
+      "elapsed_s": 0.6160517639999625
+    },
+    {
+      "extra_context": true,
+      "leaves": 31,
+      "iters": 150,
+      "positive_weight": 1,
+      "threshold": 2.25,
+      "gap": 0.0,
+      "objective": 0.792935078280844,
+      "metrics": {
+        "syn": {
+          "fixed": 1365,
+          "dirty": 1631,
+          "changes": 1396,
+          "precision": 0.9777936962750716,
+          "recall": 0.8369098712446352,
+          "controls": 1100,
+          "control_damage": 1,
+          "control_rate": 0.0009090909090909091
+        },
+        "natural": {
+          "fixed": 101,
+          "dirty": 142,
+          "changes": 107,
+          "precision": 0.9439252336448598,
+          "recall": 0.7112676056338029,
+          "controls": 142,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "tech": {
+          "fixed": 0,
+          "dirty": 0,
+          "changes": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "controls": 207,
+          "control_damage": 1,
+          "control_rate": 0.004830917874396135
+        }
+      },
+      "breakdown": {
+        "syn_en_both": {
+          "fixed": 236,
+          "dirty": 268,
+          "changes": 240,
+          "precision": 0.9833333333333333,
+          "recall": 0.8805970149253731,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_clean": {
+          "fixed": 0,
+          "dirty": 0,
+          "changes": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "controls": 697,
+          "control_damage": 1,
+          "control_rate": 0.0014347202295552368
+        },
+        "syn_en_layout": {
+          "fixed": 118,
+          "dirty": 141,
+          "changes": 120,
+          "precision": 0.9833333333333333,
+          "recall": 0.8368794326241135,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_layoutswap": {
+          "fixed": 114,
+          "dirty": 136,
+          "changes": 118,
+          "precision": 0.9661016949152542,
+          "recall": 0.8382352941176471,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_run": {
+          "fixed": 302,
+          "dirty": 345,
+          "changes": 306,
+          "precision": 0.9869281045751634,
+          "recall": 0.8753623188405797,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_swap": {
+          "fixed": 136,
+          "dirty": 148,
+          "changes": 137,
+          "precision": 0.9927007299270073,
+          "recall": 0.918918918918919,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_both": {
+          "fixed": 143,
+          "dirty": 172,
+          "changes": 145,
+          "precision": 0.9862068965517241,
+          "recall": 0.8313953488372093,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_clean": {
+          "fixed": 0,
+          "dirty": 0,
+          "changes": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "controls": 403,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_layout": {
+          "fixed": 59,
+          "dirty": 79,
+          "changes": 61,
+          "precision": 0.9672131147540983,
+          "recall": 0.7468354430379747,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_layoutswap": {
+          "fixed": 57,
+          "dirty": 84,
+          "changes": 60,
+          "precision": 0.95,
+          "recall": 0.6785714285714286,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_run": {
+          "fixed": 132,
+          "dirty": 186,
+          "changes": 140,
+          "precision": 0.9428571428571428,
+          "recall": 0.7096774193548387,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_swap": {
+          "fixed": 68,
+          "dirty": 72,
+          "changes": 68,
+          "precision": 1.0,
+          "recall": 0.9444444444444444,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        }
+      },
+      "elapsed_s": 0.6117072740000253
+    },
+    {
+      "extra_context": true,
+      "leaves": 31,
+      "iters": 150,
+      "positive_weight": 4,
+      "threshold": 3.25,
+      "gap": 0.0,
+      "objective": 0.798263184255749,
+      "metrics": {
+        "syn": {
+          "fixed": 1366,
+          "dirty": 1631,
+          "changes": 1396,
+          "precision": 0.9785100286532952,
+          "recall": 0.8375229920294298,
+          "controls": 1100,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "natural": {
+          "fixed": 103,
+          "dirty": 142,
+          "changes": 109,
+          "precision": 0.944954128440367,
+          "recall": 0.7253521126760564,
+          "controls": 142,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "tech": {
+          "fixed": 0,
+          "dirty": 0,
+          "changes": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "controls": 207,
+          "control_damage": 1,
+          "control_rate": 0.004830917874396135
+        }
+      },
+      "breakdown": {
+        "syn_en_both": {
+          "fixed": 234,
+          "dirty": 268,
+          "changes": 238,
+          "precision": 0.9831932773109243,
+          "recall": 0.8731343283582089,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_clean": {
+          "fixed": 0,
+          "dirty": 0,
+          "changes": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "controls": 697,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_layout": {
+          "fixed": 119,
+          "dirty": 141,
+          "changes": 122,
+          "precision": 0.9754098360655737,
+          "recall": 0.8439716312056738,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_layoutswap": {
+          "fixed": 113,
+          "dirty": 136,
+          "changes": 117,
+          "precision": 0.9658119658119658,
+          "recall": 0.8308823529411765,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_run": {
+          "fixed": 302,
+          "dirty": 345,
+          "changes": 306,
+          "precision": 0.9869281045751634,
+          "recall": 0.8753623188405797,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_en_swap": {
+          "fixed": 137,
+          "dirty": 148,
+          "changes": 137,
+          "precision": 1.0,
+          "recall": 0.9256756756756757,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_both": {
+          "fixed": 143,
+          "dirty": 172,
+          "changes": 145,
+          "precision": 0.9862068965517241,
+          "recall": 0.8313953488372093,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_clean": {
+          "fixed": 0,
+          "dirty": 0,
+          "changes": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "controls": 403,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_layout": {
+          "fixed": 59,
+          "dirty": 79,
+          "changes": 61,
+          "precision": 0.9672131147540983,
+          "recall": 0.7468354430379747,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_layoutswap": {
+          "fixed": 59,
+          "dirty": 84,
+          "changes": 62,
+          "precision": 0.9516129032258065,
+          "recall": 0.7023809523809523,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_run": {
+          "fixed": 132,
+          "dirty": 186,
+          "changes": 140,
+          "precision": 0.9428571428571428,
+          "recall": 0.7096774193548387,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        },
+        "syn_ru_swap": {
+          "fixed": 68,
+          "dirty": 72,
+          "changes": 68,
+          "precision": 1.0,
+          "recall": 0.9444444444444444,
+          "controls": 0,
+          "control_damage": 0,
+          "control_rate": 0.0
+        }
+      },
+      "elapsed_s": 0.7100268599999708
+    }
+  ]
+}

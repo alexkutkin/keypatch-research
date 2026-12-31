@@ -1,0 +1,139 @@
+{
+  "dev": {
+    "threshold": 0.995,
+    "margin": 0.6,
+    "fixes": 14,
+    "wrong": 9,
+    "clean_damage": 9,
+    "clean_total": 14775,
+    "precision": 0.6086956521739131,
+    "classes": {
+      "substitution": 6,
+      "extra": 4,
+      "missing": 4
+    },
+    "changed": 23
+  },
+  "test": {
+    "GitHubTypoCorpusRu_test": {
+      "threshold": 0.995,
+      "margin": 0.6,
+      "fixes": 3,
+      "wrong": 2,
+      "clean_damage": 2,
+      "clean_total": 9828,
+      "precision": 0.6,
+      "classes": {
+        "extra": 2,
+        "substitution": 1
+      },
+      "changed": 5,
+      "total": {
+        "same": 9828,
+        "substitution": 204,
+        "other": 83,
+        "missing": 140,
+        "extra": 80,
+        "swap": 23
+      },
+      "oracle": {
+        "substitution": 151,
+        "missing": 119,
+        "extra": 78,
+        "swap": 22
+      }
+    },
+    "MedSpellchecker_test": {
+      "threshold": 0.995,
+      "margin": 0.6,
+      "fixes": 6,
+      "wrong": 2,
+      "clean_damage": 2,
+      "clean_total": 10975,
+      "precision": 0.75,
+      "classes": {
+        "missing": 1,
+        "substitution": 2,
+        "swap": 2,
+        "extra": 1
+      },
+      "changed": 8,
+      "total": {
+        "same": 10975,
+        "substitution": 292,
+        "extra": 34,
+        "missing": 79,
+        "swap": 22,
+        "other": 26
+      },
+      "oracle": {
+        "extra": 31,
+        "missing": 72,
+        "swap": 22,
+        "substitution": 45
+      }
+    },
+    "MultidomainGold_test": {
+      "threshold": 0.995,
+      "margin": 0.6,
+      "fixes": 57,
+      "wrong": 19,
+      "clean_damage": 19,
+      "clean_total": 63914,
+      "precision": 0.75,
+      "classes": {
+        "substitution": 15,
+        "extra": 10,
+        "missing": 24,
+        "swap": 8
+      },
+      "changed": 76,
+      "total": {
+        "missing": 608,
+        "same": 63914,
+        "substitution": 1595,
+        "other": 301,
+        "extra": 339,
+        "swap": 117
+      },
+      "oracle": {
+        "missing": 572,
+        "substitution": 645,
+        "extra": 315,
+        "swap": 116
+      }
+    },
+    "RUSpellRU_test": {
+      "threshold": 0.995,
+      "margin": 0.6,
+      "fixes": 19,
+      "wrong": 7,
+      "clean_damage": 5,
+      "clean_total": 20510,
+      "precision": 0.7307692307692307,
+      "classes": {
+        "missing": 10,
+        "substitution": 6,
+        "swap": 1,
+        "extra": 2
+      },
+      "changed": 26,
+      "total": {
+        "same": 20510,
+        "extra": 137,
+        "substitution": 856,
+        "missing": 238,
+        "swap": 42,
+        "other": 205
+      },
+      "oracle": {
+        "extra": 132,
+        "substitution": 541,
+        "missing": 230,
+        "swap": 42
+      }
+    }
+  },
+  "train_n": 4422,
+  "dev_n": 1115
+}

@@ -1,0 +1,12 @@
+mixed train 10125 positives 1344
+mix rows 32 loss 0.3062 sec 0.5
+mix rows 1037 loss 0.3145 sec 7.3
+mix rows 2061 loss 0.3133 sec 13.7
+mix rows 3085 loss 0.3024 sec 20.7
+mix rows 4109 loss 0.3063 sec 26.7
+mix rows 5133 loss 0.3018 sec 33.6
+mix rows 6157 loss 0.3008 sec 39.3
+mix rows 7181 loss 0.2999 sec 46.9
+mix rows 8205 loss 0.2974 sec 53.3
+mix rows 9229 loss 0.2976 sec 59.8
+mix loss 0.29238776973588965 seconds 65.5

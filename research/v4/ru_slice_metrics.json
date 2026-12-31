@@ -1,0 +1,786 @@
+{
+  "RU_synthetic": {
+    "guard": {
+      "fixed": 1503,
+      "dirty": 1578,
+      "changes": 1511,
+      "controls": 1050,
+      "control_damage": 1,
+      "dirty_docs": 1050,
+      "dirty_exact": 975,
+      "recall": 0.9524714828897338,
+      "precision": 0.9947054930509597,
+      "control_rate": 0.0009523809523809524,
+      "exact_dirty": 0.9285714285714286,
+      "by": {
+        "both": {
+          "docs": 215,
+          "exact": 184,
+          "dirty": 430,
+          "fixed": 398,
+          "changes": 399
+        },
+        "clean": {
+          "docs": 1050,
+          "exact": 1049,
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 1
+        },
+        "layout": {
+          "docs": 206,
+          "exact": 177,
+          "dirty": 206,
+          "fixed": 177,
+          "changes": 178
+        },
+        "layoutswap": {
+          "docs": 207,
+          "exact": 196,
+          "dirty": 207,
+          "fixed": 196,
+          "changes": 198
+        },
+        "run": {
+          "docs": 224,
+          "exact": 220,
+          "dirty": 537,
+          "fixed": 534,
+          "changes": 537
+        },
+        "swap": {
+          "docs": 198,
+          "exact": 198,
+          "dirty": 198,
+          "fixed": 198,
+          "changes": 198
+        }
+      }
+    },
+    "base": {
+      "fixed": 1568,
+      "dirty": 1578,
+      "changes": 1576,
+      "controls": 1050,
+      "control_damage": 1,
+      "dirty_docs": 1050,
+      "dirty_exact": 1039,
+      "recall": 0.9936628643852978,
+      "precision": 0.9949238578680203,
+      "control_rate": 0.0009523809523809524,
+      "exact_dirty": 0.9895238095238095,
+      "by": {
+        "both": {
+          "docs": 215,
+          "exact": 213,
+          "dirty": 430,
+          "fixed": 428,
+          "changes": 429
+        },
+        "clean": {
+          "docs": 1050,
+          "exact": 1049,
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 1
+        },
+        "layout": {
+          "docs": 206,
+          "exact": 205,
+          "dirty": 206,
+          "fixed": 205,
+          "changes": 206
+        },
+        "layoutswap": {
+          "docs": 207,
+          "exact": 203,
+          "dirty": 207,
+          "fixed": 203,
+          "changes": 205
+        },
+        "run": {
+          "docs": 224,
+          "exact": 220,
+          "dirty": 537,
+          "fixed": 534,
+          "changes": 537
+        },
+        "swap": {
+          "docs": 198,
+          "exact": 198,
+          "dirty": 198,
+          "fixed": 198,
+          "changes": 198
+        }
+      }
+    },
+    "v3safe": {
+      "dirty": 1578,
+      "fixed": 1157,
+      "changes": 1207,
+      "false_clean_tokens": 2,
+      "controls": 1050,
+      "control_damage": 1,
+      "dirty_docs": 1050,
+      "dirty_exact": 644,
+      "total_docs": 2100,
+      "exact": 1693,
+      "recall": 0.7332065906210393,
+      "precision": 0.9585749792874897,
+      "control_rate": 0.0009523809523809524,
+      "exact_dirty": 0.6133333333333333,
+      "by": {
+        "both": {
+          "docs": 215,
+          "exact": 143,
+          "dirty": 430,
+          "fixed": 345,
+          "changes": 350,
+          "precision": 0.9857142857142858,
+          "recall": 0.8023255813953488
+        },
+        "clean": {
+          "docs": 1050,
+          "exact": 1049,
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 1,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "layout": {
+          "docs": 206,
+          "exact": 177,
+          "dirty": 206,
+          "fixed": 177,
+          "changes": 179,
+          "precision": 0.9888268156424581,
+          "recall": 0.8592233009708737
+        },
+        "layoutswap": {
+          "docs": 207,
+          "exact": 0,
+          "dirty": 207,
+          "fixed": 0,
+          "changes": 38,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "run": {
+          "docs": 224,
+          "exact": 171,
+          "dirty": 537,
+          "fixed": 481,
+          "changes": 483,
+          "precision": 0.9958592132505176,
+          "recall": 0.8957169459962756
+        },
+        "swap": {
+          "docs": 198,
+          "exact": 153,
+          "dirty": 198,
+          "fixed": 154,
+          "changes": 156,
+          "precision": 0.9871794871794872,
+          "recall": 0.7777777777777778
+        }
+      }
+    },
+    "scope": {
+      "n": 413,
+      "fixed": 412
+    }
+  },
+  "EN_synthetic": {
+    "guard": {
+      "fixed": 1539,
+      "dirty": 1544,
+      "changes": 1543,
+      "controls": 1050,
+      "control_damage": 1,
+      "dirty_docs": 1050,
+      "dirty_exact": 1045,
+      "recall": 0.9967616580310881,
+      "precision": 0.9974076474400518,
+      "control_rate": 0.0009523809523809524,
+      "exact_dirty": 0.9952380952380953,
+      "by": {
+        "both": {
+          "docs": 205,
+          "exact": 202,
+          "dirty": 410,
+          "fixed": 407,
+          "changes": 408
+        },
+        "clean": {
+          "docs": 1050,
+          "exact": 1049,
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 1
+        },
+        "layout": {
+          "docs": 214,
+          "exact": 214,
+          "dirty": 214,
+          "fixed": 214,
+          "changes": 214
+        },
+        "layoutswap": {
+          "docs": 213,
+          "exact": 212,
+          "dirty": 213,
+          "fixed": 212,
+          "changes": 213
+        },
+        "run": {
+          "docs": 196,
+          "exact": 195,
+          "dirty": 485,
+          "fixed": 484,
+          "changes": 485
+        },
+        "swap": {
+          "docs": 222,
+          "exact": 222,
+          "dirty": 222,
+          "fixed": 222,
+          "changes": 222
+        }
+      }
+    },
+    "base": {
+      "fixed": 1539,
+      "dirty": 1544,
+      "changes": 1543,
+      "controls": 1050,
+      "control_damage": 1,
+      "dirty_docs": 1050,
+      "dirty_exact": 1045,
+      "recall": 0.9967616580310881,
+      "precision": 0.9974076474400518,
+      "control_rate": 0.0009523809523809524,
+      "exact_dirty": 0.9952380952380953,
+      "by": {
+        "both": {
+          "docs": 205,
+          "exact": 202,
+          "dirty": 410,
+          "fixed": 407,
+          "changes": 408
+        },
+        "clean": {
+          "docs": 1050,
+          "exact": 1049,
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 1
+        },
+        "layout": {
+          "docs": 214,
+          "exact": 214,
+          "dirty": 214,
+          "fixed": 214,
+          "changes": 214
+        },
+        "layoutswap": {
+          "docs": 213,
+          "exact": 212,
+          "dirty": 213,
+          "fixed": 212,
+          "changes": 213
+        },
+        "run": {
+          "docs": 196,
+          "exact": 195,
+          "dirty": 485,
+          "fixed": 484,
+          "changes": 485
+        },
+        "swap": {
+          "docs": 222,
+          "exact": 222,
+          "dirty": 222,
+          "fixed": 222,
+          "changes": 222
+        }
+      }
+    },
+    "v3safe": {
+      "dirty": 1544,
+      "fixed": 1071,
+      "changes": 1157,
+      "false_clean_tokens": 13,
+      "controls": 1050,
+      "control_damage": 7,
+      "dirty_docs": 1050,
+      "dirty_exact": 593,
+      "total_docs": 2100,
+      "exact": 1636,
+      "recall": 0.6936528497409327,
+      "precision": 0.9256698357821953,
+      "control_rate": 0.006666666666666667,
+      "exact_dirty": 0.5647619047619048,
+      "by": {
+        "both": {
+          "docs": 205,
+          "exact": 114,
+          "dirty": 410,
+          "fixed": 307,
+          "changes": 314,
+          "precision": 0.9777070063694268,
+          "recall": 0.748780487804878
+        },
+        "clean": {
+          "docs": 1050,
+          "exact": 1043,
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 7,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "layout": {
+          "docs": 214,
+          "exact": 185,
+          "dirty": 214,
+          "fixed": 185,
+          "changes": 186,
+          "precision": 0.9946236559139785,
+          "recall": 0.8644859813084113
+        },
+        "layoutswap": {
+          "docs": 213,
+          "exact": 0,
+          "dirty": 213,
+          "fixed": 0,
+          "changes": 69,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "run": {
+          "docs": 196,
+          "exact": 148,
+          "dirty": 485,
+          "fixed": 432,
+          "changes": 433,
+          "precision": 0.9976905311778291,
+          "recall": 0.8907216494845361
+        },
+        "swap": {
+          "docs": 222,
+          "exact": 146,
+          "dirty": 222,
+          "fixed": 147,
+          "changes": 148,
+          "precision": 0.9932432432432432,
+          "recall": 0.6621621621621622
+        }
+      }
+    },
+    "scope": {
+      "n": 427,
+      "fixed": 424
+    }
+  },
+  "RUSpellRU": {
+    "guard": {
+      "fixed": 35,
+      "dirty": 40,
+      "changes": 38,
+      "controls": 40,
+      "control_damage": 0,
+      "dirty_docs": 40,
+      "dirty_exact": 35,
+      "recall": 0.875,
+      "precision": 0.9210526315789473,
+      "control_rate": 0.0,
+      "exact_dirty": 0.875,
+      "by": {
+        "clean": {
+          "docs": 40,
+          "exact": 40,
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 0
+        },
+        "natural_swap": {
+          "docs": 40,
+          "exact": 35,
+          "dirty": 40,
+          "fixed": 35,
+          "changes": 38
+        }
+      }
+    },
+    "base": {
+      "fixed": 35,
+      "dirty": 40,
+      "changes": 38,
+      "controls": 40,
+      "control_damage": 0,
+      "dirty_docs": 40,
+      "dirty_exact": 35,
+      "recall": 0.875,
+      "precision": 0.9210526315789473,
+      "control_rate": 0.0,
+      "exact_dirty": 0.875,
+      "by": {
+        "clean": {
+          "docs": 40,
+          "exact": 40,
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 0
+        },
+        "natural_swap": {
+          "docs": 40,
+          "exact": 35,
+          "dirty": 40,
+          "fixed": 35,
+          "changes": 38
+        }
+      }
+    },
+    "v3safe": {
+      "dirty": 40,
+      "fixed": 35,
+      "changes": 39,
+      "false_clean_tokens": 0,
+      "controls": 40,
+      "control_damage": 0,
+      "dirty_docs": 40,
+      "dirty_exact": 35,
+      "total_docs": 80,
+      "exact": 75,
+      "recall": 0.875,
+      "precision": 0.8974358974358975,
+      "control_rate": 0.0,
+      "exact_dirty": 0.875,
+      "by": {
+        "clean": {
+          "docs": 40,
+          "exact": 40,
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "natural_swap": {
+          "docs": 40,
+          "exact": 35,
+          "dirty": 40,
+          "fixed": 35,
+          "changes": 39,
+          "precision": 0.8974358974358975,
+          "recall": 0.875
+        }
+      }
+    },
+    "scope": {
+      "n": 36,
+      "fixed": 35
+    }
+  },
+  "MultidomainGold": {
+    "guard": {
+      "fixed": 110,
+      "dirty": 114,
+      "changes": 121,
+      "controls": 114,
+      "control_damage": 3,
+      "dirty_docs": 114,
+      "dirty_exact": 108,
+      "recall": 0.9649122807017544,
+      "precision": 0.9090909090909091,
+      "control_rate": 0.02631578947368421,
+      "exact_dirty": 0.9473684210526315,
+      "by": {
+        "clean": {
+          "docs": 114,
+          "exact": 111,
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 4
+        },
+        "natural_swap": {
+          "docs": 114,
+          "exact": 108,
+          "dirty": 114,
+          "fixed": 110,
+          "changes": 117
+        }
+      }
+    },
+    "base": {
+      "fixed": 110,
+      "dirty": 114,
+      "changes": 121,
+      "controls": 114,
+      "control_damage": 3,
+      "dirty_docs": 114,
+      "dirty_exact": 108,
+      "recall": 0.9649122807017544,
+      "precision": 0.9090909090909091,
+      "control_rate": 0.02631578947368421,
+      "exact_dirty": 0.9473684210526315,
+      "by": {
+        "clean": {
+          "docs": 114,
+          "exact": 111,
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 4
+        },
+        "natural_swap": {
+          "docs": 114,
+          "exact": 108,
+          "dirty": 114,
+          "fixed": 110,
+          "changes": 117
+        }
+      }
+    },
+    "v3safe": {
+      "dirty": 114,
+      "fixed": 110,
+      "changes": 117,
+      "false_clean_tokens": 4,
+      "controls": 114,
+      "control_damage": 2,
+      "dirty_docs": 114,
+      "dirty_exact": 109,
+      "total_docs": 228,
+      "exact": 221,
+      "recall": 0.9649122807017544,
+      "precision": 0.9401709401709402,
+      "control_rate": 0.017543859649122806,
+      "exact_dirty": 0.956140350877193,
+      "by": {
+        "clean": {
+          "docs": 114,
+          "exact": 112,
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 2,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "natural_swap": {
+          "docs": 114,
+          "exact": 109,
+          "dirty": 114,
+          "fixed": 110,
+          "changes": 115,
+          "precision": 0.9565217391304348,
+          "recall": 0.9649122807017544
+        }
+      }
+    },
+    "scope": {
+      "n": 111,
+      "fixed": 110
+    }
+  },
+  "MedSpellchecker": {
+    "guard": {
+      "fixed": 24,
+      "dirty": 24,
+      "changes": 24,
+      "controls": 24,
+      "control_damage": 0,
+      "dirty_docs": 24,
+      "dirty_exact": 24,
+      "recall": 1.0,
+      "precision": 1.0,
+      "control_rate": 0.0,
+      "exact_dirty": 1.0,
+      "by": {
+        "clean": {
+          "docs": 24,
+          "exact": 24,
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 0
+        },
+        "natural_swap": {
+          "docs": 24,
+          "exact": 24,
+          "dirty": 24,
+          "fixed": 24,
+          "changes": 24
+        }
+      }
+    },
+    "base": {
+      "fixed": 24,
+      "dirty": 24,
+      "changes": 24,
+      "controls": 24,
+      "control_damage": 0,
+      "dirty_docs": 24,
+      "dirty_exact": 24,
+      "recall": 1.0,
+      "precision": 1.0,
+      "control_rate": 0.0,
+      "exact_dirty": 1.0,
+      "by": {
+        "clean": {
+          "docs": 24,
+          "exact": 24,
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 0
+        },
+        "natural_swap": {
+          "docs": 24,
+          "exact": 24,
+          "dirty": 24,
+          "fixed": 24,
+          "changes": 24
+        }
+      }
+    },
+    "v3safe": {
+      "dirty": 24,
+      "fixed": 24,
+      "changes": 24,
+      "false_clean_tokens": 0,
+      "controls": 24,
+      "control_damage": 0,
+      "dirty_docs": 24,
+      "dirty_exact": 24,
+      "total_docs": 48,
+      "exact": 48,
+      "recall": 1.0,
+      "precision": 1.0,
+      "control_rate": 0.0,
+      "exact_dirty": 1.0,
+      "by": {
+        "clean": {
+          "docs": 24,
+          "exact": 24,
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "natural_swap": {
+          "docs": 24,
+          "exact": 24,
+          "dirty": 24,
+          "fixed": 24,
+          "changes": 24,
+          "precision": 1.0,
+          "recall": 1.0
+        }
+      }
+    },
+    "scope": {
+      "n": 24,
+      "fixed": 24
+    }
+  },
+  "GitHubRU": {
+    "guard": {
+      "fixed": 16,
+      "dirty": 20,
+      "changes": 16,
+      "controls": 20,
+      "control_damage": 0,
+      "dirty_docs": 20,
+      "dirty_exact": 16,
+      "recall": 0.8,
+      "precision": 1.0,
+      "control_rate": 0.0,
+      "exact_dirty": 0.8,
+      "by": {
+        "clean": {
+          "docs": 20,
+          "exact": 20,
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 0
+        },
+        "natural_swap": {
+          "docs": 20,
+          "exact": 16,
+          "dirty": 20,
+          "fixed": 16,
+          "changes": 16
+        }
+      }
+    },
+    "base": {
+      "fixed": 16,
+      "dirty": 20,
+      "changes": 18,
+      "controls": 20,
+      "control_damage": 1,
+      "dirty_docs": 20,
+      "dirty_exact": 15,
+      "recall": 0.8,
+      "precision": 0.8888888888888888,
+      "control_rate": 0.05,
+      "exact_dirty": 0.75,
+      "by": {
+        "clean": {
+          "docs": 20,
+          "exact": 19,
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 1
+        },
+        "natural_swap": {
+          "docs": 20,
+          "exact": 15,
+          "dirty": 20,
+          "fixed": 16,
+          "changes": 17
+        }
+      }
+    },
+    "v3safe": {
+      "dirty": 20,
+      "fixed": 17,
+      "changes": 17,
+      "false_clean_tokens": 0,
+      "controls": 20,
+      "control_damage": 0,
+      "dirty_docs": 20,
+      "dirty_exact": 17,
+      "total_docs": 40,
+      "exact": 37,
+      "recall": 0.85,
+      "precision": 1.0,
+      "control_rate": 0.0,
+      "exact_dirty": 0.85,
+      "by": {
+        "clean": {
+          "docs": 20,
+          "exact": 20,
+          "dirty": 0,
+          "fixed": 0,
+          "changes": 0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "natural_swap": {
+          "docs": 20,
+          "exact": 17,
+          "dirty": 20,
+          "fixed": 17,
+          "changes": 17,
+          "precision": 1.0,
+          "recall": 0.85
+        }
+      }
+    },
+    "scope": {
+      "n": 20,
+      "fixed": 16
+    }
+  }
+}

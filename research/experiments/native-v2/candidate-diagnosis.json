@@ -1,0 +1,286 @@
+{
+  "exact_lang": {
+    "syn_en_both": {
+      "linear": {
+        "fixed": 184,
+        "dirty": 200,
+        "changes": 184,
+        "precision": 1.0,
+        "recall": 0.92,
+        "controls": 0,
+        "control_damage": 0,
+        "control_rate": 0.0
+      },
+      "oracle": {
+        "fixed": 188,
+        "dirty": 200,
+        "changes": 188,
+        "precision": 1.0,
+        "recall": 0.94,
+        "controls": 0,
+        "control_damage": 0,
+        "control_rate": 0.0
+      }
+    },
+    "syn_en_clean": {
+      "linear": {
+        "fixed": 0,
+        "dirty": 0,
+        "changes": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "controls": 550,
+        "control_damage": 2,
+        "control_rate": 0.0036363636363636364
+      },
+      "oracle": {
+        "fixed": 0,
+        "dirty": 0,
+        "changes": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "controls": 550,
+        "control_damage": 0,
+        "control_rate": 0.0
+      }
+    },
+    "syn_en_layout": {
+      "linear": {
+        "fixed": 102,
+        "dirty": 113,
+        "changes": 103,
+        "precision": 0.9902912621359223,
+        "recall": 0.9026548672566371,
+        "controls": 0,
+        "control_damage": 0,
+        "control_rate": 0.0
+      },
+      "oracle": {
+        "fixed": 102,
+        "dirty": 113,
+        "changes": 102,
+        "precision": 1.0,
+        "recall": 0.9026548672566371,
+        "controls": 0,
+        "control_damage": 0,
+        "control_rate": 0.0
+      }
+    },
+    "syn_en_layoutswap": {
+      "linear": {
+        "fixed": 92,
+        "dirty": 103,
+        "changes": 95,
+        "precision": 0.968421052631579,
+        "recall": 0.8932038834951457,
+        "controls": 0,
+        "control_damage": 0,
+        "control_rate": 0.0
+      },
+      "oracle": {
+        "fixed": 99,
+        "dirty": 103,
+        "changes": 99,
+        "precision": 1.0,
+        "recall": 0.9611650485436893,
+        "controls": 0,
+        "control_damage": 0,
+        "control_rate": 0.0
+      }
+    },
+    "syn_en_run": {
+      "linear": {
+        "fixed": 264,
+        "dirty": 288,
+        "changes": 264,
+        "precision": 1.0,
+        "recall": 0.9166666666666666,
+        "controls": 0,
+        "control_damage": 0,
+        "control_rate": 0.0
+      },
+      "oracle": {
+        "fixed": 264,
+        "dirty": 288,
+        "changes": 264,
+        "precision": 1.0,
+        "recall": 0.9166666666666666,
+        "controls": 0,
+        "control_damage": 0,
+        "control_rate": 0.0
+      }
+    },
+    "syn_en_swap": {
+      "linear": {
+        "fixed": 113,
+        "dirty": 119,
+        "changes": 113,
+        "precision": 1.0,
+        "recall": 0.9495798319327731,
+        "controls": 0,
+        "control_damage": 0,
+        "control_rate": 0.0
+      },
+      "oracle": {
+        "fixed": 116,
+        "dirty": 119,
+        "changes": 116,
+        "precision": 1.0,
+        "recall": 0.9747899159663865,
+        "controls": 0,
+        "control_damage": 0,
+        "control_rate": 0.0
+      }
+    },
+    "syn_ru_both": {
+      "linear": {
+        "fixed": 196,
+        "dirty": 240,
+        "changes": 201,
+        "precision": 0.9751243781094527,
+        "recall": 0.8166666666666667,
+        "controls": 0,
+        "control_damage": 0,
+        "control_rate": 0.0
+      },
+      "oracle": {
+        "fixed": 200,
+        "dirty": 240,
+        "changes": 209,
+        "precision": 0.9569377990430622,
+        "recall": 0.8333333333333334,
+        "controls": 0,
+        "control_damage": 0,
+        "control_rate": 0.0
+      }
+    },
+    "syn_ru_clean": {
+      "linear": {
+        "fixed": 0,
+        "dirty": 0,
+        "changes": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "controls": 550,
+        "control_damage": 1,
+        "control_rate": 0.0018181818181818182
+      },
+      "oracle": {
+        "fixed": 0,
+        "dirty": 0,
+        "changes": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "controls": 550,
+        "control_damage": 0,
+        "control_rate": 0.0
+      }
+    },
+    "syn_ru_layout": {
+      "linear": {
+        "fixed": 77,
+        "dirty": 107,
+        "changes": 82,
+        "precision": 0.9390243902439024,
+        "recall": 0.719626168224299,
+        "controls": 0,
+        "control_damage": 0,
+        "control_rate": 0.0
+      },
+      "oracle": {
+        "fixed": 77,
+        "dirty": 107,
+        "changes": 86,
+        "precision": 0.8953488372093024,
+        "recall": 0.719626168224299,
+        "controls": 0,
+        "control_damage": 0,
+        "control_rate": 0.0
+      }
+    },
+    "syn_ru_layoutswap": {
+      "linear": {
+        "fixed": 78,
+        "dirty": 117,
+        "changes": 88,
+        "precision": 0.8863636363636364,
+        "recall": 0.6666666666666666,
+        "controls": 0,
+        "control_damage": 0,
+        "control_rate": 0.0
+      },
+      "oracle": {
+        "fixed": 88,
+        "dirty": 117,
+        "changes": 96,
+        "precision": 0.9166666666666666,
+        "recall": 0.7521367521367521,
+        "controls": 0,
+        "control_damage": 0,
+        "control_rate": 0.0
+      }
+    },
+    "syn_ru_run": {
+      "linear": {
+        "fixed": 173,
+        "dirty": 243,
+        "changes": 184,
+        "precision": 0.9402173913043478,
+        "recall": 0.7119341563786008,
+        "controls": 0,
+        "control_damage": 0,
+        "control_rate": 0.0
+      },
+      "oracle": {
+        "fixed": 173,
+        "dirty": 243,
+        "changes": 185,
+        "precision": 0.9351351351351351,
+        "recall": 0.7119341563786008,
+        "controls": 0,
+        "control_damage": 0,
+        "control_rate": 0.0
+      }
+    },
+    "syn_ru_swap": {
+      "linear": {
+        "fixed": 92,
+        "dirty": 101,
+        "changes": 92,
+        "precision": 1.0,
+        "recall": 0.9108910891089109,
+        "controls": 0,
+        "control_damage": 0,
+        "control_rate": 0.0
+      },
+      "oracle": {
+        "fixed": 94,
+        "dirty": 101,
+        "changes": 94,
+        "precision": 1.0,
+        "recall": 0.9306930693069307,
+        "controls": 0,
+        "control_damage": 0,
+        "control_rate": 0.0
+      }
+    }
+  },
+  "missing_by_reason": {
+    "('layout', 'layout punctuation at word edge')": 13,
+    "('layoutswap', 'layout punctuation at word edge')": 20,
+    "('run', 'layout punctuation at word edge')": 38,
+    "('layoutswap', 'other guard/span/mapping')": 8,
+    "('both', 'single-character gold')": 12,
+    "('run', 'single-character gold')": 27,
+    "('both', 'layout punctuation at word edge')": 14,
+    "('layout', 'single-character gold')": 13,
+    "('both', 'other guard/span/mapping')": 12,
+    "('both', 'gold missing from shipped lexicon')": 2,
+    "('layout', 'other guard/span/mapping')": 3,
+    "('layout', 'gold missing from shipped lexicon')": 1,
+    "('run', 'other guard/span/mapping')": 5,
+    "('swap', 'gold missing from shipped lexicon')": 1,
+    "('swap', 'other guard/span/mapping')": 6,
+    "('layoutswap', 'gold missing from shipped lexicon')": 1
+  }
+}
